@@ -10,7 +10,7 @@ Check whether a housing society is approved or on the illegal list, and find a h
 
 - **Check a society.** Searches the schemes that CDA (Islamabad) and RDA (Rawalpindi) publish, both approved and illegal, and shows the authority's own words with a link.
 - **Find a home.** Filters live sale and rent ads by price, bedrooms, type, size in marla, legal status and what is nearby. Every home links to its ad.
-- **Typical prices.** The middle asking price by bedrooms and per marla, always with the number of homes behind it. After two weeks of daily updates, each area also shows its price trend.
+- **Typical prices.** The middle asking price by bedrooms and per marla, always with the number of homes behind it. Once homes have been read on enough different days, each area also shows its price trend.
 - **New projects** with the developer's prices, off by default because most of those price lists date from 2023. Old lists carry a warning.
 - **Save and compare** up to four places. Searches and lists can be shared as a link.
 
@@ -28,11 +28,13 @@ The site appears at `https://<user>.github.io/<repository>/`.
 
 | Source | What | How often |
 | --- | --- | --- |
-| Graana.com | Homes for sale and rent, area positions | Daily |
+| Graana.com | Homes for sale and rent, area positions | Tried daily, refused so far (see below) |
 | CDA | Scheme status, illegal schemes | Daily |
 | RDA | Approved and illegal schemes | Daily |
-| Zameen.com | New projects | List daily, each project every two weeks |
+| Zameen.com | New projects | Tried daily, refused so far (see below) |
 | OpenStreetMap | Boundaries, parks, schools, hospitals, stations, shops | Weekly |
+
+**Known limit.** On the first run (23 December 2026) CDA and RDA refreshed, but Graana (403) and Zameen (401) refused GitHub's servers. The crawler does not work around a refusal, so homes and projects stay at their last good copy, with its date shown on the site, until those companies allow access or another source is added.
 
 When something goes wrong:
 
