@@ -121,7 +121,7 @@ table { width: 100%; border-collapse: collapse; } th { text-align: left; font-we
 .go { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
 /* check */
-.tally { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 18px; } .tally button { display: flex; justify-content: space-between; align-items: center; border: 0; border-bottom: 1px solid var(--line); background: none; padding: 10px 2px; text-align: left; } .tally button:hover, .tally button[aria-pressed=true] { background: var(--wash); } .tally b { font-size: 17px; font-weight: 700; }
+.tally { display: grid; margin-top: 18px; } .tally button { display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 0; border-bottom: 1px solid var(--line); background: none; padding: 10px 2px; text-align: left; } .tally button:hover, .tally button[aria-pressed=true] { background: var(--wash); } .tally b { font-size: 17px; font-weight: 700; }
 .pane-title { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; margin: 24px 0 2px; }
 
 .legend { position: absolute; left: 12px; bottom: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 9px 13px; font-size: 13px; display: grid; gap: 3px; z-index: 2; max-width: 250px; } .legend p { color: var(--soft); } .legend .v { font-size: 13px; font-weight: 500; }
@@ -141,7 +141,7 @@ dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--c
   main { grid-template-columns: clamp(290px, 36vw, 350px) 1fr; }
   #detail { width: 360px; } body.open #mapbox .maplibregl-ctrl-bottom-right { right: 374px; }
   body.open .legend { display: none; }
-  .brand .urdu { display: none; } .tally { grid-template-columns: 1fr; }
+  .brand .urdu { display: none; }
 }
 @media (min-width: 640px) and (max-width: 800px) {
   .top { gap: 8px; padding: 0 12px; } .tabs { margin-left: 0; } .tabs button { padding: 0 9px; font-size: 14.5px; } .fresh { font-size: 12.5px; line-height: 1.25; text-align: right; }
@@ -164,7 +164,6 @@ dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--c
   .tabs button { flex: 1; padding: 0 2px; font-size: 14px; line-height: 1.2; border-bottom: 0; } .tabs button[aria-current] { border-top-color: var(--brand); }
   main { display: block; margin-bottom: calc(56px + env(safe-area-inset-bottom)); }
   #panel { position: absolute; inset: 0; border: 0; z-index: 3; } #mapbox { position: absolute; inset: 0; }
-  .tally { grid-template-columns: 1fr; }
   .pane { padding: 16px 16px 20px; } .own { padding: 4px 16px 90px; }
   [data-tab=find][data-view=map] #panel { display: none; }
   .seg-m { display: flex; align-items: center; justify-content: center; position: fixed; z-index: 4; left: 50%; transform: translateX(-50%); bottom: calc(70px + env(safe-area-inset-bottom)); height: 46px; padding: 0 20px; border-radius: 23px; border: 0; background: var(--brand); color: var(--brand-ink); font-weight: 650; box-shadow: var(--shadow); white-space: nowrap; }
