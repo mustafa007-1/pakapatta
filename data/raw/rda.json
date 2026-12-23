@@ -547,6 +547,7 @@
 "map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/fd15c619-7619-47e9-96f6-97f3390bc2d7-Saffron City.png"
 }
 ],
+"private": 36,
 "illegal": [
 {
 "name": "Fazaia Housing Scheme Tarnol",
@@ -4566,6 +4567,5 @@
 "updated": "2026-03-17",
 "map": null
 }
-],
-"private": 36
+]
 }
