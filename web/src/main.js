@@ -482,7 +482,7 @@ function fresh() {
 }
 function about() {
   const c = app.counts, y = app.yield;
-  dialog('Where this comes from', `<p>Everything is read again automatically every day. If a source is down, its last good copy stays and keeps its own date.</p>
+  dialog('Where this comes from', `<p>We try the property sites and official lists again every day. If a source is down or refuses, its last good copy stays and keeps its own date, shown below.</p>
     <table style="margin-top:12px"><thead><tr><th>What</th><th>Source</th><th>Last read</th></tr></thead><tbody>${Object.entries(SOURCES).map(([k, [what, who, url]]) => { const s = app.sources[k]; return `<tr><td>${what}</td><td>${out(url, who)}</td><td>${s?.at ? day(s.at) : 'Not yet'}${s?.failed ? '<br><span class="small">Last try failed</span>' : ''}</td></tr>`; }).join('')}</tbody></table>
     <h3>How homes are counted</h3><p>Graana showed ${c.listed.toLocaleString('en')} ads. We merged ${c.repeats.toLocaleString('en')} that repeat the same area, type, size, bedrooms and price, and left out ${plural(c.suspect, 'ad')} whose price is far from similar homes, usually a typing mistake, and ${plural(c.old, 'ad')} older than a year. That leaves ${c.homes.toLocaleString('en')} homes.</p>
     <h3>Prices</h3><p>“Typical” is the middle asking price, not the price a home finally sells for. A few homes make a weak average, so the number of homes is always shown.${y ? ` Where an area has only rents or only sale prices, “about” marks our estimate: homes here rent for about ${(y.rate * 100).toFixed(1)}% of their price a year, measured on ${y.pairs} area and bedroom pairs.` : ''} Sizes use 1 marla = ${MARLA} sq ft, as the property sites do. CDA and some societies use a larger marla.</p>
