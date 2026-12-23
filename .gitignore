@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+web/public/data/
+__pycache__/
+*.pyc
+*.tmp
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1598 @@
+{
+"61": {
+"name": "TopCity-1",
+"lat": 33.5783939,
+"lng": 72.8642732,
+"city": "Islamabad",
+"parent": null
+},
+"62": {
+"name": "G-11",
+"lat": 33.6693158,
+"lng": 72.9899273,
+"city": "Islamabad",
+"parent": null
+},
+"64": {
+"name": "Bani Gala",
+"lat": 33.7104856,
+"lng": 73.1538227,
+"city": "Islamabad",
+"parent": null
+},
+"65": {
+"name": "I-8/4",
+"lat": 33.6624245,
+"lng": 73.0723828,
+"city": "Islamabad",
+"parent": 582
+},
+"73": {
+"name": "Bahria Town Phase 7",
+"lat": 33.5320221,
+"lng": 73.1211803,
+"city": "Rawalpindi",
+"parent": 974
+},
+"78": {
+"name": "Murree Expressway",
+"lat": 33.8254869,
+"lng": 73.3337296,
+"city": "Islamabad",
+"parent": null
+},
+"79": {
+"name": "Defence Road",
+"lat": 33.5515731,
+"lng": 73.0645038,
+"city": "Rawalpindi",
+"parent": null
+},
+"81": {
+"name": "I-14",
+"lat": 33.611499,
+"lng": 72.9593386,
+"city": "Islamabad",
+"parent": null
+},
+"99": {
+"name": "G-10/4",
+"lat": 33.6767479,
+"lng": 73.0183588,
+"city": "Islamabad",
+"parent": 251
+},
+"101": {
+"name": "Gulberg Greens",
+"lat": 33.6109193,
+"lng": 73.1730403,
+"city": "Islamabad",
+"parent": 409
+},
+"102": {
+"name": "F-11/1",
+"lat": 33.6792947,
+"lng": 72.9888685,
+"city": "Islamabad",
+"parent": 235
+},
+"108": {
+"name": "Gulberg Residencia",
+"lat": 33.5997495,
+"lng": 73.2138444,
+"city": "Islamabad",
+"parent": 409
+},
+"111": {
+"name": "F-8",
+"lat": 33.7087009,
+"lng": 73.0396779,
+"city": "Islamabad",
+"parent": null
+},
+"121": {
+"name": "DHA Phase 2",
+"lat": 33.5276432,
+"lng": 73.1351745,
+"city": "Islamabad",
+"parent": 9131
+},
+"122": {
+"name": "F-7",
+"lat": 33.7201064,
+"lng": 73.048419,
+"city": "Islamabad",
+"parent": null
+},
+"124": {
+"name": "G-11/3",
+"lat": 33.6746236,
+"lng": 72.9956502,
+"city": "Islamabad",
+"parent": 62
+},
+"126": {
+"name": "Chakri Road",
+"lat": 33.5149669,
+"lng": 72.9541107,
+"city": "Rawalpindi",
+"parent": null
+},
+"130": {
+"name": "F-6/1",
+"lat": 33.7239173,
+"lng": 73.074469,
+"city": "Islamabad",
+"parent": 306
+},
+"139": {
+"name": "G-15",
+"lat": 33.6339728,
+"lng": 72.9228522,
+"city": "Islamabad",
+"parent": null
+},
+"141": {
+"name": "G-10/2",
+"lat": 33.6798677,
+"lng": 73.0064748,
+"city": "Islamabad",
+"parent": 251
+},
+"143": {
+"name": "E-11/1",
+"lat": 33.6949014,
+"lng": 72.9687206,
+"city": "Islamabad",
+"parent": 238
+},
+"147": {
+"name": "G-8",
+"lat": 33.6966886,
+"lng": 73.0419383,
+"city": "Islamabad",
+"parent": null
+},
+"156": {
+"name": "DHA Phase 5",
+"lat": 33.532181,
+"lng": 73.205145,
+"city": "Islamabad",
+"parent": 9131
+},
+"159": {
+"name": "G-10/3",
+"lat": 33.6850229,
+"lng": 73.0162484,
+"city": "Islamabad",
+"parent": 251
+},
+"169": {
+"name": "G-11/1",
+"lat": 33.6693158,
+"lng": 72.9899273,
+"city": "Islamabad",
+"parent": 62
+},
+"172": {
+"name": "E-11/3",
+"lat": 33.7007972,
+"lng": 72.9682017,
+"city": "Islamabad",
+"parent": 238
+},
+"177": {
+"name": "Bahria Enclave",
+"lat": 33.6956194,
+"lng": 73.2205263,
+"city": "Islamabad",
+"parent": null
+},
+"185": {
+"name": "Centaurus",
+"lat": 33.7079531,
+"lng": 73.0475499,
+"city": "Islamabad",
+"parent": 111
+},
+"188": {
+"name": "Bahria Town Phase 4",
+"lat": 33.5497783,
+"lng": 73.1305349,
+"city": "Islamabad",
+"parent": 975
+},
+"196": {
+"name": "Jinnah Garden",
+"lat": 33.5713678,
+"lng": 73.1619625,
+"city": "Islamabad",
+"parent": null
+},
+"197": {
+"name": "G-9 Markaz",
+"lat": 33.6880807,
+"lng": 73.0307727,
+"city": "Islamabad",
+"parent": 478
+},
+"221": {
+"name": "G-13",
+"lat": 33.6503798,
+"lng": 72.9544382,
+"city": "Islamabad",
+"parent": null
+},
+"234": {
+"name": "Bahria Town Phase 5",
+"lat": 33.5556284,
+"lng": 73.1334853,
+"city": "Islamabad",
+"parent": 975
+},
+"235": {
+"name": "F-11",
+"lat": 33.6834128,
+"lng": 72.9793971,
+"city": "Islamabad",
+"parent": null
+},
+"236": {
+"name": "G-11/2",
+"lat": 33.6693158,
+"lng": 72.9899273,
+"city": "Islamabad",
+"parent": 62
+},
+"238": {
+"name": "E-11",
+"lat": 33.6975159,
+"lng": 72.9682606,
+"city": "Islamabad",
+"parent": null
+},
+"239": {
+"name": "B-17",
+"lat": 33.5701032,
+"lng": 72.8216458,
+"city": "Islamabad",
+"parent": null
+},
+"240": {
+"name": "F-10",
+"lat": 33.6906883,
+"lng": 73.0057114,
+"city": "Islamabad",
+"parent": null
+},
+"241": {
+"name": "D-17",
+"lat": 33.6590508,
+"lng": 72.8588506,
+"city": "Islamabad",
+"parent": null
+},
+"243": {
+"name": "DHA Phase 1",
+"lat": 33.559278,
+"lng": 73.0882184,
+"city": "Islamabad",
+"parent": 250
+},
+"246": {
+"name": "PWD",
+"lat": 33.5715567,
+"lng": 73.138437,
+"city": "Islamabad",
+"parent": null
+},
+"248": {
+"name": "Korang Town",
+"lat": 33.5786265,
+"lng": 73.1353692,
+"city": "Islamabad",
+"parent": 129
+},
+"249": {
+"name": "Soan Garden",
+"lat": 33.5619827,
+"lng": 73.1423004,
+"city": "Islamabad",
+"parent": null
+},
+"251": {
+"name": "G-10",
+"lat": 33.6782688,
+"lng": 73.0070599,
+"city": "Islamabad",
+"parent": null
+},
+"252": {
+"name": "G-14",
+"lat": 33.6421394,
+"lng": 72.9362863,
+"city": "Islamabad",
+"parent": null
+},
+"253": {
+"name": "D-12",
+"lat": 33.7005594,
+"lng": 72.9400761,
+"city": "Islamabad",
+"parent": null
+},
+"258": {
+"name": "Bahria Town Phase 8",
+"lat": 33.4786425,
+"lng": 73.0788957,
+"city": "Rawalpindi",
+"parent": null
+},
+"261": {
+"name": "Bhara Kahu",
+"lat": 33.7402857,
+"lng": 73.1618365,
+"city": "Islamabad",
+"parent": null
+},
+"263": {
+"name": "CBR Town",
+"lat": 33.5575364,
+"lng": 73.1415543,
+"city": "Islamabad",
+"parent": null
+},
+"264": {
+"name": "Emaar Canyon Views",
+"lat": 33.5181068,
+"lng": 73.1825505,
+"city": "Islamabad",
+"parent": 129
+},
+"268": {
+"name": "Faisal Town, F-18",
+"lat": 33.615704,
+"lng": 72.865454,
+"city": "Islamabad",
+"parent": 194
+},
+"272": {
+"name": "Burma Town",
+"lat": 33.6438221,
+"lng": 73.1152426,
+"city": "Islamabad",
+"parent": 273
+},
+"274": {
+"name": "Simly Dam Road",
+"lat": 33.7079175,
+"lng": 73.2452109,
+"city": "Islamabad",
+"parent": null
+},
+"277": {
+"name": "Marwa Town",
+"lat": 33.627339,
+"lng": 73.1599633,
+"city": "Islamabad",
+"parent": null
+},
+"278": {
+"name": "Kuri Road",
+"lat": 33.678158,
+"lng": 73.1599854,
+"city": "Islamabad",
+"parent": null
+},
+"279": {
+"name": "Ali Pur",
+"lat": 33.6406236,
+"lng": 73.1777375,
+"city": "Islamabad",
+"parent": 273
+},
+"283": {
+"name": "Jhangi Syedan",
+"lat": 33.6163404,
+"lng": 72.937198,
+"city": "Islamabad",
+"parent": null
+},
+"289": {
+"name": "Koral Town",
+"lat": 33.6726015,
+"lng": 73.1391869,
+"city": "Islamabad",
+"parent": 129
+},
+"302": {
+"name": "Thanda Pani",
+"lat": 33.649654,
+"lng": 73.2142316,
+"city": "Islamabad",
+"parent": null
+},
+"306": {
+"name": "F-6",
+"lat": 33.7296892,
+"lng": 73.0745993,
+"city": "Islamabad",
+"parent": null
+},
+"307": {
+"name": "H-13",
+"lat": 33.6354458,
+"lng": 72.9658257,
+"city": "Islamabad",
+"parent": null
+},
+"308": {
+"name": "G-6",
+"lat": 33.7143881,
+"lng": 73.0771637,
+"city": "Islamabad",
+"parent": null
+},
+"309": {
+"name": "Misrial Road",
+"lat": 33.6032489,
+"lng": 72.9889726,
+"city": "Rawalpindi",
+"parent": null
+},
+"310": {
+"name": "Gulshan Abad",
+"lat": 33.5315625,
+"lng": 73.0516724,
+"city": "Rawalpindi",
+"parent": 565
+},
+"311": {
+"name": "Media Town",
+"lat": 33.562866,
+"lng": 73.1223677,
+"city": "Islamabad",
+"parent": 246
+},
+"312": {
+"name": "Peshawar Road",
+"lat": 33.6225115,
+"lng": 72.9735114,
+"city": "Rawalpindi",
+"parent": null
+},
+"314": {
+"name": "Chaklala Scheme",
+"lat": 33.5846565,
+"lng": 73.0837147,
+"city": "Rawalpindi",
+"parent": null
+},
+"316": {
+"name": "Lalazar",
+"lat": 33.5730498,
+"lng": 73.0537924,
+"city": "Rawalpindi",
+"parent": 332
+},
+"317": {
+"name": "Afshan Colony",
+"lat": 33.5955927,
+"lng": 73.0218044,
+"city": "Rawalpindi",
+"parent": 562
+},
+"319": {
+"name": "Quaid-e-Azam Colony",
+"lat": 33.5647919,
+"lng": 73.0184197,
+"city": "Rawalpindi",
+"parent": 1164
+},
+"322": {
+"name": "Harley Street",
+"lat": 33.5765933,
+"lng": 73.0420822,
+"city": "Rawalpindi",
+"parent": null
+},
+"323": {
+"name": "Gulistan Colony",
+"lat": 33.5695902,
+"lng": 73.0894837,
+"city": "Rawalpindi",
+"parent": 1699
+},
+"325": {
+"name": "Samarzar Housing Society",
+"lat": 33.5287492,
+"lng": 73.0421735,
+"city": "Rawalpindi",
+"parent": 565
+},
+"326": {
+"name": "Sher Zaman Colony",
+"lat": 33.5632111,
+"lng": 73.043021,
+"city": "Rawalpindi",
+"parent": 332
+},
+"336": {
+"name": "Sadiqa Abad",
+"lat": 33.6419806,
+"lng": 73.0747016,
+"city": "Rawalpindi",
+"parent": 331
+},
+"339": {
+"name": "Khayaban-e-Tanveer",
+"lat": 33.5843647,
+"lng": 73.0983407,
+"city": "Rawalpindi",
+"parent": 2015
+},
+"348": {
+"name": "Janjua Town",
+"lat": 33.5445976,
+"lng": 73.0538385,
+"city": "Rawalpindi",
+"parent": 565
+},
+"352": {
+"name": "Caltex Road",
+"lat": 33.5531551,
+"lng": 73.0664007,
+"city": "Rawalpindi",
+"parent": null
+},
+"363": {
+"name": "Chah Sultan",
+"lat": 33.6241251,
+"lng": 73.0718815,
+"city": "Rawalpindi",
+"parent": 331
+},
+"368": {
+"name": "Airport Road",
+"lat": 33.6078948,
+"lng": 73.1013711,
+"city": "Rawalpindi",
+"parent": null
+},
+"400": {
+"name": "Bahria Town Phase 2",
+"lat": 33.558659,
+"lng": 73.119582,
+"city": "Islamabad",
+"parent": 975
+},
+"401": {
+"name": "Bahria Town Phase 3",
+"lat": 33.553179,
+"lng": 73.116175,
+"city": "Islamabad",
+"parent": 975
+},
+"409": {
+"name": "Gulberg",
+"lat": 33.6125495,
+"lng": 73.1985381,
+"city": "Islamabad",
+"parent": null
+},
+"414": {
+"name": "Park View City",
+"lat": 33.720743,
+"lng": 73.221549,
+"city": "Islamabad",
+"parent": null
+},
+"416": {
+"name": "F-10 Markaz",
+"lat": 33.6952308,
+"lng": 73.0128546,
+"city": "Islamabad",
+"parent": 240
+},
+"418": {
+"name": "DHA Phase 4",
+"lat": 33.5213348,
+"lng": 73.0729934,
+"city": "Islamabad",
+"parent": 9131
+},
+"419": {
+"name": "DHA Valley",
+"lat": 33.531462,
+"lng": 73.182011,
+"city": "Islamabad",
+"parent": 9131
+},
+"420": {
+"name": "Bostan Valley",
+"lat": 33.5654666,
+"lng": 73.1017659,
+"city": "Rawalpindi",
+"parent": 565
+},
+"421": {
+"name": "DHA Phase 3",
+"lat": 33.5003801,
+"lng": 73.1443753,
+"city": "Islamabad",
+"parent": 9131
+},
+"423": {
+"name": "Capital Enclave",
+"lat": 33.57141,
+"lng": 73.1599079,
+"city": "Islamabad",
+"parent": 129
+},
+"426": {
+"name": "F-11/3",
+"lat": 33.6893675,
+"lng": 72.9881305,
+"city": "Islamabad",
+"parent": 235
+},
+"431": {
+"name": "Safari Villas 1",
+"lat": 33.574864,
+"lng": 73.1106183,
+"city": "Rawalpindi",
+"parent": 974
+},
+"432": {
+"name": "Airport Housing Society",
+"lat": 33.5948384,
+"lng": 73.1320101,
+"city": "Rawalpindi",
+"parent": null
+},
+"436": {
+"name": "Gulrez",
+"lat": 33.564346,
+"lng": 73.108167,
+"city": "Rawalpindi",
+"parent": null
+},
+"478": {
+"name": "G-9",
+"lat": 33.6882189,
+"lng": 73.0351424,
+"city": "Islamabad",
+"parent": null
+},
+"480": {
+"name": "G-5",
+"lat": 33.7218048,
+"lng": 73.0980773,
+"city": "Islamabad",
+"parent": null
+},
+"483": {
+"name": "I-16",
+"lat": 33.5937797,
+"lng": 72.9312921,
+"city": "Islamabad",
+"parent": null
+},
+"487": {
+"name": "DHA Homes",
+"lat": 33.4924907,
+"lng": 73.3008604,
+"city": "Islamabad",
+"parent": 9131
+},
+"525": {
+"name": "University Town",
+"lat": 33.5824901,
+"lng": 72.8899466,
+"city": "Islamabad",
+"parent": null
+},
+"548": {
+"name": "E-7",
+"lat": 33.729589,
+"lng": 73.0514457,
+"city": "Islamabad",
+"parent": null
+},
+"550": {
+"name": "G-7",
+"lat": 33.7039899,
+"lng": 73.068446,
+"city": "Islamabad",
+"parent": null
+},
+"562": {
+"name": "Range Road",
+"lat": 33.5990972,
+"lng": 73.0157625,
+"city": "Rawalpindi",
+"parent": null
+},
+"565": {
+"name": "Adyala Road",
+"lat": 33.4740507,
+"lng": 73.0150229,
+"city": "Rawalpindi",
+"parent": null
+},
+"582": {
+"name": "I-8",
+"lat": 33.6665915,
+"lng": 73.0710492,
+"city": "Islamabad",
+"parent": null
+},
+"597": {
+"name": "Askari 10",
+"lat": 33.5866209,
+"lng": 73.0781579,
+"city": "Rawalpindi",
+"parent": 2015
+},
+"599": {
+"name": "Askari 3",
+"lat": 33.587426,
+"lng": 73.081478,
+"city": "Rawalpindi",
+"parent": 2015
+},
+"810": {
+"name": "Jinnah Garden Phase 1",
+"lat": 33.5734191,
+"lng": 73.1733127,
+"city": "Islamabad",
+"parent": 196
+},
+"820": {
+"name": "E-11/2",
+"lat": 33.7010414,
+"lng": 72.9683148,
+"city": "Islamabad",
+"parent": 238
+},
+"823": {
+"name": "Chaklala Scheme 1",
+"lat": 33.5959248,
+"lng": 73.0766824,
+"city": "Rawalpindi",
+"parent": 314
+},
+"891": {
+"name": "E-11/4",
+"lat": 33.6951605,
+"lng": 72.9859162,
+"city": "Islamabad",
+"parent": 238
+},
+"961": {
+"name": "Arsalan Town",
+"lat": 33.643247,
+"lng": 73.2160825,
+"city": "Islamabad",
+"parent": 273
+},
+"974": {
+"name": "Bahria Town",
+"lat": 33.4786425,
+"lng": 73.0788957,
+"city": "Rawalpindi",
+"parent": null
+},
+"975": {
+"name": "Bahria Town",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": null
+},
+"979": {
+"name": "Girja Road",
+"lat": 33.5624114,
+"lng": 72.9734866,
+"city": "Rawalpindi",
+"parent": null
+},
+"1170": {
+"name": "DHA Phase 5, Sector B",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 156
+},
+"1223": {
+"name": "Multi Gardens, B-17, Block-E",
+"lat": 33.6883316,
+"lng": 72.7991478,
+"city": "Islamabad",
+"parent": 239
+},
+"1660": {
+"name": "Phase 8, Bahria Town, Sector F",
+"lat": 33.4803781,
+"lng": 73.1010282,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1663": {
+"name": "Phase 8, Bahria Town, Sector I",
+"lat": 33.4816903,
+"lng": 73.0715178,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1666": {
+"name": "Phase 8, Bahria Town, Sector L",
+"lat": 33.4759994,
+"lng": 73.0648774,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1667": {
+"name": "Phase 8, Bahria Town, Sector M",
+"lat": 33.4786425,
+"lng": 73.0788957,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1677": {
+"name": "Multi Gardens, B-17, Block-A",
+"lat": 33.6942261,
+"lng": 72.8264378,
+"city": "Islamabad",
+"parent": 239
+},
+"1678": {
+"name": "Multi Gardens, B-17, Block-D",
+"lat": 33.6785573,
+"lng": 72.811666,
+"city": "Islamabad",
+"parent": 239
+},
+"1679": {
+"name": "Multi Gardens, B-17, Block-C",
+"lat": 33.6798221,
+"lng": 72.8205292,
+"city": "Islamabad",
+"parent": 239
+},
+"1680": {
+"name": "Multi Gardens, B-17, Block-B",
+"lat": 33.6880777,
+"lng": 72.8308692,
+"city": "Islamabad",
+"parent": 239
+},
+"1712": {
+"name": "New Lalazar",
+"lat": 33.5601359,
+"lng": 73.0685665,
+"city": "Rawalpindi",
+"parent": 565
+},
+"1728": {
+"name": "Bahria Enclave, Sector A",
+"lat": 33.6921445,
+"lng": 73.2160825,
+"city": "Islamabad",
+"parent": 177
+},
+"1731": {
+"name": "Bahria Enclave, Sector B",
+"lat": 33.697598,
+"lng": 73.223951,
+"city": "Islamabad",
+"parent": 177
+},
+"1737": {
+"name": "F-7/1",
+"lat": 33.7160005,
+"lng": 73.0567611,
+"city": "Islamabad",
+"parent": 122
+},
+"1750": {
+"name": "Eighteen",
+"lat": 33.5997899,
+"lng": 72.8883466,
+"city": "Islamabad",
+"parent": 9113
+},
+"1762": {
+"name": "F-6/2",
+"lat": 33.731228,
+"lng": 73.0685665,
+"city": "Islamabad",
+"parent": 306
+},
+"1763": {
+"name": "F-6/3",
+"lat": 33.7351857,
+"lng": 73.0774202,
+"city": "Islamabad",
+"parent": 306
+},
+"1764": {
+"name": "F-6/4",
+"lat": 33.7278746,
+"lng": 73.0833224,
+"city": "Islamabad",
+"parent": 306
+},
+"1769": {
+"name": "F-7/2",
+"lat": 33.7233105,
+"lng": 73.0508582,
+"city": "Islamabad",
+"parent": 122
+},
+"1771": {
+"name": "F-8/3",
+"lat": 33.7166373,
+"lng": 73.0420036,
+"city": "Islamabad",
+"parent": 111
+},
+"1772": {
+"name": "F-8/4",
+"lat": 33.708912,
+"lng": 73.0449551,
+"city": "Islamabad",
+"parent": 111
+},
+"1773": {
+"name": "F-8/1",
+"lat": 33.7076654,
+"lng": 73.0361003,
+"city": "Islamabad",
+"parent": 111
+},
+"1775": {
+"name": "F-10/1",
+"lat": 33.6868058,
+"lng": 73.0036295,
+"city": "Islamabad",
+"parent": 240
+},
+"1776": {
+"name": "F-10/2",
+"lat": 33.691817,
+"lng": 73.0006774,
+"city": "Islamabad",
+"parent": 240
+},
+"1778": {
+"name": "F-10/3",
+"lat": 33.6953638,
+"lng": 73.0065816,
+"city": "Islamabad",
+"parent": 240
+},
+"1779": {
+"name": "F-10/4",
+"lat": 33.6903525,
+"lng": 73.0095336,
+"city": "Islamabad",
+"parent": 240
+},
+"1780": {
+"name": "G-11/4",
+"lat": 33.6678062,
+"lng": 73.0036295,
+"city": "Islamabad",
+"parent": 62
+},
+"1781": {
+"name": "G-10/1",
+"lat": 33.6717693,
+"lng": 73.0124856,
+"city": "Islamabad",
+"parent": 251
+},
+"1782": {
+"name": "G-9/1",
+"lat": 33.6824079,
+"lng": 73.0301968,
+"city": "Islamabad",
+"parent": 478
+},
+"1785": {
+"name": "G-9/3",
+"lat": 33.694096,
+"lng": 73.0361003,
+"city": "Islamabad",
+"parent": 478
+},
+"1786": {
+"name": "G-9/4",
+"lat": 33.6863689,
+"lng": 73.0390519,
+"city": "Islamabad",
+"parent": 478
+},
+"1787": {
+"name": "G-8/1",
+"lat": 33.6907445,
+"lng": 73.0508582,
+"city": "Islamabad",
+"parent": 147
+},
+"1789": {
+"name": "G-8/2",
+"lat": 33.6980565,
+"lng": 73.0449551,
+"city": "Islamabad",
+"parent": 147
+},
+"1796": {
+"name": "G-8 Markaz",
+"lat": 33.6967477,
+"lng": 73.0501203,
+"city": "Islamabad",
+"parent": 147
+},
+"1803": {
+"name": "I-8/1",
+"lat": 33.6614381,
+"lng": 73.0693043,
+"city": "Islamabad",
+"parent": 582
+},
+"1804": {
+"name": "I-8/2",
+"lat": 33.668229,
+"lng": 73.0661629,
+"city": "Islamabad",
+"parent": 582
+},
+"1805": {
+"name": "I-8/3",
+"lat": 33.6727596,
+"lng": 73.0774202,
+"city": "Islamabad",
+"parent": 582
+},
+"1806": {
+"name": "I-9/1",
+"lat": 33.6531516,
+"lng": 73.0538097,
+"city": "Islamabad",
+"parent": 476
+},
+"1811": {
+"name": "I-10/2",
+"lat": 33.6498303,
+"lng": 73.0301968,
+"city": "Islamabad",
+"parent": 175
+},
+"1813": {
+"name": "I-10/4",
+"lat": 33.6464758,
+"lng": 73.0449551,
+"city": "Islamabad",
+"parent": 175
+},
+"1827": {
+"name": "G-13/1",
+"lat": 33.6456828,
+"lng": 72.9622965,
+"city": "Islamabad",
+"parent": 221
+},
+"1828": {
+"name": "G-13/2",
+"lat": 33.6502772,
+"lng": 72.9563912,
+"city": "Islamabad",
+"parent": 221
+},
+"1829": {
+"name": "G-13/3",
+"lat": 33.6569584,
+"lng": 72.9652491,
+"city": "Islamabad",
+"parent": 221
+},
+"1830": {
+"name": "G-13/4",
+"lat": 33.649232,
+"lng": 72.9682017,
+"city": "Islamabad",
+"parent": 221
+},
+"1835": {
+"name": "G-14/4",
+"lat": 33.6463097,
+"lng": 72.947533,
+"city": "Islamabad",
+"parent": 252
+},
+"1836": {
+"name": "G-15/1",
+"lat": 33.626677,
+"lng": 72.9239095,
+"city": "Islamabad",
+"parent": 139
+},
+"1837": {
+"name": "G-15/2",
+"lat": 33.6339845,
+"lng": 72.9180032,
+"city": "Islamabad",
+"parent": 139
+},
+"1838": {
+"name": "G-15/3",
+"lat": 33.6381101,
+"lng": 72.9231712,
+"city": "Islamabad",
+"parent": 139
+},
+"1840": {
+"name": "F-11/2",
+"lat": 33.6834717,
+"lng": 72.9800115,
+"city": "Islamabad",
+"parent": 235
+},
+"1860": {
+"name": "D-12/1",
+"lat": 33.6974545,
+"lng": 72.9445802,
+"city": "Islamabad",
+"parent": 253
+},
+"1861": {
+"name": "D-12/2",
+"lat": 33.7024623,
+"lng": 72.9416274,
+"city": "Islamabad",
+"parent": 253
+},
+"1862": {
+"name": "D-12/3",
+"lat": 33.7064297,
+"lng": 72.9504858,
+"city": "Islamabad",
+"parent": 253
+},
+"1863": {
+"name": "D-12/4",
+"lat": 33.7018396,
+"lng": 72.9563912,
+"city": "Islamabad",
+"parent": 253
+},
+"1872": {
+"name": null,
+"lat": null,
+"lng": null,
+"city": null,
+"parent": null
+},
+"1876": {
+"name": "I-16/3",
+"lat": 33.5984803,
+"lng": 72.9357215,
+"city": "Islamabad",
+"parent": 483
+},
+"1921": {
+"name": "6th Road",
+"lat": 33.6429058,
+"lng": 73.0681301,
+"city": "Rawalpindi",
+"parent": 166
+},
+"1926": {
+"name": "Multi Gardens, B-17, Block-F",
+"lat": 33.6800773,
+"lng": 72.7910167,
+"city": "Islamabad",
+"parent": 239
+},
+"1959": {
+"name": "Punjab Government Servants Housing Foundation Rawalpindi (PGSHF)",
+"lat": 33.5174259,
+"lng": 73.046937,
+"city": "Rawalpindi",
+"parent": 565
+},
+"1971": {
+"name": "Morgah",
+"lat": 33.5547882,
+"lng": 73.0788957,
+"city": "Rawalpindi",
+"parent": 1699
+},
+"1979": {
+"name": "Bahria Town Phase 8, Block Rafi",
+"lat": 33.5029161,
+"lng": 73.1040037,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1980": {
+"name": "Bahria Town Phase 8, Abu Bakar Block",
+"lat": 33.4962889,
+"lng": 73.098076,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1981": {
+"name": "Bahria Town Phase 8, Block Umer",
+"lat": 33.4862296,
+"lng": 73.1039768,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1982": {
+"name": "Bahria Town Phase 8, Block Usman",
+"lat": 33.487715,
+"lng": 73.0951256,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1983": {
+"name": "Bahria Town Phase 8, Block Ali",
+"lat": 33.4917527,
+"lng": 73.0899623,
+"city": "Rawalpindi",
+"parent": 258
+},
+"1984": {
+"name": "Gulrez Phase 2",
+"lat": 33.5600732,
+"lng": 73.1069326,
+"city": "Rawalpindi",
+"parent": 436
+},
+"1995": {
+"name": "Ghauri Garden",
+"lat": 33.6329247,
+"lng": 73.1371719,
+"city": "Islamabad",
+"parent": 259
+},
+"2012": {
+"name": "Baqir Colony",
+"lat": 33.5575118,
+"lng": 73.0430933,
+"city": "Rawalpindi",
+"parent": 332
+},
+"2128": {
+"name": "Bahria Town Phase 8, Sector F1",
+"lat": 33.48609929307354,
+"lng": 73.11045305265166,
+"city": "Rawalpindi",
+"parent": 258
+},
+"2139": {
+"name": "Media Town, Block D",
+"lat": 33.5589523,
+"lng": 73.1251639,
+"city": "Islamabad",
+"parent": 311
+},
+"2145": {
+"name": "CBR Town, Block C",
+"lat": 33.5582045,
+"lng": 73.1374025,
+"city": "Islamabad",
+"parent": 263
+},
+"2147": {
+"name": "Soan Garden, Block A",
+"lat": 33.5694278,
+"lng": 73.1485224,
+"city": "Islamabad",
+"parent": 249
+},
+"2148": {
+"name": "Soan Garden, Block B",
+"lat": 33.5668708,
+"lng": 73.1458645,
+"city": "Islamabad",
+"parent": 249
+},
+"2149": {
+"name": "Soan Garden, Block C",
+"lat": 33.563208,
+"lng": 73.1463931,
+"city": "Islamabad",
+"parent": 249
+},
+"2152": {
+"name": "Soan Garden, Block F",
+"lat": 33.5597048,
+"lng": 73.1578251,
+"city": "Islamabad",
+"parent": 249
+},
+"2154": {
+"name": "Soan Garden, Block H",
+"lat": 33.563208,
+"lng": 73.1463931,
+"city": "Islamabad",
+"parent": 249
+},
+"2170": {
+"name": "National Police Foundation, Block C",
+"lat": 33.5719002,
+"lng": 73.1294486,
+"city": "Islamabad",
+"parent": 262
+},
+"2173": {
+"name": "Sector O-9, National Police Foundation",
+"lat": 33.5672752,
+"lng": 73.1304012,
+"city": "Islamabad",
+"parent": 262
+},
+"2190": {
+"name": "Taramri Chowk",
+"lat": 33.7182,
+"lng": 73.0605,
+"city": "Islamabad",
+"parent": 273
+},
+"2229": {
+"name": "DHA Phase 6",
+"lat": 33.5298143,
+"lng": 73.2538997,
+"city": "Islamabad",
+"parent": 9131
+},
+"2247": {
+"name": "Hill View Road",
+"lat": 33.4740507,
+"lng": 73.0150229,
+"city": "Rawalpindi",
+"parent": null
+},
+"2264": {
+"name": "Zarkon Heights",
+"lat": 33.6372939,
+"lng": 72.9273113,
+"city": "Islamabad",
+"parent": 139
+},
+"2319": {
+"name": "Tench Bhata",
+"lat": 33.5842311,
+"lng": 73.0314578,
+"city": "Rawalpindi",
+"parent": 562
+},
+"2328": {
+"name": "Bahria Enclave, Sector G",
+"lat": 33.68465,
+"lng": 73.23898,
+"city": "Islamabad",
+"parent": 177
+},
+"2393": {
+"name": "Kahuta",
+"lat": 33.5898594,
+"lng": 73.3723144,
+"city": "Islamabad",
+"parent": 162
+},
+"3314": {
+"name": "Ghouri Town",
+"lat": 33.6218856,
+"lng": 73.1227399,
+"city": "Islamabad",
+"parent": 259
+},
+"3331": {
+"name": "Bahria Town Phase 8 Overseas Sector-1",
+"lat": 33.5095183,
+"lng": 73.0754888,
+"city": "Rawalpindi",
+"parent": 258
+},
+"3332": {
+"name": "Bahria Town Phase 8 Overseas Sector-2",
+"lat": null,
+"lng": null,
+"city": "Rawalpindi",
+"parent": 258
+},
+"3334": {
+"name": "Bahria Town Phase 8 Overseas Sector-3",
+"lat": null,
+"lng": null,
+"city": "Rawalpindi",
+"parent": 258
+},
+"3559": {
+"name": "Bahria Town Phase 8-Khalid Block",
+"lat": 33.4984628,
+"lng": 73.1119565,
+"city": "Rawalpindi",
+"parent": 258
+},
+"3587": {
+"name": "Awais Block-Bahria Town Phase 8",
+"lat": 33.4879192,
+"lng": 73.0727291,
+"city": "Rawalpindi",
+"parent": 258
+},
+"4282": {
+"name": "Bahria Town Phase 8, Sector A",
+"lat": 33.5000903,
+"lng": 73.0306062,
+"city": "Rawalpindi",
+"parent": 258
+},
+"4313": {
+"name": "Defence Villas",
+"lat": 33.5305086,
+"lng": 73.0888511,
+"city": "Islamabad",
+"parent": 250
+},
+"5078": {
+"name": "Zammar Valley",
+"lat": 33.6017861,
+"lng": 72.9029111,
+"city": "Islamabad",
+"parent": 59
+},
+"5633": {
+"name": "Peer Mehr Ali Shah Town, Rawalpindi",
+"lat": 33.5473288,
+"lng": 72.9905041,
+"city": "Rawalpindi",
+"parent": 126
+},
+"6011": {
+"name": "Faisal Margalla City",
+"lat": 33.6886352,
+"lng": 72.801029,
+"city": "Islamabad",
+"parent": null
+},
+"6936": {
+"name": "Bahria Town Phase 8 Lakeview block",
+"lat": 33.4979226,
+"lng": 73.0889742,
+"city": "Rawalpindi",
+"parent": 258
+},
+"7182": {
+"name": "Multi Garden, B-17",
+"lat": 33.6851321,
+"lng": 72.7984141,
+"city": "Islamabad",
+"parent": 239
+},
+"7229": {
+"name": "i-14/3",
+"lat": 33.6166202,
+"lng": 72.964959,
+"city": "Islamabad",
+"parent": 81
+},
+"7286": {
+"name": "Kiyani Town Lehtrar Road Islamabad",
+"lat": 33.6365184,
+"lng": 73.2164926,
+"city": "Islamabad",
+"parent": 273
+},
+"7659": {
+"name": "Gorakhpur Adyala Road",
+"lat": 33.4776534,
+"lng": 73.0360277,
+"city": "Rawalpindi",
+"parent": 565
+},
+"7867": {
+"name": "Airport Housing Society, Sector 3",
+"lat": null,
+"lng": null,
+"city": "Rawalpindi",
+"parent": 432
+},
+"8334": {
+"name": "Snober City",
+"lat": 33.4740507,
+"lng": 73.0150229,
+"city": "Rawalpindi",
+"parent": 565
+},
+"10045": {
+"name": "Al Mustafa Towers",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 240
+},
+"10047": {
+"name": "Sukh Chayn",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 240
+},
+"10054": {
+"name": "Golden Heights",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 235
+},
+"10061": {
+"name": "Sughra Tower",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 235
+},
+"10447": {
+"name": "Capital Residencia",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 238
+},
+"10448": {
+"name": "The Veranda Residencia",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 238
+},
+"10449": {
+"name": "Khudadad Heights",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 238
+},
+"10488": {
+"name": "Zara Heights",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 307
+},
+"10536": {
+"name": "Warda Hamna Residencia",
+"lat": null,
+"lng": null,
+"city": "Islamabad",
+"parent": 62
+},
+"13027": {
+"name": "I-14/2",
+"lat": 33.612381,
+"lng": 72.9496789,
+"city": "Islamabad",
+"parent": 81
+},
+"13028": {
+"name": "I-14/4",
+"lat": 33.6080236,
+"lng": 72.9619505,
+"city": "Islamabad",
+"parent": 81
+},
+"13221": {
+"name": null,
+"lat": null,
+"lng": null,
+"city": null,
+"parent": null
+}
+}

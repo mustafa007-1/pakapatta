@@ -1,0 +1,4571 @@
+{
+"approved": [
+{
+"name": "Pakistan Employees Cooperative Housing Society (PECHS)",
+"location": "Mohri Khatran and Gurbal",
+"note": "lop approved on area of 3489 kanals.",
+"updated": "2026-08-10",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/26e1d0e4-f1a7-4db5-84b4-625b4c24542c-PECHscheme.JPG.jpeg"
+},
+{
+"name": "Al Haram City Phase 1",
+"location": "Kolian Par, Chakri Road",
+"note": "lop approved",
+"updated": "2026-07-01",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c8cbe0a8-61bc-4aa0-95a2-ad655f4bdd43-Al Haram City Phase 1 Part 1.jpg"
+},
+{
+"name": "Kingdom valley",
+"location": "mouza choora",
+"note": "approved by phata over 103 kanal 15 marlas",
+"updated": "2025-12-30",
+"map": null
+},
+{
+"name": "Forest town",
+"location": "Chak beli khan road",
+"note": "approved by phata",
+"updated": "2025-12-30",
+"map": null
+},
+{
+"name": "Tariq Sharif Smart City",
+"location": "Barki Chohan & Dhoury",
+"note": "approved by phata on 763 kanals & 08 marlas",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Prism Town",
+"location": "Doulial",
+"note": "approved by phata over 102 kanal",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "OGDC Housing Scoiety",
+"location": "Hakla",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Lake Vista Residenica",
+"location": "Dhok Abdullah",
+"note": "scheme in rda jurisdiction but approved by tma potohar town (also advertised illegally as rawal city) illegal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/939f90cb-d028-4841-9635-6ca7f315d933-Lake Vista Residenica.png"
+},
+{
+"name": "T & T Employees Cooperative Housing Society",
+"location": "Dhagal",
+"note": "town planning approved",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/d31a73a0-4f85-4b5c-923f-ef0c31d1b00b-T & T Employees Cooperative Housing Society.jpg"
+},
+{
+"name": "Faisal Hills-II",
+"location": "Ban Bhola, Thatta Khalil, Jalala & Bhalot Tehsil Taxila",
+"note": "town planning approved over 7300 kanal, transfer & mortgage deed is under process",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/31870ed5-1101-45cc-af09-7d8498f18afe-Faisal Hills-II.png"
+},
+{
+"name": "Al-Khan Enclave",
+"location": "Lab Thatho, Tehsil Taxila",
+"note": "town planning approved over 104 kanal, transfer & mortgage deed is under process",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/ecfb5b2a-a8af-4a86-83f7-f8e3103d7c91-Al-Khan Enclave.jpg"
+},
+{
+"name": "Taj Residencia",
+"location": "Mouza Kaak, Sheikhpur Rawalpindi",
+"note": "lop approved over an area of 2424.70 kanal, whereas sanction letter withdrawn.",
+"updated": "2026-12-19",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/0a61efa4-08a1-48e7-9fde-9fff501b3b79-Taj Residencia.jpg"
+},
+{
+"name": "Bahria Town Phase-VIII",
+"location": "shahpur",
+"note": "town planning approved over 5954 kanal (transfer deed & bank guarantee submitted in place of mortgage deed)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/f26966a5-7fe2-49c8-b4d3-86c2869c02d8-Bahria Town Phase-VIII.jpg"
+},
+{
+"name": "Marble Arch Enclave",
+"location": "Mouza Jattal & Pind Dadu",
+"note": "final noc issued over 1278.5 kanals",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/56ad5591-ee26-4cc3-8ce8-7458c1b61fd7-Marble Arch Enclave.jpg"
+},
+{
+"name": "Utility Cooperative Employees Housing society",
+"location": "Manga",
+"note": "final sanction is not granted.",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Commoners Sky Garden",
+"location": "Menghle & Kathar, Angoori",
+"note": "final noc issued.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/e4fa27f0-ba94-41da-853b-92621dde7acc-Commoners Sky Garden.jpg"
+},
+{
+"name": "Faisal Margalla City",
+"location": "Dhoke Jando & Choker",
+"note": "final noc issued over an area measuring 3671.41 kanals",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/de7e39d3-f117-4fef-94c5-a2cd11f4ae66-Faisal Margalla City.jpg"
+},
+{
+"name": "Faisal Hills",
+"location": "Pind Gondal, Dhoke Syedo, Mohra Shahwali",
+"note": "final noc issued over an area of measuring 11823 kanals",
+"updated": "2026-03-31",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/ad6e15bd-6867-4582-9d16-e8587e579aff-ff67a0b8-a978-4618-a944-ba39f8077951-Faisal Hills.jpg"
+},
+{
+"name": "New City Housing Scheme (Phase-II)",
+"location": "Taxila",
+"note": "approved by tma hassan abdal over 1832 kanal, planning permission for 2005 kanal is under process in rda",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawalpindi Railway Employees Cooperate Housing Society",
+"location": "Lohi Bher",
+"note": "final sanction is not granted.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/df97a84d-b7c2-44dc-90b4-c09f3aa25b40-Rawalpindi Railway Employees Cooperate Housing Society.jpg"
+},
+{
+"name": "Shifa Cooperative Housing Scheme",
+"location": "Gangal",
+"note": "town planning approved over 206 kanal ( transfer deed is submitted but mortgaged deed is pending)",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/81e4d28e-0e66-4249-a4f9-c3a7f948122e-Rawalpindi Railway Employees Cooperate Housing Society.jpg"
+},
+{
+"name": "Rail view Housing Scheme",
+"location": "Chaklala",
+"note": "town planning approved over 183.54 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c13d0b07-5a3f-4f42-aeb0-9e44b86b47a2-Rail view Housing Scheme.jpg"
+},
+{
+"name": "Judicial Employees Cooperative Housing Society",
+"location": "Gangal",
+"note": "town planning approved over 305.87 kanal. scheme is complete at site and completion certificate is issued.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/0bcb659c-f251-461c-bb38-bb856406af49-Judicial Employees Cooperative Housing Society.jpg"
+},
+{
+"name": "Fizaia Housing Scheme",
+"location": "Gangal",
+"note": "town planning approved over 461 kanal (tranfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/2635d5c4-c269-4ea6-ad01-0098633c8c94-Fizaia Housing Scheme.jpg"
+},
+{
+"name": "Doctors Town Cooperative Housing Society",
+"location": "Lohi Bher",
+"note": "town planning approved over 387.43 kanal (tranfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/ee54dfd9-412e-4c61-814d-cc9bfcdbe6ce-Doctors Town Cooperative Housing Society.jpg"
+},
+{
+"name": "PARC Cooperative Housing Scheme",
+"location": "Bagga Sheikhan",
+"note": "town planning approved over 501.70 kanal (transfer & mortgage deed is submitted)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/21a0164a-e0ec-495d-bc99-83e34c722826-PARC Cooperative Housing Scheme.jpg"
+},
+{
+"name": "Municipal Corporation Co-operative Housing Scheme (Sector A&B)",
+"location": "Bagga Sheikhan",
+"note": "society is merged in dha.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/bb192f98-ee29-42b6-8154-7af65831426d-Municipal Corporation Co-operative Housing Scheme (Sector A&B).jpg"
+},
+{
+"name": "Golden Jubilee Cooperative Housing",
+"location": "Kotha Kalan",
+"note": "town planning approved over 291 kanal (transfer & mortgage deed is under process)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/2981906c-5dd8-47ca-ac57-b442b7287c51-Golden Jubilee Cooperative Housing.jpg"
+},
+{
+"name": "Bahria Paradise",
+"location": "Kotha Kalan",
+"note": "town planning approved over 164.64 kanal however scheme now falls in the area of ict",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/7f9e073f-a179-4e89-8bff-220bcf96f520-Bahria Paradise.jpg"
+},
+{
+"name": "Eastridge Housing Scheme",
+"location": "Kotha Kalan",
+"note": "town planning approved over 391.59 kanal (transfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/0260cdec-c494-49d1-9afa-696dbfddadae-Eastridge Housing Scheme.jpg"
+},
+{
+"name": "Safari Villas-II",
+"location": "Kotha Kalan",
+"note": "town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/968d01d7-9f81-4b25-85aa-cb7250c31cd0-Safari Villas-II.jpg"
+},
+{
+"name": "Army Welfare Housing Scheme (Defense-I)",
+"location": "Morgah, Kotha Kalan",
+"note": "phase-i is merged in dha",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c2cd5623-b90b-43f3-b2e0-e4d6ef8cc9ea-Army Welfare Housing Scheme (Defense-I).jpg"
+},
+{
+"name": "Rabia Bangalows",
+"location": "Kotha Kalan",
+"note": "town planning approved over 52.20 kanal (transfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/47a7e90e-cc66-46c3-9f30-766779022ae9-Rabia Bangalows.jpg"
+},
+{
+"name": "Bahria Town (Phase- I,II & III (Partially)",
+"location": "Kotha Kalan",
+"note": "town planning approved over 2368.14 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/b51c7ed2-1926-4ae7-af97-0965e42dfb1a-Bahria Town (Phase- I,II & III (Partially).jpg"
+},
+{
+"name": "Safari Enclave II (Land Sub Division)",
+"location": "Dhagal",
+"note": "sub-division is approved at an area measuring 98 kanal.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/4e6b986c-7f56-42b4-be47-766e05108508-Safari Enclave II (Land Sub Division).jpg"
+},
+{
+"name": "Bostan Avenue Housing Scheme",
+"location": "Kotha Kalan",
+"note": "town planning approved over 312.87 kanal (transfer & mortage deed is pending)",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/834a5e36-0114-439c-8909-a9b9849d75a8-Bostan Avenue Housing Scheme.jpg"
+},
+{
+"name": "Safari Villas-I",
+"location": "Kotha Kalan",
+"note": "town planning approved over 562.05 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/5752d1d9-31f6-4984-919a-4fdbab28a890-Safari Villas-I.jpg"
+},
+{
+"name": "Sanober City",
+"location": "Kalri, Kalyal",
+"note": "town planning approved over 407.35 kanal ( transfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/b1008425-07a8-4c8f-b5dd-0e048168fd35-Sanober City.jpg"
+},
+{
+"name": "Clifton Town",
+"location": "Kalri",
+"note": "town planning approved over 700 kanal (transfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/08e107a3-f25c-4df2-8c0c-2bc791d5b6c4-Clifton Town.jpg"
+},
+{
+"name": "Revenue Employees Cooperative Housing Society",
+"location": "Morgah",
+"note": "town planning approved by rda. scheme sold to ghq (askari 14)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/15b75c02-481f-4ef5-b778-1723d9e4160a-Revenue Employees Cooperative Housing Society.jpg"
+},
+{
+"name": "Kehkashan Town",
+"location": "Shahpur",
+"note": "town planning approved over 405.36 kanal (transfer deed is submitted but mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/ca15edc5-73f1-4c0f-b71c-c1a50f909616-Kehkashan Town.jpg"
+},
+{
+"name": "Abad Cooperative Housing Society(Gulshan-a-Abad)",
+"location": "Kaliyal",
+"note": "town planning approved over 2500 kanal (transfer & mortgage deed is pending) extension & sector 4 is illegal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/063d02ce-ad98-409c-aa44-cda5a3249ebd-Abad Cooperative Housing Society(Gulshan-a-Abad).jpg"
+},
+{
+"name": "Garden Villas",
+"location": "Dhagal",
+"note": "town planning approved over 1342.50 kanal (merged in dha)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/44f7977d-a6f1-4af8-90a1-4705b905e7ea-Garden Villas.jpg"
+},
+{
+"name": "Bahria Town Phase- VIII",
+"location": "Gali",
+"note": "lop approved over 11545.85 kanal",
+"updated": "2026-06-13",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/15ea9e4a-78ce-4937-9401-c7827230aada-Bahria Town Phase- VIII.jpg"
+},
+{
+"name": "CBR Town Phase-II",
+"location": "Kot Kolian",
+"note": "town planning approved over 1388.40 kanal (transfer deed is submitted but mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/fa824028-b728-4243-bed3-97f8d074c271-CBR Town Phase-II.jpg"
+},
+{
+"name": "Kohsar View Housing Project",
+"location": "Lakkhu",
+"note": "town planning approved over 600 kanal (transfer & mortgage deed is under process)",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/8a8d85e5-c9b7-4f24-a3f3-01b3ad369809-Kohsar View Housing Project.jpg"
+},
+{
+"name": "Gulshan-e-Fatima",
+"location": "Rupa",
+"note": "town planning approved over 279 kanal (transfer & mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/3ff1fa55-b3eb-4411-a4a6-05940bb9f815-Gulshan-e-Fatima.jpg"
+},
+{
+"name": "Foreign Office Employees Cooperative Housing Society",
+"location": "Lakhu, Rupa, Pind Nasrala",
+"note": "town planning approved over 1638.50 kanal (transfer deed is submitted but mortgage deed pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/a7059200-52e1-48bb-98c8-0820d9b68b64-Foreign Office Employees Cooperative Housing Society.jpg"
+},
+{
+"name": "Up-Country Enclosure",
+"location": "Kot Kolian, Rupa, Jataal",
+"note": "town planning approved over 2014.42 kanal (transfer deed is submitted but mortgage deed is pending)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c883e463-c815-4c80-857c-fe564409d7ce-Up-Country Enclosure.jpg"
+},
+{
+"name": "University Town",
+"location": "Bajnial",
+"note": "town planning approved over 3454 kanal (transfer & mortgage deed is under process)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/223b9dc8-565e-45c7-a798-8f7ef694404e-University Town.jpg"
+},
+{
+"name": "Tarnol Housing Scheme",
+"location": "Pind Nasrallah & Chahan",
+"note": "approved by district council over 3828 kanal however not endorsed by rda yet (revised & extension is under process)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/7067ba99-22b4-4b87-9344-cc0f356e1dda-Tarnol Housing Scheme.jpg"
+},
+{
+"name": "Shalimar Town",
+"location": "Pind Nasrala & Chahan",
+"note": "final sanction issued over 915.8 kanal",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/d6131aae-d616-49c5-ad7e-25ac03a155a9-Shalimar Town.jpg"
+},
+{
+"name": "Khudadad City including Airport enclave",
+"location": "Pind Nasrala",
+"note": "revised town planning approved over 1351 kanals",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/00c37641-4a8b-48f9-a706-2641052bd4ba-Khudadad City including Airport enclave.jpg"
+},
+{
+"name": "Pakistan Atomic Energy Employees Cooperative Housing Society",
+"location": "AbbanChak",
+"note": "approved by tma court case",
+"updated": "2026-06-08",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/63e553be-b484-4ae2-a603-c42063a96f37-Pakistan Atomic Energy Employees Cooperative Housing Society.jpg"
+},
+{
+"name": "Silver City",
+"location": "Ghariba, Jattal & Ranial",
+"note": "final noc issued over an area of 241.14 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/2cac7340-2965-4089-aeeb-4099f5211d24-Silver City.jpg"
+},
+{
+"name": "Qurtaba City",
+"location": "kolian hameed, chakra chakri road",
+"note": "approved by tma over 7148 kanala but extension is illegal",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/8bec5174-4da7-4504-8b3f-25c3363c42bf-Qurtaba City.jpg"
+},
+{
+"name": "Shahbaz Villas (land sub-division)",
+"location": "Kotha Kalan",
+"note": "approved over 2.5 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/729920ea-3c3d-40bc-a12c-55a3ecfd8211-Shahbaz Villas (land sub-division).jpg"
+},
+{
+"name": "French Housing Scheme",
+"location": "Dhagal",
+"note": "town planning approved over 101 kanal (transfer & mortgage deed is under process)",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kohistan Enclave",
+"location": "Sagra Brahama",
+"note": "approved over an area measuring 599 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c26e7cef-b9a6-4b0f-aa0d-b3ab869ad59b-Kohistan Enclave.jpg"
+},
+{
+"name": "Multi Gardens",
+"location": "bhadana khurd, chokar, dhok jando & Thatha Khalil",
+"note": "approved over 19263.4 kanal, transfer & mortgage deed is under process",
+"updated": "2026-06-02",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/744f0fc4-8a49-4e71-9257-40eba65edd47-Multi Gardens.jpg"
+},
+{
+"name": "Rabia Residency",
+"location": "Chahan, Chakri road",
+"note": "approved by tma over 314.37 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/0e5847ab-cbc2-464f-b73b-f7730cd89485-Rabia Residency.jpg"
+},
+{
+"name": "Banker City (court case)",
+"location": "Nukriali, Adyala",
+"note": "approved over an area measuring 212.99",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/87b9e24f-71a0-4153-8d03-0dbdbbd54e2f-Banker City (court case).jpg"
+},
+{
+"name": "Pakistan Govt. Employees cooperative housing society",
+"location": "Jonial, Rawat road",
+"note": "approved over an area measuring 330.92 kanal",
+"updated": "2026-06-15",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/df7088e6-4d4e-4350-885a-e58d338e3f0c-Pakistan Govt. Employees cooperative housing society.jpg"
+},
+{
+"name": "Safari Valley",
+"location": "Gali, Adyala road",
+"note": "approved by tma over 6199.81 kanal (revised plan is under processin rda)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/d7e96e8d-ebdc-44dd-bfe3-1c1c4226a73e-Safari Valley.jpg"
+},
+{
+"name": "PIA Officers Cooperative Housing Society",
+"location": "Adyala",
+"note": "approved over an area measuring 1212",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/f1201ab2-9e53-4b6b-ad5c-f093b401522b-PIA Officers Cooperative Housing Society.jpg"
+},
+{
+"name": "Pakistan Employees Cooperative Housing Society (PECHS) K, K-Ext, M Block",
+"location": "Mohri Khatran and Gurbal",
+"note": "town planning approved over 1576 kanal (transfer & mortgage deed in process)",
+"updated": "2026-08-10",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/2b1664a0-6932-4452-b5c8-5cf41983cdeb-Pakistan Employees Cooperative Housing Society K, K-Ext, M.jpg"
+},
+{
+"name": "Faisal Town (Rev & Extension)",
+"location": "Chahan, Barkat, Pind Nasralla & Noughazi",
+"note": "final noc issued over an area measuring 4735.90 kanals",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/8b47e6ab-aed4-44e9-b83e-48305f492845-Faisal Town (Rev & Extension).jpg"
+},
+{
+"name": "Capital Smart City",
+"location": "Chahan",
+"note": "approved over an area measuring 7376 kanal.",
+"updated": "2026-05-12",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/062aca7f-818a-4508-909b-a327607187b8-Capital Smart City.jpg"
+},
+{
+"name": "Taj Residencia (Extension)",
+"location": "Sheikhpur",
+"note": "lop approved over an area of 1907 kanal",
+"updated": "2026-12-16",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/4354fddc-2a89-4d9a-b966-e2661bcb254b-Taj Residencia (Extension).jpg"
+},
+{
+"name": "Eighteen (Elite Reverie)",
+"location": "Mouza Bajnial, Bhamra",
+"note": "town planning approved over 4839 kanal (transfer & mortgage deed is under process)",
+"updated": "2026-11-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/940dd639-1eb1-4c47-92da-182385c4252b-Elite Reverie Housing (Eighteen).jpg"
+},
+{
+"name": "Gandhara City (Revised & Extension)",
+"location": "Pind Nasrullah & Ghurbal",
+"note": "revised & extension lop is technically approved.",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/50028ff0-fdd1-4ad5-a8a4-c8d2a9fb65e8-Gandhara City (Revised & Extension) PAGER.jpg"
+},
+{
+"name": "Airport Green Garden (Revised & Extension)",
+"location": "Bajnial",
+"note": "approved over an area of 5007.5 kanals.",
+"updated": "2026-10-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/2933bf8d-3f13-4d56-9866-aa1dcb2a061d-Airport Green Garden (Revised & Extension).jpg"
+},
+{
+"name": "Top City",
+"location": "Bijnial, Pind",
+"note": "approved over an area measuring 9681 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/e6709cb3-e811-4b79-b83d-dc5fa8938d61-Top City.jpg"
+},
+{
+"name": "Rehbar Colony",
+"location": "Mouza Ranyal, Hayal Rnyal & Hayal Dhamyal Chakri Road",
+"note": "final sanction issued over 175.04 kanal",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/e22c5288-6299-47fc-9621-16f0c7fa5b30-Rehbar Colony.jpg"
+},
+{
+"name": "Mumtaz City",
+"location": "Pind Nasrala Gharbal",
+"note": "approved over 3328.79 kanal whereas town planning of extension is approved on 1502.58 kanal (transfer & mortgage deed of extension is in process)",
+"updated": "2026-02-03",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/fef715ea-793d-4938-b1b2-08b5daeeaa3e-Mumtaz City.jpg"
+},
+{
+"name": "Aamin Housing One",
+"location": "Bajnial",
+"note": "lop approved over an area of 224.03 kanal, whereas sanction letter withdrawn.",
+"updated": "2026-12-19",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/13670c20-2da0-431b-abb0-dfa86e0247b9-Aamin Housing One.jpg"
+},
+{
+"name": "Silver City Prime",
+"location": "Mouza Jattal Tehsil and District Rawalpindi",
+"note": "final noc issued over an area of 559.90 kanals",
+"updated": "2026-10-28",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/d001b95a-7bd2-4111-a507-47367260fc74-Silver City Prime.jpg"
+},
+{
+"name": "Saffron City",
+"location": "Karpal, Kalyam Mughal",
+"note": "lop approved.",
+"updated": "2026-12-17",
+"map": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/fd15c619-7619-47e9-96f6-97f3390bc2d7-Saffron City.png"
+}
+],
+"illegal": [
+{
+"name": "Fazaia Housing Scheme Tarnol",
+"location": "Mouza Vanni, Tehsil Taxila, District Rawalpindi",
+"note": "",
+"updated": "2026-09-10",
+"map": null
+},
+{
+"name": "Land Subdivision Scheme: Project of Ali Properties & Developers",
+"location": "Sarwar Shaheed Road, Mandra, Tehsil and District Rawalpindi",
+"note": "",
+"updated": "2026-08-07",
+"map": null
+},
+{
+"name": "Joshwa Town",
+"location": "Mouza Mitho Khinger, near 17 Mile Stop G.T Road, Gujjar Khan",
+"note": "",
+"updated": "2026-08-07",
+"map": null
+},
+{
+"name": "Park View City Rawalpindi (Old Name: Mega City Gujjar Khan)",
+"location": "Mouza Bucha, Missa Kiswal, G.T Road",
+"note": "",
+"updated": "2026-08-07",
+"map": null
+},
+{
+"name": "Taj Residencia (Blue Bell Block)",
+"location": "Mouza Kaak and Sheikhpur",
+"note": "",
+"updated": "2026-05-21",
+"map": null
+},
+{
+"name": "Taj Residencia (Cosmos Block)",
+"location": "Mouza Kaak and Sheikhpur",
+"note": "",
+"updated": "2026-05-21",
+"map": null
+},
+{
+"name": "Taj Residencia (Lotus Block)",
+"location": "Mouza Kaak and Sheikhpur",
+"note": "",
+"updated": "2026-05-21",
+"map": null
+},
+{
+"name": "Hill View Farms",
+"location": "Mouza Rajar / Khingher, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Green Acre",
+"location": "Mouza Pind Ranjha, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Hill View Project",
+"location": "Mouza Misriot, Main Chakri Road to Misriot Dam Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Chakra Enclave / Al-Hamad Homes",
+"location": "Mouza Chakra, Girja Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Olive City Farm Houses",
+"location": "Mouza Kurar, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Atizaz Town",
+"location": "Mouza Morgah, Defense Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Gulshan-Janjua",
+"location": "Mouza Kolian Par, Misriot Dam to Adyala Link Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "University Homes",
+"location": "Mouza Mistriot, Chakri Road to Mistriot Dam Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Saadi Homes / Awami Villas / Executive Homes",
+"location": "Mouza Dhoke Abdullah, Dhamyal to Rakh Dhamyal Road, Dhamyal",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Right Way Access Marketing Scheme",
+"location": "Mouza Misriot, near Mistriot Village, Dhamyal",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Pakistan Employees Cooperative Housing Society, PECHS, Block N, L",
+"location": "Mouza Mohri Khatraan / Gurbal, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Royal Amrina",
+"location": "Mouza Mohri Khatraan, Fateh Jang Pind Ranjha Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Land Sub Division Usman Block - Phase-4",
+"location": "Mouza Kot Jabbi, Gulzar-e-Quaid Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Al-Rafay Homes",
+"location": "Mouza Dhamyal Kalyal, Adyala Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Airport Marina",
+"location": "Mouza Mohri Khatra, Fateh Jang Pind Ranjha Road, Airport",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Zam Zam Villas",
+"location": "Mouza Misriot, Chakri to Adyala Link Road, Dhamyal",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Al-Falah Town Phase-IV",
+"location": "Mouza Gorakhpur, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Land Sub Division Samarzar Villas",
+"location": "Mouza Kalyal, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Kashmir homes / Imam Hassan Town",
+"location": "Mouza Misriot, Chakri to Misriot Dam Road, Dhamyal",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Land Sub Division Al-Barka Enclave",
+"location": "Mouza Bagga Sheikhan, G.T Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Sikho Smart Town",
+"location": "Mouza Khabbal, Sikho Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Land Sub Division Maryam Green City",
+"location": "Mouza Dhagal, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Heaven Valley Green Residencia",
+"location": "Mouza Sahang, Mandra-Chakwal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Radio Colony",
+"location": "Mouza Kalri, Shahpur Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Shakir Farms",
+"location": "Mangot, Bandah Badhyal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Kings Fold City",
+"location": "Mouza Adyala, Adyala to Misriot Link Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Green Land (Land Sub Division)",
+"location": "Mouza Kalri, Ghulshan-e-Abad, Street No 02",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Land Sub Division, Mirsriot Villas",
+"location": "Mouza Misriot, Chakri to Misriot Link Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "CIGHU Agro Farm",
+"location": "Mouza Chak Cighu, Chontra to Bhall Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Hurtas Green Farm House",
+"location": "Mouza Bhall, Chontra",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Hurtas Floare Farm House",
+"location": "Mouza Chakri, Joria to Chakri Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Saima Beverlary Housing Scheme",
+"location": "Mouza Thallian, Girja Link Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Capital Smart City Phase II",
+"location": "Mouza Mandwaal Rajar, Chakri Road",
+"note": "",
+"updated": "2026-07-27",
+"map": null
+},
+{
+"name": "Capital Smart City Extension",
+"location": "Mouza Mandwaal Rajar, Main Chakri Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "A.H Residencia",
+"location": "Mouza Pur Sangjani, Paswal Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "The Avenue Housing Scheme",
+"location": "Mouza Pind Nasrala, Kashmir Highway (Mumtaz City Road)",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "OPF Housing Scheme",
+"location": "Mouzan Aban Chak, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "CBR Phase-II (Extension)",
+"location": "Mouza Kot Kollian, Girja Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Qaim Mansion",
+"location": "Mouza Adyala, Main Adyala Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Al-Wahid Smart City",
+"location": "Mouza Poniali, Kahuta Road, Kahuta",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Chinnar Sangham Valley",
+"location": "Mouza Tarkhia, Kahuta Road, Kahuta",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Kaswa Town",
+"location": "Mouza Thoha Road, Kahuta, Kahuta Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Kohsar Extension, Nabeel Block",
+"location": "Mouza Pind Gondal, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Kohsar Extension F-Block",
+"location": "Mouza Pind Gondal, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Mava City",
+"location": "Mouza Jhalaia, Balakas, Kahuta Road, Kahuta",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Top View City",
+"location": "D-17",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Shawaiz Town",
+"location": "Mouza Meeraa, Sangral, Kallar Syedan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Albarka Garden",
+"location": "Mouza Chokar, Sangjani Thatta Khalil Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Ex-Service Man Housing Scheme,",
+"location": "Fatehjang Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "CUESTA Farm House",
+"location": "Mouza Missa, Missa-Kaswal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Sain Singhori",
+"location": "Mouza Singhori, Sarwar Shaheed Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Fazaia Housing Scheme (Extension)",
+"location": "Mouza Vanni, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Medoz Farm Houses",
+"location": "Mouza Bodhia, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Hidyat Town",
+"location": "Mouza Bijjar, Hittar Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Naval Encourage",
+"location": "Mouza Thallian, Motorway M-2",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Minan City",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Golden City",
+"location": "Mouza Mohri, Khattraan, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Islamabad City Housing",
+"location": "Mouza Kattarian, Airport Avenue",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Chinar Valley",
+"location": "Mouza Misriot, Misriot Dam to Chakri Link Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Yashab Garden",
+"location": "Mouza Chakra, Chakri Interchange",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Capital Land Scape / Flora Valley / Capital Green Farm / Spring Valley",
+"location": "Mouza Gidhpur / Gorakhpur to Tarria Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Shahzain Town",
+"location": "Waryama Malkora, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Moon Enclave",
+"location": "Adyala Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Khayber Residencia",
+"location": "Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Al-Madina Valley",
+"location": "Mouza Girja / Ranyal, Girja Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Royal Farm / Royal Residencia / Apna Ghar",
+"location": "Mouza Parryal, Rawat to Jurrian Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Joswa Town / Rehbar Block",
+"location": "Mouza Kolia Hameed, Kolia Hameed to Chura Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "High Capital City,",
+"location": "Mouza Loser, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Kashmir Farm Housing",
+"location": "Mouza Gorsi, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Emaan Garden",
+"location": "Mouza Khasala, Chakri to Khasala Link Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Khayaban-e-Iftikhar",
+"location": "Mouza Rajar / Sihaal, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Lake View City",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Kalyam Homes / Kalyam Smart City / Holy Residencia",
+"location": "Mouza Tabkian, Kalyam G.T Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Sagri Town",
+"location": "Mouza Sagri, Kalar Syedan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Safa Nazah / Mohafiz City",
+"location": "Mouza Ferozi, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Green Life Enclave / Kashmir Green Garden",
+"location": "Mouza Kuri Dolala, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Lake Garden Farm Houses",
+"location": "Mouza Kuri Khuda Bakash, Chakbeli Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Ring Road Enclave",
+"location": "Mouza Chokar, Chak Segoto, Choker Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Bahria Town Phase VIII Extension",
+"location": "Mouza Dhara, Bahria Town Expressway",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Empire Town",
+"location": "Mouza Misriot, Misriot Dam to Chakri Link Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "District Lake Block Project of Lakin Vista",
+"location": "Mouza Dhoke Abdullah, Rakh Dhamyal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Al-Ummah Housing Society / Al-Umma Housing Scheme",
+"location": "Mouza Gurha Bhertha, Near DHA Phase-III, Rawat, G.T Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Anchorage Islamabad Phase‑II",
+"location": "Mouza Thalian",
+"note": "",
+"updated": "2026-02-12",
+"map": null
+},
+{
+"name": "New Airport Town",
+"location": "Mouza Katarian",
+"note": "",
+"updated": "2026-07-22",
+"map": null
+},
+{
+"name": "EDCM Housing Society",
+"location": "Chakri Road",
+"note": "",
+"updated": "2026-01-12",
+"map": null
+},
+{
+"name": "capital valley",
+"location": "Mouza Thallian / Katarian, Airport Avenue",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Hawk Greens",
+"location": "near M2 Motorway",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Royal Marina city",
+"location": "Mouza Dhok Abdullah, Rakh Dhamiyal Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Avalon City",
+"location": "rajar, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Seven Enclave (Land Sub-Division)",
+"location": "Mouza Ghurbal, Tarnol Pind Ranjha Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Faisal Town Phase II",
+"location": "Mouza Kollian Par, Maira Kalan, Pilo, Thallian, Dhalla",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Bahria Town Garden City (Seren City)",
+"location": "Mouza Takhtat Pari, G.T Road",
+"note": "merged with dha",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Gulrez Housing Scheme",
+"location": "Mouza Kotha Kalan, Gulrez Main High Court Road",
+"note": "scheme is before inception of rda",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Lawyers Cooperative Housing Society",
+"location": "Mouza Kotha Kalan, G.T Road",
+"note": "merged with dha",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Park View City (Phase II)",
+"location": "near T-chowk Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "baku city",
+"location": "trahia",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Chinar Sangham Valley",
+"location": "mouza tarkhian, Kahuta",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Empire Smart City",
+"location": "chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Education Town",
+"location": "Garhi Afghanan, Taxila, Hattar Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Adyala Garden",
+"location": "adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "PIA Enclave",
+"location": "near thalian interchange",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khawas town",
+"location": "Mouza Bajar, Hattar Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Ghosia Town",
+"location": "guliyana road, gujarkhan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kashmir View Residencia",
+"location": "Mouza Sangori, Sarwar Shaheed Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Sian Sangori",
+"location": "Mouza Sangori, Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Aman Scheme",
+"location": "Mouza Rajar, Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Imperial City",
+"location": "Mouza Sahang, Mandra Chakwal Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ring Road Town",
+"location": "Mouza Harka, Basali Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Organic Meadows / Luxury Farm House",
+"location": "Mouza Basanta, Kallar Syedan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Aziz Builders & Developers",
+"location": "mouza jaray, Jorian to gahi sayedan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sukhoo Smart Town",
+"location": "Mouza khabal, Sukhoo Road, Gujarkhan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Itehad Town",
+"location": "Mouza harnal, Mandra-Chakwal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Banni Mehboob / Banni Mehbood Associates",
+"location": "Mouza katarian, Airport Avenue, new Thallian Interchange",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "ovaisco homes",
+"location": "near elite housing",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "usmania fort",
+"location": "mouza pilo",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pak Kashmir Housing Scheme / Pak Kashmir Housing Project",
+"location": "Mouza Pothi-Bajnial, Mandra-Chakwal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Olive Dale Farm Houses",
+"location": "Mouza Jatli, Mandra Chakwal road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Moon Galaxy Housing / Moon Enclave",
+"location": "Mouza Kolian Hameed, new Kingdom Valley",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Shah kharasan valley",
+"location": "Mouza Chakra, Chakri Interchange",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Amman scheme",
+"location": "chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "High Life City",
+"location": "chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Imran Garden",
+"location": "Banth, G.T Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "World RCCI City",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khudkafeel Farms",
+"location": "Mouza Trahia, nakrali road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kashmir Green City",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "The Meadows Agro Farm",
+"location": "Mouza bhodial",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rahber Joshua Town",
+"location": "Mouza kolian hameed",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "National gold enclave",
+"location": "sakho morr, chakwal road, mandra",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Meadows farm houses",
+"location": "chakbeli road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "GB valley",
+"location": "sanghori, sarwar shaheed road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kashmir garden",
+"location": "Mouza Sangori, Sarwar Shaheed Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Trizbon smart city",
+"location": "sanghori, sarwar shaheed road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "spring valley farm house",
+"location": "trahia, chakbeli-adyala link road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawat enclave",
+"location": "kallar syedan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Orbit International",
+"location": "Mouza piswal, Wanni, Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Qaswa town (china town)",
+"location": "mouza thoha khalsa, kallar syedan by-pass",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "University view city",
+"location": "mouza misriot, chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Royal Falcon Town",
+"location": "bandot road, chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Holy residencia",
+"location": "kalyam sharif, GT Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "The Royal Garden City",
+"location": "Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "SUBDA Pakistan Trust",
+"location": "Mandra-Chakwal Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "KHR town",
+"location": "tarhala, GT road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "sarwar shaheed garden",
+"location": "Mouza Sanghori, Sarwar Shaheed Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Grand orchard Farms",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Imran homes",
+"location": "Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "al baraq model town",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "capital green garden",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "global village",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "gulshan e abbas",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "manan city",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "shaheen enclave",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "neelam valley",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "potohar valley",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "wah hills",
+"location": "Mouza Bajjar, Garhi Afghana",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "modern city",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "shakir garden",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "ham watan enclave",
+"location": "Mouza Mistriot, Chakri Road to Mistriot Dam Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "zam zam housing",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "town 21",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "anmol garden",
+"location": "Mouza Mistriot, Chakri Road to Mistriot Dam Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "khan builders",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "behram villas Land Subdivision",
+"location": "Mouza Kattaraian, Ariport Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "al baraka garden",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Dua Garden",
+"location": "Mouza Miraan Kalan, Chakri to Khasala Kalan Link Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "BMS developers",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Risers Marketing (Project of Ahmad Real Estate)",
+"location": "Mouza Bania, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Country Farm Houses",
+"location": "Mouza Ramday, Jurria to Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "haider residencia",
+"location": "Mouza Kohala, Main Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Dewan Sharif Accommodation",
+"location": "Mouza Mujahid, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Attar Farms",
+"location": "Mouza Bandah, Budhal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "ameen housing scheme",
+"location": "mouza pind ranjha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "inmole garden",
+"location": "mouza misriot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Hawks (Hartus Floare Farm)",
+"location": "mouza bhal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "hum watan enclave",
+"location": "mouza misriot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "cargo village",
+"location": "mouza katarian",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Zaak city",
+"location": "G.T Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "capital village",
+"location": "Neela Dullah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Chinar Enclave",
+"location": "Khasala Kalan, Adyal-Chakri Link Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Midcity",
+"location": "Kattarian",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Buraq Enclave",
+"location": "GT road, rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Moreno enclave",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "rangchan",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Life Enclave",
+"location": "Mouza Mandra",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Samana City",
+"location": "Mouza Pinyali, Kahuta",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Paradise Enclave",
+"location": "Mouza Pilo",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Islamabad Marina City",
+"location": "near M2 Motorway",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Blue Sky Garden",
+"location": "Mouza Sahang, Mandra-Chakwal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Rawat City",
+"location": "mouza bagga sheikhan, Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Enclave",
+"location": "Mouza Gurha Bertha, Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "New Iqra City Iqra Residencia",
+"location": "Mouza Dheri, Jorian Rawat road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Royal Ghar",
+"location": "Mouza Paryal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Citi Housing",
+"location": "Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Arizon City",
+"location": "near chakri interchange",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Prime Valley",
+"location": "Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Capital Orchard",
+"location": "chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Safvanza",
+"location": "Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "New York City",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Evergreen city",
+"location": "Bagga Sheikhan, GT road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kalyam Valley",
+"location": "GT road, rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "The countryside residencia",
+"location": "Channi alam sher, kalyam mughal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "A M town",
+"location": "chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al fajar town (land sub-division)",
+"location": "dhok karam bakhsh",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "al qaim mansion",
+"location": "adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ibrahim villas",
+"location": "morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Defence View / Defense View",
+"location": "Mouza Morgah, Defense Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "wadiya homes",
+"location": "morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "T&T housing society",
+"location": "morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Bank colony phase-II",
+"location": "misriot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Zardad colony",
+"location": "hayal ranyal, dhamyal road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kashmir homes (land sub-division)",
+"location": "masriot chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Adan homes (land sub-division)",
+"location": "dhamyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Etihad heights (apartment scheme)",
+"location": "jatal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Faisal hills enclave",
+"location": "Shah Wali Shah, G.T Road Taxila",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Kashmir town (education city)",
+"location": "garhi afghana",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kohistan Enclave (Extension)",
+"location": "sagra brahma",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Arora farm houses",
+"location": "Lab thatho",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Shaheen garden",
+"location": "Mouza Takht Parri, Jajja, Badhyal Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Kashmir valley",
+"location": "jhoolay chak daulta",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "sigo country farm house",
+"location": "chak sigo",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hoon farm house",
+"location": "mouza adhowal Adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Freedom smart homes",
+"location": "tatraal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Budget town",
+"location": "ramday",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kashmir Paradise",
+"location": "ramday",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "mongolia farm house",
+"location": "Agahi sayeddan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-meezan city",
+"location": "chakri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Faha fatima",
+"location": "rajar chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Lavish residencia",
+"location": "sihaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Theme park view",
+"location": "Chauntra, Bhaal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Heaven Valley",
+"location": "chakwal road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "ahmad garden",
+"location": "Mouza Kolian Parr, Main Chakri Road, Dhamyal",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Habi town",
+"location": "chakbeli road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "AGP Pakistan",
+"location": "Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "al-kausar valley",
+"location": "habtaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Safari green farm house",
+"location": "Hoon sharif",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "al-kausar",
+"location": "habtal, khingar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ex-servicemen housing scheme (khan village)",
+"location": "kolian par, chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Multi garden phase-II",
+"location": "Mouza Chahan, Khingar, Siyal, Sangral, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Misriot Villas (land sub-division)",
+"location": "Mouza Mistriot, Chakri Road to Mistriot Dam Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Al-Haram City Phase I (Part II)",
+"location": "kolian par",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "islamabad green city",
+"location": "Mouza Rajar / Habtaal, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Silk Enclave",
+"location": "mouza Gorakhpur Adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "SAFANZA housing scheme",
+"location": "chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "High Capital City",
+"location": "mouza gorha bertha chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Cighu Country Farm",
+"location": "Chakbeli Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "mian muhammad bakhsh city (MMB city)",
+"location": "Girja Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Joshua town",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Multi Professionals Cooperative Housing Society Phase II",
+"location": "Mouza Chahan, Khingar, Siyal, Sangral, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Lake City",
+"location": "dhok bhatia, chak beli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "MIVIDA Housing Scheme",
+"location": "Mouza Sehal / Habtaal, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Earth Garden",
+"location": "Kalyam GT Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Bankers City",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hydayat Town",
+"location": "Bajjar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Faisal Iqbal Town",
+"location": "Mouza Jallala, G.T Road, Taxila",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Pine Garden",
+"location": "Lakot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Hills",
+"location": "Lakot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Peace Residencia",
+"location": "Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Flora Capital Valley",
+"location": "Near Bahria town Phase-VIII",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Atlantic City",
+"location": "Banda Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Tokyo Smart City",
+"location": "Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Buniad Housing",
+"location": "Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hope City",
+"location": "Chakbeli khan road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al Rehmat City",
+"location": "bagga mayana",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Agro Park Farm Housing Scheme",
+"location": "Ratta Gujrain, Chak Beli Khan Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "The Countryside Farm houses",
+"location": "Mohra koian & Rattyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Islam",
+"location": "Khasal Khurd, Adyala Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al Badar Motorway",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sun Light City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ali Mola Motorway City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Safa Valley (Land sub-division)",
+"location": "Noon",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "RUDN Enclave",
+"location": "Mouza Budhiyal, Adyala Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "The Organic Farms (Al-Makkah City)",
+"location": "Chakra",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "The Regents Farms Housing Scheme",
+"location": "Mouza Chakra, Chakri Interchange, near Qurtaba City",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Turkish Smart City",
+"location": "Maira Bhartha, Chak Beli Khan Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ample Living",
+"location": "Bagga Sheikhan & Bagga Miana, Chak Beli Khan Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Nishan-e-mustafa",
+"location": "Bagga Sheikhan & Bagga Miana, Chak Beli Khan Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "TAB city",
+"location": "Channi Sher Alam, GT Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Dool Housing Scheme",
+"location": "Dhamyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Zaitoon City",
+"location": "Karpal, Channi Sher Alam, Bagga Sheikhan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hawk Eye Residencia / Hawak Eye Residencia",
+"location": "Mouza Bagga Sheikhan, Chakbeli Khan Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Pak PWD",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "PARC Cooperative Housing Society",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Harmain Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "SSR & Co.",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Ibrahim City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Vooler City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Osama Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sara Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sanam Valley",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Saleh City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Saad Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawal Garden",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Qurtaba Farming",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Qurtaba Corporation",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "New Islamabad Farming",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "New Islamabad City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "National Agro City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Motorway View City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Latif Abad",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khan Model Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Jamu & Kashmir Enterprises",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Islamabad Green Valley",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Indus City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khaber City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Mustifa",
+"location": "Kolian Par",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Muhammadi",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Subhan",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Batgram",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Posh City",
+"location": "kolian par",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Dubia City",
+"location": "Kolian Par",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawalpindi Green City (phase I-II)",
+"location": "Ladian, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pindi Dairy Town",
+"location": "Habtaal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Sangral",
+"location": "Sangral, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Jafria Town",
+"location": "Habtaal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hinna Town",
+"location": "Sangraal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Classic City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Heaven Garden",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khyber Model Town",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pir Meher Ali Shah Town",
+"location": "Hayal Ranyal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Kashmir (I, II)",
+"location": "Kolian Par, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "AWT Housing Scheme",
+"location": "Fathe Jang Road- Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Khan Enclave Phase-II",
+"location": "Pind Bhotti, Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Mian Garden",
+"location": "Lab Thatho, Pind Bhotti Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Taxila Garden",
+"location": "Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Anwar Town",
+"location": "Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Wah Enclave Residencia",
+"location": "Near village Kohi Garr, Taxila",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Manzar-e-Kohsar Housing Scheme (Merged in Multi Garden)",
+"location": "Pind Gondal, G.T Road Taxila",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Solar City",
+"location": "Jandoo",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rahbar Town",
+"location": "Usman Kharr, Taxila to Haripur Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Al-Mamar Housing Scheme",
+"location": "Jando",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "AWC Housing Scheme",
+"location": "Nikko, Abbottabad to Hassan Abdal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Kashmir Town",
+"location": "Gari Afghana, Taxila-Khattaar Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Taxila Scheme-III",
+"location": "Mouza Jallala, G.T Road, Taxila",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "PAF Fizaian Colony",
+"location": "Wanni",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawalpindi Housing Society",
+"location": "Jando, Pandana Khurd, Sangjani to Thatta Khalil Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "POF Cooperative Housing Society",
+"location": "Kaatia, Abbottabad to Hassan Abdal Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "H ydayat Town",
+"location": "Bajjar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Faisal Town",
+"location": "Jalala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Jannat Housing Scheme",
+"location": "Chahan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Haram City Phase II, Rahim Block",
+"location": "Sangori",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Account Group Officers Cooperative Housing Scheme",
+"location": "Jhalyari , Bhahi Khan, Banth, Gujri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Haram City Ph-II",
+"location": "Jhalyari , Bhahi Khan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Telecom Enclave Private Housing Scheme",
+"location": "Banth",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Asian Cottage Private Housing Scheme",
+"location": "Jhalyari",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Laxis Housing Scheme",
+"location": "New Murree Patriata",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Hills Residencia",
+"location": "New Murree",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Smart City",
+"location": "Jhika Gali, Murree",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Green Villas",
+"location": "Baroha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Green Garden",
+"location": "Manga Expressway",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Loges",
+"location": "Lakoot Numbel",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Mall View Garden",
+"location": "Barahootar Mussiari",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hill Top Loges Haddi Villas",
+"location": "Lakoot Numbel",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Valley View Residency",
+"location": "Lakoot Numbel",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Iqra Garden",
+"location": "Lakoot Numbel",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Shah Garden",
+"location": "Charhan New Murree",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Center Point",
+"location": "Charhan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Patriata Model Village",
+"location": "Mohra Syaddain",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hill Top",
+"location": "Trait Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Manava Construction Country Club",
+"location": "Trait 22 Meel",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Proscrate Corporation Company",
+"location": "Mohra Eswal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Utility Corporative Housing",
+"location": "Trait Samli Tajjal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Hills Cooperative Hosing Society",
+"location": "Trait Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Commoners Development",
+"location": "Patriata",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Green Home",
+"location": "Khattar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Season Valley",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Society",
+"location": "Barori Gora Gali",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Fajar Greens Murree Housing",
+"location": "Kashmiri Bazar, Mohra Eswal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Noor Valley",
+"location": "Rawat PC Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Garden",
+"location": "Missiari Expressway",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Green city Al-Qadir Homes",
+"location": "Charhan Angoori Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Royal Housing Society",
+"location": "Bun",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Chachal Housing Society",
+"location": "Charhan Angoori Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Model Village Murree Resort",
+"location": "Charhan, Angoori Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Garden",
+"location": "Charahan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sary Chaniota Scheme",
+"location": "Charhan, Angoori Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kohsar Valley Ph-II",
+"location": "Charhan, Angoori Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kohsar Valley Ph-I",
+"location": "Khotaj Expressway Murree",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sanam Garden",
+"location": "Trait Karlot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Valley Farm Houses Project",
+"location": "Nadarad",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Islamabad Garden",
+"location": "Trait Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pakistan Council of Architects & Developers",
+"location": "Trait Salkhetar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Prascrate Corporation Company",
+"location": "Mohra Iswal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ahbab Housing Society",
+"location": "Salkehtar Salla",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Asia Housing Society",
+"location": "Salkhetar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Wapda Housing Society",
+"location": "Salkhetar",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Murree Hills Corporative Housing Society",
+"location": "Trait Salgran",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sun City",
+"location": "Trait Karlot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Oil & Gas Development Corporation",
+"location": "Trait Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Royal Town",
+"location": "Trait Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Tarce",
+"location": "Numbel Lakoot",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Jan Tarce",
+"location": "Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Federal Govt. Employees Cooperative Housing Scheme",
+"location": "Baroha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hussain Resorts-I",
+"location": "Manga",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pakistan Atomic Energy Employees Cooperative Housing Scheme Phase-II",
+"location": "",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "OGDC Town",
+"location": "Dhagal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Kings Town",
+"location": "Kaak",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Jublee Town",
+"location": "Kaliyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Jabbar City",
+"location": "Chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulberg Town",
+"location": "Dhagal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Land Sub Division Babar Homes / Gulshan Babar",
+"location": "Mouza Kalyal Dhagal, Ayala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Tameer Garden",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Smart Garden",
+"location": "Chahan, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "CPEC Resort Housing Scheme",
+"location": "Chahan, Sangral, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Blue Hills",
+"location": "Chahan, Sangral, Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hobby Town",
+"location": "Chakbeli Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "MM Villas (Sub-Division)",
+"location": "ranyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulmerg Green",
+"location": "Kuri Khuda Bakash",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Lake Garden",
+"location": "kari khuda bakhsh",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Makkah City",
+"location": "Mouza Chakra, Chakri Interchange, near Qurtaba City",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Al-Rehman Colony (land-sub-division)",
+"location": "ranyal hayal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pak Sar Zameen Town",
+"location": "Jorian Dhamyal Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ruden Enclave",
+"location": "Dhala Khasala, Adyala Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Angro Farm Hoses",
+"location": "Sehal, Habtaal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khanyal Homes (MIVIDIA) Block",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "AGP Pakistan (Gulf City)",
+"location": "Dhara",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Bahria Town",
+"location": "Kalar Saydian, Rawat Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "KRL Cooperative Housing society",
+"location": "kallar sayyedan road, rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Model Residencia",
+"location": "Top kalyaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Cape Town",
+"location": "habtaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Farm House",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "The Regent Farm House",
+"location": "Kalyam Mughal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Ameer City",
+"location": "kalyam mughal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Farzand-e-Iqbal Scheme / Idol City",
+"location": "Khasala Khurd, Adyala Road",
+"note": "",
+"updated": "2026-03-12",
+"map": null
+},
+{
+"name": "Kashmir Heaven Valley / Pak Kashmir Sarhad Valley",
+"location": "Dhok Abdullah, Dhamyal to Rakh Dhamyal Road, Saddar Berroni",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Rawal Farm House",
+"location": "sood adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Bahar",
+"location": "Pilo Girja Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Chitral Town",
+"location": "pilo girja road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Mirage Garden",
+"location": "Mouza Gahi Sayedan, Jorriyan Rawat Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "CPEC Scheme",
+"location": "Habtaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Oaks Farm (Khanial Builders)",
+"location": "Mouza Habtaal / Sehal, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Royal Farm House / Residencia",
+"location": "Mouza Habtaal, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Imperial Garden",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Dream Land City",
+"location": "chahan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Magma City",
+"location": "chahaan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Overseas Enclave",
+"location": "Hayaal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rehber Town",
+"location": "Gahi Saydian",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Islamabad Farm House Ph- III",
+"location": "Gahi syedan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Islamabad Farm House Ph- II",
+"location": "sood",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Qurtaba City Extension / Qartaba City Extension",
+"location": "Mujahid, Malakwal, Dheder, Chakri Interchange",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Islamabad Farm House Ph-I",
+"location": "hoon sharif",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "City Farm House/City Town",
+"location": "taraya, taraya gorakhpur road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Media Enclave",
+"location": "Mouza Sehal, Rajjar, Chakri Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Blue World City",
+"location": "Mouza Habtaal Sehal, Thallian, Katarian, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Alkosar Valley",
+"location": "Chakri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Syed Farm House",
+"location": "Chakri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "International City",
+"location": "Dhalla Khasala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Safari Green Homes",
+"location": "Ranyal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Allama Iqbal Colony",
+"location": "ranyal, chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khanyal Homes",
+"location": "Mouza Sehal / Habtaal, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Agro Farm Project",
+"location": "habtal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Abdullah City",
+"location": "sahal, rajoar, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Bahria Lari Miana",
+"location": "Khasala Khurd, Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Baddar Motor way",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Jannat Garden",
+"location": "Mouza Chahan, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Farmaniat City",
+"location": "Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al Haram City (Phase-II)",
+"location": "Habtaal, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sasti Basti",
+"location": "khasala, adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "New Iqra City",
+"location": "kolian par, chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Bahria Town Phase IX, VIII",
+"location": "lari miana, adyala road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ex-Service Man Housing Scheme",
+"location": "Lari Myana, Adyala Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Daniyal Town",
+"location": "Kolian Par, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ideal City",
+"location": "khasal khurd, Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Ideal Farm House",
+"location": "Khasala Khurd, Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "National Garden",
+"location": "Khasala Khurd, Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "City Model Town",
+"location": "Chahan, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Shad Abad Model Town",
+"location": "Khasala Kalan, Adyala Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Pakistan Atomic Energy Commission Employees Cooperative Housing Society",
+"location": "Khasala, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Chinaar Valley",
+"location": "Jonial, Chakri Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Executive Villas (Land Sub-Division)",
+"location": "Kot Jabbi & Chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Usman Block",
+"location": "Kot Jabbi Chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Wazir Town / Jabbar Colony",
+"location": "Mouza Chaklala, Gulzar-e-Quaid Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Raffi Block Bahria Town",
+"location": "Takht Parri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Safari Homes & Khalid Block Bahria Town",
+"location": "Takhat Pari",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Lawyers Town / Wakeel Colony",
+"location": "Mouza Kot Jabbi, Chaklala, Gulzar-e-Quaid Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Palm City",
+"location": "Mouza Kot Jabbi, Bostan Khan Road, Chaklala",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Fazal Town (Phase II)",
+"location": "Chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sanghar Town",
+"location": "Gangal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Airport Employees Co- operative Housing Society",
+"location": "Kot Jabbi",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Cooperate Housing Society",
+"location": "Kot Jabbi",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Salaar Residencia / Sallar Residencia Land Subdivision",
+"location": "Mouza Aban Chak, G.T Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Green Stone",
+"location": "Bagga Sheikha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Zitoon City",
+"location": "Alam, Bagga Sheikha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Mohafiz Garden",
+"location": "Rawat",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sarat Enterprises (Sheraz City)",
+"location": "Bagga Sheikha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "City Homes",
+"location": "Bagga Sangrial, G.T.",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "A.M Town",
+"location": "Chaklala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Taqwa Town",
+"location": "Bagga Sheikha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Karim Builders",
+"location": "Bagga Miana , Sangrial",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Al-Buraq Enclave (Land Sub Division)",
+"location": "Bagga Sheikha",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rasool Town",
+"location": "Kotha Kalan",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Abad Pearl Villas (Land Sub Division)",
+"location": "Mouza Kalyal, Kalri Gulshan-e-Abad Main Road-III",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Merry Land City",
+"location": "Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green View Colony",
+"location": "Mouza Dhoke Abdullah, Dhamyal to Rakh Dhamyal Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Adyala Town",
+"location": "Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Muhammad Tahir Muhammad Mtahir Land Dool Housing Scheme",
+"location": "Hoon",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Sardar Town (land sub-division)",
+"location": "Dhoke Pahrian, kalyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Executive Homes Land Sub Division",
+"location": "Mouza Kalyal Kalri, Adyala Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Al-Raffi Homes",
+"location": "Dhamyal Kalyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Defense view",
+"location": "Kalyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Morgah Hills (Land Sub Division)",
+"location": "Morgah Defense Road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Maryum Green City",
+"location": "Morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Land Sub-Division near T & T Housing Scheme",
+"location": "Morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Waddya Homes",
+"location": "Morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Hasan Homes (Land Sub Division)",
+"location": "Kalri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Saphire Valley / Safire Valley",
+"location": "Mouza Shahpur, Dhagal, Shahpur Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Metro Homes",
+"location": "Mouza Kalri, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Akbar Villas (Land Sub Division)",
+"location": "Morgah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Samar Zar Villas (Land Sub",
+"location": "Kalyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Abid Homes (Land Sub Division)",
+"location": "Kalri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Shahpur (Safire Villas)",
+"location": "Mouza Kalri, Shahpur Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Al-Falah Homes Land Sub Division",
+"location": "Mouza Kalyal, Kalri-Shahpur Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "HamzaTown",
+"location": "Kaliyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Khayaban-e-Quaid",
+"location": "Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Smarzar Housing Project",
+"location": "Mouza Kalyal, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Jinnah Town",
+"location": "Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Janjua Town III",
+"location": "Jarahi",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Janjua Town 2",
+"location": "Jarahi",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Janjua Town I",
+"location": "Mouza Kalyal, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Gulshan-e-Ali",
+"location": "Mouza Adyala, Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Radio Colony Employees Cooperative Housing",
+"location": "Kalri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "OGDC Employees Cooperative Housing Scheme",
+"location": "Mouza Dhagal, Main Adyala Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Khayaban-e-Millat",
+"location": "Adyala",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Soni Builders / Dream Homes / Peace City",
+"location": "Mouza Kalyal, Adyala Road, Airport",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "Zaryab City",
+"location": "Gharbal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Green Homes (land sub-division)",
+"location": "Dhoke Abdullah",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Rawal Enclave",
+"location": "Hayal Ranyal, Chakri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Addan Homes",
+"location": "Dhamyal",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulf City (old name Fatima Town)",
+"location": "Misrot, Chakri road",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Gulshan-e-Iqbal",
+"location": "Mohri Gazan, Chakri Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "National Town",
+"location": "Mouza Jattaal, Girja Road",
+"note": "",
+"updated": "2026-03-18",
+"map": null
+},
+{
+"name": "Globel Avenue Phase I",
+"location": "Chakri",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Mustafa Residencia",
+"location": "Sheikhpur",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "Airport Town",
+"location": "Thalian",
+"note": "",
+"updated": "2025-05-08",
+"map": null
+},
+{
+"name": "mega city (old name: Iqbal City)",
+"location": "Mouza Bucha, Missa Kiswal, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Rawal town and housing enclave",
+"location": "Chakri road",
+"note": "",
+"updated": "2026-03-31",
+"map": null
+},
+{
+"name": "Itehad heights (Apartment Scheme)",
+"location": "Mouza Jattal, girja road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Century Town / Signature City",
+"location": "Mouza Bagga Sheikhan, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Maaz city",
+"location": "Pind Gondal, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Faisal Residencia Ph-II",
+"location": "Mouza Rajar / Khingher, Chakri Road",
+"note": "",
+"updated": "2026-03-25",
+"map": null
+},
+{
+"name": "The life residencia",
+"location": "Mouza Mohri khatran, Ramday Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Gulshan-e-sehat Health Cooperative Housing Society",
+"location": "Mouza Paswal, Wanni, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Islamabad Golf City",
+"location": "Mouza Ghariba, Girja Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "New Metro City",
+"location": "Matial, Bhai Khan, Pindora, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Hawk's Melbourne (LOP Cancelled)",
+"location": "Gurha Bartha, Main Chaklbeli Khan Road",
+"note": "",
+"updated": "2026-07-22",
+"map": null
+},
+{
+"name": "Park Zameen Town",
+"location": "Misriot, Chakri Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Rawal Palm City",
+"location": "Mouza Adyala, Main Adyala Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Discovery Garden",
+"location": "Mouza Mujahid, Sehal to Galli Jageer Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Wah Residencia",
+"location": "Pind Bhotti sir syed avenue, Taxila",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Aurora Housing Scheme",
+"location": "Lab Thatho taxila",
+"note": "",
+"updated": "2026-03-31",
+"map": null
+},
+{
+"name": "Wah-Taxila Smart City",
+"location": "Pind Godal",
+"note": "",
+"updated": "2026-03-31",
+"map": null
+},
+{
+"name": "Kohsar Extension",
+"location": "Serrai Khola, Juggian, Pind Gondal,",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Army Welfare Trust Housing Society",
+"location": "Wanni, Poor, Paswani, Jando",
+"note": "",
+"updated": "2026-03-31",
+"map": null
+},
+{
+"name": "Veteran Employees Cooperative Housing Society",
+"location": "dhok bhadana",
+"note": "",
+"updated": "2026-07-22",
+"map": null
+},
+{
+"name": "Ministry of Commerce Employees Cooperative Housing Society",
+"location": "Mouza Wanni, Fateh Jang Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Engineer Cooperative Housing Society",
+"location": "Piswal",
+"note": "",
+"updated": "2026-07-22",
+"map": null
+},
+{
+"name": "Wapda Town (Wapda Employees Cooperative Housing Society)",
+"location": "Mouza Wanni, Pour, Bhadana Khurd, Dhok Jando, Sangjani to Noshori Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Green City",
+"location": "Mouza Bucha, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Elegant City new model town, Gujjar Khan",
+"location": "Mouza Nagyal, Pehelwan, Main G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Airline Avenue(old name Avenue Housing Scheme)",
+"location": "Pind Nasralla",
+"note": "",
+"updated": "2026-03-31",
+"map": null
+},
+{
+"name": "Bin Alam",
+"location": "Gahi Saydian, Jorian",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Airport Residencia",
+"location": "Mouza Thalian / Kataria, Airport Avenue Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Federation of Employees Cooperative Housing Society",
+"location": "Mouza Lohi Bher, G.T Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "National Police Foundation Cooperative Housing Society",
+"location": "Rawat",
+"note": "",
+"updated": "2026-07-22",
+"map": null
+},
+{
+"name": "Mehmood Town",
+"location": "Mouza Misriot, Dhamial Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Bahria Town Dhagal",
+"location": "Mouza Dhagal, Adyala Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "CBR Residencia",
+"location": "Mouza Kolian Par, Girja Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Gallop Greens Farm Houses",
+"location": "Gahi Syedian, Jorian",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+},
+{
+"name": "Rose Valley",
+"location": "Mouza Adyala, Main Adyala Road",
+"note": "",
+"updated": "2026-03-17",
+"map": null
+}
+],
+"private": 36
+}

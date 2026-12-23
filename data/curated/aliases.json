@@ -1,0 +1,82 @@
+{
+  "_about": "Names that plainly mean the same society but are written differently. Left: the area name on the listings site. Right: [authority, the exact name on its list]. Add a line only when you are sure; when in doubt leave it out and the site shows 'similar names' instead. An empty list means 'never match': RDA's illegal 'Bahria Town' entry is a site on Kallar Syedan Road, not the phases people call Bahria Town.",
+  "TopCity-1": [
+    [
+      "RDA",
+      "Top City"
+    ]
+  ],
+  "Gulberg Greens": [
+    [
+      "CDA",
+      "Gulberg Greens Farm Housing Scheme"
+    ]
+  ],
+  "Gulberg Residencia": [
+    [
+      "CDA",
+      "Gulberg Residencia (IBECHS Ph-III) Housing Scheme"
+    ]
+  ],
+  "Ghouri Town": [
+    [
+      "CDA",
+      "Ghouri Towns (ALL Phases)"
+    ]
+  ],
+  "Snober City": [
+    [
+      "RDA",
+      "Sanober City"
+    ]
+  ],
+  "Gulshan Abad": [
+    [
+      "RDA",
+      "Abad Cooperative Housing Society(Gulshan-a-Abad)"
+    ]
+  ],
+  "Faisal Town, F-18": [
+    [
+      "RDA",
+      "Faisal Town (Rev & Extension)"
+    ]
+  ],
+  "Eighteen": [
+    [
+      "RDA",
+      "Eighteen (Elite Reverie)"
+    ]
+  ],
+  "Bahria Town Phase 2": [
+    [
+      "CDA",
+      "Bahria Town, Phase-II,III,V & VI"
+    ]
+  ],
+  "Bahria Town Phase 3": [
+    [
+      "CDA",
+      "Bahria Town, Phase-II,III,V & VI"
+    ]
+  ],
+  "Bahria Town Phase 5": [
+    [
+      "CDA",
+      "Bahria Town, Phase-II,III,V & VI"
+    ]
+  ],
+  "Bahria Town Phase 6": [
+    [
+      "CDA",
+      "Bahria Town, Phase-II,III,V & VI"
+    ]
+  ],
+  "Bahria Town Phase 4": [
+    [
+      "CDA",
+      "Bahria Town (Phase-III-E- IV)"
+    ]
+  ],
+  "Bahria Town": []
+}

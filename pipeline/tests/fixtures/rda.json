@@ -1,0 +1,66 @@
+{
+ "societies": [
+  {
+   "map": {
+    "mapUrl": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/26e1d0e4-f1a7-4db5-84b4-625b4c24542c-PECHscheme.JPG.jpeg",
+    "publicId": "societies_map/26e1d0e4-f1a7-4db5-84b4-625b4c24542c-PECHscheme.JPG.jpeg"
+   },
+   "_id": "6a7997081d0f4945de1eb091",
+   "name": "Pakistan Employees Cooperative Housing Society (PECHS)",
+   "location": "Mohri Khatran and Gurbal",
+   "status": "approved",
+   "statusDescription": "lop approved on area of 3489 kanals.",
+   "createdAt": "2026-08-10T09:16:56.024Z",
+   "updatedAt": "2026-08-10T09:18:03.075Z",
+   "__v": 0
+  },
+  {
+   "map": {
+    "mapUrl": "https://pub-480f7399580a4e4496490b6a8bd298f6.r2.dev/societies_map/c8cbe0a8-61bc-4aa0-95a2-ad655f4bdd43-Al Haram City Phase 1 Part 1.jpg",
+    "publicId": "societies_map/c8cbe0a8-61bc-4aa0-95a2-ad655f4bdd43-Al Haram City Phase 1 Part 1.jpg"
+   },
+   "_id": "6953c7729240e880163a1406",
+   "name": "Al Haram City Phase 1",
+   "location": "Kolian Par, Chakri Road",
+   "status": "approved",
+   "statusDescription": "lop approved",
+   "createdAt": "2025-12-30T12:37:06.399Z",
+   "updatedAt": "2026-07-01T08:51:59.178Z",
+   "__v": 0,
+   "mortagedPlotsLink": " a, z"
+  },
+  {
+   "map": {
+    "mapUrl": null,
+    "publicId": null
+   },
+   "_id": "681c68c54b536518a33e79ef",
+   "name": "Kingdom valley",
+   "location": "mouza choora",
+   "status": "approved",
+   "statusDescription": "approved by phata over 103 kanal 15 marlas",
+   "mortagedPlotsLink": null,
+   "createdAt": "2025-05-08T08:18:13.738Z",
+   "updatedAt": "2025-12-30T10:26:45.979Z",
+   "__v": 0
+  },
+  {
+   "map": {
+    "mapUrl": null,
+    "publicId": null
+   },
+   "_id": "681c68c54b536518a33e79ec",
+   "name": "Forest town",
+   "location": "Chak beli khan road",
+   "status": "approved",
+   "statusDescription": "approved by phata",
+   "mortagedPlotsLink": null,
+   "createdAt": "2025-05-08T08:18:13.139Z",
+   "updatedAt": "2025-12-30T10:27:59.375Z",
+   "__v": 0
+  }
+ ],
+ "currentPage": 1,
+ "totalPages": 7,
+ "totalSocieties": 78
+}

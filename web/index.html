@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PakkaPata: homes and society checks for Islamabad and Rawalpindi</title>
+<meta name="description" content="Check whether a housing society is approved or on the illegal list, and see live homes for sale and rent across Islamabad and Rawalpindi on one map.">
+<meta name="author" content="Mustafa Waheed">
+<meta name="copyright" content="© 2026 Mustafa Waheed">
+<meta name="theme-color" content="#3b3f9e">
+<meta property="og:title" content="PakkaPata">
+<meta property="og:description" content="Check a society with CDA and RDA records, then find a home in Islamabad or Rawalpindi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="./logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="manifest" href="./manifest.webmanifest">
+</head>
+<body data-tab="find" data-view="map">
+<a class="skip" href="#panel">Skip to search</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="PakkaPata, start again"><img src="./logo.svg" alt="" width="34" height="34"><span class="word">PakkaPata</span><span class="urdu" lang="ur" dir="rtl">پکا پتا</span></a>
+  <nav class="tabs" aria-label="Sections">
+    <button data-tab="find">Find a home</button>
+    <button data-tab="check">Check a society</button>
+    <button data-tab="saved">Saved <span id="saved-n"></span></button>
+  </nav>
+  <button class="fresh" id="fresh" title="Where the data comes from"></button>
+  <button class="round" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20"><path d="M10 2.5a7.5 7.5 0 1 0 0 15z" class="fill"/><circle cx="10" cy="10" r="7.5"/></svg></button>
+</header>
+<main>
+  <section id="panel" aria-label="Search" tabindex="-1">
+    <div class="pane" id="pane-find"></div>
+    <div class="pane" id="pane-check"></div>
+    <div class="pane" id="pane-saved"></div>
+    <footer class="own">© 2026 Mustafa Waheed. Code under the <button class="plain" id="licence">MIT licence</button>.</footer>
+  </section>
+  <div id="mapbox"><div id="map" role="region" aria-label="Map"></div>
+    <div class="legend" id="legend"></div>
+    <button class="seg-m" id="view" type="button"></button>
+  </div>
+  <aside id="detail" aria-label="Details" hidden></aside>
+</main>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem">PakkaPata needs JavaScript to draw the map and run the search.</p></noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

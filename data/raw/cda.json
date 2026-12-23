@@ -1,0 +1,1287 @@
+{
+"schemes": [
+{
+"name": "AGOCHS, Phase-I",
+"url": "https://cda.gov.pk/housing-schemes/agochs-phase-i",
+"zone": "5",
+"road": "IHW/Soan Garden",
+"kanal": 1114.14,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "AGOCHS, Phase-II",
+"url": "https://cda.gov.pk/housing-schemes/agochs-phase-ii",
+"zone": "5",
+"road": "GT Road",
+"kanal": 3517.0,
+"lop": "Approved",
+"noc": "Cancelled"
+},
+{
+"name": "Al-Hamra Avenue",
+"url": "https://cda.gov.pk/housing-schemes/al-hamra-avenue",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1074.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Al-Hamra Hills Agro Farming Scheme",
+"url": "https://cda.gov.pk/housing-schemes/al-hamra-hills-agro-farming-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 1423.0,
+"lop": "Approved",
+"noc": "Cancelled"
+},
+{
+"name": "Al-Makkah City",
+"url": "https://cda.gov.pk/housing-schemes/al-makkah-city",
+"zone": "5",
+"road": "Japan Road",
+"kanal": 408.43,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Anza Zephyr Dale Agro Farms",
+"url": "https://cda.gov.pk/housing-schemes/anza-zephyr-dale-agro-farms",
+"zone": "4",
+"road": "GT Road",
+"kanal": 4980.95,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Army Welfare Trust",
+"url": "https://cda.gov.pk/housing-schemes/army-welfare-trust",
+"zone": "5",
+"road": "GT Road",
+"kanal": 4710.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Bahria Enclave Phase-I Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/bahria-enclave-phase-i-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 12543.11,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Bahria Enclave-II, Agro Farming Scheme",
+"url": "https://cda.gov.pk/housing-schemes/bahria-enclave-ii-agro-farming-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 2489.38,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Bahria Enclave-II, Phase-II, Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/bahria-enclave-ii-phase-ii-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 1180.04,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Bahria Garden City",
+"url": "https://cda.gov.pk/housing-schemes/bahria-garden-city",
+"zone": "5",
+"road": "GT Road",
+"kanal": 3232.4,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Bahria Town (Phase-III-E- IV)",
+"url": "https://cda.gov.pk/housing-schemes/bahria-town-phase-iii-e-iv",
+"zone": "5",
+"road": "GT Road",
+"kanal": 2099.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Bahria Town (Phase-VII-E)",
+"url": "https://cda.gov.pk/housing-schemes/bahria-town-phase-vii-e",
+"zone": "5",
+"road": "GT Road / Bahria Expressway",
+"kanal": 711.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Bahria Town, Phase VII",
+"url": "https://cda.gov.pk/housing-schemes/bahria-town-phase-vii",
+"zone": "5",
+"road": "GT Road / Bahria Expressway",
+"kanal": 879.53,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Bahria Town, Phase-II,III,V & VI",
+"url": "https://cda.gov.pk/housing-schemes/bahria-town-phase-iiiiiv-vi",
+"zone": "5",
+"road": "GT Road",
+"kanal": 2501.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Cabinet Division Employees Co-operative Housing Society",
+"url": "https://cda.gov.pk/housing-schemes/cabinet-division-employees-co-operative-housing-society",
+"zone": "2",
+"road": "GT Road",
+"kanal": 4405.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Capital Enclave",
+"url": "https://cda.gov.pk/housing-schemes/capital-enclave",
+"zone": "5",
+"road": "Islamabad Expressway",
+"kanal": 771.51,
+"lop": "Provisional Approval",
+"noc": "Not Issued"
+},
+{
+"name": "CBR Town",
+"url": "https://cda.gov.pk/housing-schemes/cbr-town",
+"zone": "5",
+"road": "IHW",
+"kanal": 1687.85,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Engineers Co-opertaive",
+"url": "https://cda.gov.pk/housing-schemes/engineers-co-opertaive",
+"zone": "5",
+"road": "GT Road",
+"kanal": 4298.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Engineers Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/engineers-housing-scheme",
+"zone": "2",
+"road": "GT Road",
+"kanal": 1156.29,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Faisal Residencia Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/faisal-residentia-housing-scheme",
+"zone": "2",
+"road": "E.F Principal Road",
+"kanal": 1220.6,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Federal Government Employees Housing Foundation (FGEHF)",
+"url": "https://cda.gov.pk/housing-schemes/federal-government-employees-housing-foundation-fgehf",
+"zone": "4",
+"road": "GT Road",
+"kanal": 3090.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Federation of Employees",
+"url": "https://cda.gov.pk/housing-schemes/federation-of-employees",
+"zone": "2",
+"road": "GT Road",
+"kanal": 443.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "FIA Park Enclave Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/fia-park-enclave-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 401.97,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Grace Valley",
+"url": "https://cda.gov.pk/housing-schemes/grace-valley",
+"zone": "5",
+"road": "GT Road",
+"kanal": 436.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Gulberg Greens Farm Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/gulberg-greens-farm-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 3862.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Gulberg Residencia (IBECHS Ph-III) Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/gulberg-residencia-ibechs-ph-iii-housing-scheme",
+"zone": "5",
+"road": "GT Road",
+"kanal": 19390.36,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Gulshan-e-Rabia",
+"url": "https://cda.gov.pk/housing-schemes/gulshan-e-rabia",
+"zone": "5",
+"road": "GT Road",
+"kanal": 447.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Gulshan-e-Sehat",
+"url": "https://cda.gov.pk/housing-schemes/gulshan-e-sehat",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1748.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Icon Garden",
+"url": "https://cda.gov.pk/housing-schemes/icon-garden",
+"zone": "5",
+"road": "GT Road",
+"kanal": 146.92,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Islamabad Gardens",
+"url": "https://cda.gov.pk/housing-schemes/islamabad-gardens",
+"zone": "5",
+"road": "GT Road",
+"kanal": 811.5,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Islamabad Model Town",
+"url": "https://cda.gov.pk/housing-schemes/islamabad-model-town",
+"zone": "4",
+"road": "GT Road",
+"kanal": 423.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Jeddah Town",
+"url": "https://cda.gov.pk/housing-schemes/jeddah-town",
+"zone": "5",
+"road": "GT Road",
+"kanal": 800.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Jinnah Garden Phase-1 Extension",
+"url": "https://cda.gov.pk/housing-schemes/jinnah-garden-phase-1-extension",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1826.5,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Jinnah Garden, Phase-I",
+"url": "https://cda.gov.pk/housing-schemes/jinnah-garden-phase-i",
+"zone": "5",
+"road": "Islamabad Expressway",
+"kanal": 2548.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Jinnah Garden, Phase-II",
+"url": "https://cda.gov.pk/housing-schemes/jinnah-garden-phase-ii",
+"zone": "5",
+"road": "GT Road",
+"kanal": 430.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Jinnah Town",
+"url": "https://cda.gov.pk/housing-schemes/jinnah-town",
+"zone": "5",
+"road": "GT Road",
+"kanal": 2549.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Kashmir Gardens Farming Scheme",
+"url": "https://cda.gov.pk/housing-schemes/kashmir-gardens-farming-scheme",
+"zone": "5",
+"road": "GT Road",
+"kanal": 2660.13,
+"lop": "Provisional Approval",
+"noc": "Not Issued"
+},
+{
+"name": "Khayaban-e-Kashmir, Phase (Extension)",
+"url": "https://cda.gov.pk/housing-schemes/khayaban-e-kashmir-phase-extension",
+"zone": "2",
+"road": "GT Road",
+"kanal": 3325.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Khayaban-e-Kashmir, Phase-I",
+"url": "https://cda.gov.pk/housing-schemes/khayaban-e-kashmir-phase-i",
+"zone": "2",
+"road": "GT Road",
+"kanal": 3482.62,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Khayaban-e-Kashmir, Phase-II",
+"url": "https://cda.gov.pk/housing-schemes/khayaban-e-kashmir-phase-ii",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1345.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Margalla View Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/margalla-view-housing-scheme",
+"zone": "2",
+"road": "GT Road",
+"kanal": 1912.02,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Margalla View Housing Scheme (Extension)",
+"url": "https://cda.gov.pk/housing-schemes/margalla-view-housing-scheme-extension",
+"zone": "2",
+"road": "GT Road",
+"kanal": 292.25,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Ministry of Interior Employees Co-operative Housing Society",
+"url": "https://cda.gov.pk/housing-schemes/ministry-of-interior-employees-co-operative-housing-society",
+"zone": "2",
+"road": "GT Road",
+"kanal": 1630.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Morgah City",
+"url": "https://cda.gov.pk/housing-schemes/morgah-city",
+"zone": "5",
+"road": "GT Road",
+"kanal": 882.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Multi Gardens, Phase-I",
+"url": "https://cda.gov.pk/housing-schemes/multi-gardens-phase-i",
+"zone": "2",
+"road": "GT Road",
+"kanal": 4815.75,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "National Assembly Empolyees Cooperative Housing Society (NAECHS)",
+"url": "https://cda.gov.pk/housing-schemes/national-assembly-empolyees-cooperative-housing-society-naechs",
+"zone": "5",
+"road": "GT Road",
+"kanal": 407.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "National Cooperative Housing Society & New Islamabad Enclave",
+"url": "https://cda.gov.pk/housing-schemes/national-cooperative-housing-society-new-islamabad-enclave",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1037.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "National Police Foundation",
+"url": "https://cda.gov.pk/housing-schemes/national-police-foundation",
+"zone": "2",
+"road": "GT Road",
+"kanal": 1325.0,
+"lop": "Approved",
+"noc": "Cancelled"
+},
+{
+"name": "Naval Anchorage",
+"url": "https://cda.gov.pk/housing-schemes/naval-anchorage",
+"zone": "5",
+"road": "GT Road",
+"kanal": 3702.7,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "New Islamabad Garden",
+"url": "https://cda.gov.pk/housing-schemes/new-islamabad-garden",
+"zone": "2",
+"road": "GT Road",
+"kanal": 800.0,
+"lop": "Approved",
+"noc": "Cancelled"
+},
+{
+"name": "OPF Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/opf-housing-scheme",
+"zone": "5",
+"road": "GT Road",
+"kanal": 4683.25,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Pakistan Medical Cooperative Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/pakistan-medical-cooperative-housing-scheme",
+"zone": "1",
+"road": "Islamabad Expressway",
+"kanal": 276.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Pakistan Navy Farms, Simly Dam Road, Islamabad",
+"url": "https://cda.gov.pk/housing-schemes/pakistan-navy-farms-simly-dam-road-islamabad",
+"zone": "4",
+"road": "GT Road",
+"kanal": 2343.26,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Paradise City",
+"url": "https://cda.gov.pk/housing-schemes/paradise-city",
+"zone": "2",
+"road": "Fateh Jang Road",
+"kanal": 1900.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Park View City Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/park-view-city-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 1067.9,
+"lop": "Approved",
+"noc": "Approved"
+},
+{
+"name": "Parliamentarians Enclave",
+"url": "https://cda.gov.pk/housing-schemes/parliamentarians-enclave",
+"zone": "5",
+"road": "GT Road",
+"kanal": 414.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Rahman Enclave Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/rahman-enclave-housing-scheme",
+"zone": "4",
+"road": "GT Road",
+"kanal": 705.68,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "River Garden",
+"url": "https://cda.gov.pk/housing-schemes/river-garden",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1079.17,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Roshan Pakistan (RP) Corporation Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/roshan-pakistan-rp-corporation-housing-scheme",
+"zone": "2",
+"road": "GT Road",
+"kanal": 1619.0,
+"lop": "Cancelled",
+"noc": "Cancelled"
+},
+{
+"name": "Senate Avenue",
+"url": "https://cda.gov.pk/housing-schemes/senate-avenue",
+"zone": "5",
+"road": "GT Road",
+"kanal": 680.0,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Services Co-operative Housing Society",
+"url": "https://cda.gov.pk/housing-schemes/services-co-operative-housing-society",
+"zone": "5",
+"road": "E-11",
+"kanal": 255.0,
+"lop": "Cancelled",
+"noc": "Not Issued"
+},
+{
+"name": "Soan Garden Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/soan-garden-housing-scheme",
+"zone": "5",
+"road": "Islamabad Expressway",
+"kanal": 2985.0,
+"lop": "Approved",
+"noc": "Cancelled"
+},
+{
+"name": "Supreme Court Employees Housing Scheme",
+"url": "https://cda.gov.pk/housing-schemes/supreme-court-employees-housing-scheme",
+"zone": "2",
+"road": "Service Road, Srinagar Highway",
+"kanal": 2222.06,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "T & T Employees Cooperative Housing Society",
+"url": "https://cda.gov.pk/housing-schemes/ms-tt-employees-cooperative-housing-society",
+"zone": "2",
+"road": "Fateh Jang Road",
+"kanal": 1194.7,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Tele Gardens Housing Scheme, F-17, Islamabad",
+"url": "https://cda.gov.pk/housing-schemes/tele-gardens-housing-scheme-f-17-islamabad",
+"zone": "2",
+"road": "Fateh Jang Road",
+"kanal": 1757.65,
+"lop": "Approved",
+"noc": "Issued"
+},
+{
+"name": "Tele Town",
+"url": "https://cda.gov.pk/housing-schemes/tele-town",
+"zone": "5",
+"road": "Dharwala Road",
+"kanal": 499.5,
+"lop": "Approved",
+"noc": null
+},
+{
+"name": "WWF Labor Colony",
+"url": "https://cda.gov.pk/housing-schemes/wwf-labor-colony",
+"zone": "5",
+"road": "GT Road",
+"kanal": 1511.0,
+"lop": "Approved",
+"noc": "Not Issued"
+},
+{
+"name": "Zaraj Housing",
+"url": "https://cda.gov.pk/housing-schemes/zaraj-housing",
+"zone": "5",
+"road": "HUMAK",
+"kanal": 1564.0,
+"lop": "Approved",
+"noc": "Issued"
+}
+],
+"illegal": [
+{
+"name": "Abdullah Town, H-17",
+"zone": "1"
+},
+{
+"name": "Ammar Town, H-17",
+"zone": "1"
+},
+{
+"name": "Buraq Valley, H-17",
+"zone": "1"
+},
+{
+"name": "Capital Hills Residencia, D-14",
+"zone": "1"
+},
+{
+"name": "Chinnar Town, H-17",
+"zone": "1"
+},
+{
+"name": "Civic Center, H-17",
+"zone": "1"
+},
+{
+"name": "Fazal-e-Rabbi, H-17",
+"zone": "1"
+},
+{
+"name": "Green Valley, D-14",
+"zone": "1"
+},
+{
+"name": "Gulshan-e-Taleem, H-15",
+"zone": "1"
+},
+{
+"name": "Jhangi Sayedaan Homes, H-15",
+"zone": "1"
+},
+{
+"name": "Karam Elahi Town, H-13",
+"zone": "1"
+},
+{
+"name": "Margalla View Valley, D-14",
+"zone": "1"
+},
+{
+"name": "Paradise Valley, D-14",
+"zone": "1"
+},
+{
+"name": "Peral Orchard, H-17",
+"zone": "1"
+},
+{
+"name": "Qamar Garden, H-15",
+"zone": "1"
+},
+{
+"name": "Sher Zaman Garden, H-17",
+"zone": "1"
+},
+{
+"name": "Shifa International Housing Society, H-17",
+"zone": "1"
+},
+{
+"name": "Talha Farms, H-17",
+"zone": "1"
+},
+{
+"name": "Tayyab Garden, H-15",
+"zone": "1"
+},
+{
+"name": "Zammar Valley, H-17",
+"zone": "1"
+},
+{
+"name": "Faisal Margalla City, A-17",
+"zone": "2"
+},
+{
+"name": "Islamabad Farming Scheme, D-17",
+"zone": "2"
+},
+{
+"name": "Khayaban-e-Kashmir-I (Extension), Sector G-15, Zone-2",
+"zone": "2"
+},
+{
+"name": "Margalla North Housing Scheme, C-17",
+"zone": "2"
+},
+{
+"name": "Ministry of Interior Employees Housing Scheme (Extension), Sector G-16, Zone-2",
+"zone": "2"
+},
+{
+"name": "Smart Vilas Housing Scheme, D-17",
+"zone": "2"
+},
+{
+"name": "Top View Housing Scheme, D-17",
+"zone": "2"
+},
+{
+"name": "786 Residentia",
+"zone": "3"
+},
+{
+"name": "Al-Rayan Residency, Shah Allah Ditta",
+"zone": "3"
+},
+{
+"name": "Ali Town",
+"zone": "3"
+},
+{
+"name": "Arcadia City, Murree Road",
+"zone": "3"
+},
+{
+"name": "Aryan Enclave Korang Road, Banni Gala",
+"zone": "3"
+},
+{
+"name": "Babar Enclave",
+"zone": "3"
+},
+{
+"name": "Bani Gala Hill View Road, Bani Galla",
+"zone": "3"
+},
+{
+"name": "Bani Gala Hills",
+"zone": "3"
+},
+{
+"name": "Green Hills",
+"zone": "3"
+},
+{
+"name": "Green Meadows (North Ridge) Housing Scheme, Shah Allah Ditta",
+"zone": "3"
+},
+{
+"name": "Karsaz Villas, Shah Allah Ditta",
+"zone": "3"
+},
+{
+"name": "Lake View Lane, Bani Gala",
+"zone": "3"
+},
+{
+"name": "Major Makhdoom Society, Shah Allah Ditta",
+"zone": "3"
+},
+{
+"name": "Mid Margalla, Shah Allah Ditta",
+"zone": "3"
+},
+{
+"name": "OGDCL Town, Chattar",
+"zone": "3"
+},
+{
+"name": "Yar Muhammad Society, Banni Gala",
+"zone": "3"
+},
+{
+"name": "Abdullah Garden, Kurri Road",
+"zone": "4"
+},
+{
+"name": "Abu Bakar Town, adjacent to Ghouri Town",
+"zone": "4"
+},
+{
+"name": "Adil Valley/Farms, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Al Mustafa Valley, Murree Road",
+"zone": "4"
+},
+{
+"name": "Al-Amin Garden Karor/Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Al-Huda Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Al-Rehman City View, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Al-Syed Avenue, Park Road",
+"zone": "4"
+},
+{
+"name": "Ali Model Town",
+"zone": "4"
+},
+{
+"name": "Ameen Town",
+"zone": "4"
+},
+{
+"name": "Ameer Khan Enclave",
+"zone": "4"
+},
+{
+"name": "Arslan Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Asian Ranches Villas, Lehtrar, Simly Dam Link Road",
+"zone": "4"
+},
+{
+"name": "Babar Enclave, Jinnah Avenue Mohra Noor",
+"zone": "4"
+},
+{
+"name": "Badar Farms, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Bahria Enclave (Extension), Zone-4",
+"zone": "4"
+},
+{
+"name": "Bahria Enclave Farm Housing Scheme (Extension), Zone-4",
+"zone": "4"
+},
+{
+"name": "Belgium Town, Murree Road",
+"zone": "4"
+},
+{
+"name": "Bhara Kahu Enclave, Murree Road",
+"zone": "4"
+},
+{
+"name": "Bilal Town, Khanna Chowk",
+"zone": "4"
+},
+{
+"name": "Blue Enclave, Lehtrar Simly Dam Link Road",
+"zone": "4"
+},
+{
+"name": "Canterbury Enclave, Park Road",
+"zone": "4"
+},
+{
+"name": "Capital Gardens, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Capital Hills, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Chaman zar Hill, Barakahu Murree Road",
+"zone": "4"
+},
+{
+"name": "City View Near Nilore",
+"zone": "4"
+},
+{
+"name": "Country Farms Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Dhanyal Town Hurno Thanda Pani",
+"zone": "4"
+},
+{
+"name": "Doctors Enclave, Park Road",
+"zone": "4"
+},
+{
+"name": "Dream Land City, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Federal Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Friends Enter Prizes Pind Bagwal",
+"zone": "4"
+},
+{
+"name": "Ghaznavi Homes",
+"zone": "4"
+},
+{
+"name": "Ghouri Gardens, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Ghouri Towns (ALL Phases)",
+"zone": "4"
+},
+{
+"name": "Green Avenue-2 Housing Schemes Kurri Road",
+"zone": "4"
+},
+{
+"name": "Green Avenue, Park Road",
+"zone": "4"
+},
+{
+"name": "Green Fields/Lands, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Green Hills, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Green Homes, Karor Road",
+"zone": "4"
+},
+{
+"name": "Green Residencia, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Green Valley (1&2), Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Green Valley, Karor Road",
+"zone": "4"
+},
+{
+"name": "Gulberg Town (1&2) Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Gulf Residencia-2 (Baqar Shah), Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Gulf Residencia, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Gulf Residencia, Phase-2, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Hill View Houses, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Ideal Residencia, adjacent to Park Enclave-I",
+"zone": "4"
+},
+{
+"name": "Iqbal Town, Islamabad Expressway",
+"zone": "4"
+},
+{
+"name": "Islamabad Green Paradise, Koral Road",
+"zone": "4"
+},
+{
+"name": "Islamabad Green Paradise, rear side of Ghouri Town",
+"zone": "4"
+},
+{
+"name": "Islamabad Saif Garden, Kirpa Road/Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Islamabad Villas, rear side of Park Enclave",
+"zone": "4"
+},
+{
+"name": "Ittefaq Town, Old Kirpa Road",
+"zone": "4"
+},
+{
+"name": "Japan Valley, Kahuta/Lehtrar Link",
+"zone": "4"
+},
+{
+"name": "Kashmir Gardens (Extension), Zone-4",
+"zone": "4"
+},
+{
+"name": "Kiani Town, Kirpa Road, Off Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Kohsar Enclave, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Koral Town",
+"zone": "4"
+},
+{
+"name": "Korang Valley, Barakahu Murree Road",
+"zone": "4"
+},
+{
+"name": "Madina Enclave Mouza Tumair/Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Madina Enclave Phase-I, Lehtrar- Simly Dam Link Road",
+"zone": "4"
+},
+{
+"name": "Madina Town, Khanna Dak/Islamabad Expressway",
+"zone": "4"
+},
+{
+"name": "Makkah Town Phase-I, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Makkah Town, Hurno Thanda Pani Nilore",
+"zone": "4"
+},
+{
+"name": "Margalla Gardens, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Margalla Valley/Al-Mustafa Enclave, Murree Road",
+"zone": "4"
+},
+{
+"name": "Marwa Town, Ghouri Town Road",
+"zone": "4"
+},
+{
+"name": "Media City, Kirpa Road",
+"zone": "4"
+},
+{
+"name": "Memon Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Mufti Mehmood Enclave, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Muslim Town Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Mustafa Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Muzaffar Town, Simly Dam Road/ Pind Begwal",
+"zone": "4"
+},
+{
+"name": "Naval Anchorage (Extension), Zone-4",
+"zone": "4"
+},
+{
+"name": "Naval Farms Extension, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Neelam Valley, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Neelum Valley, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "New University Town (near COMSATS), Park Road",
+"zone": "4"
+},
+{
+"name": "Opel Villas, off Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Paradise Enclave, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Paradise Point Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Prime Enclave",
+"zone": "4"
+},
+{
+"name": "PTV Colony, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Qurtubal Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Rawal Enclave Phase-3, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Rawal Enclave, Kuri Road",
+"zone": "4"
+},
+{
+"name": "Razzaq Town, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Rehan City, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Royal Avenue, Park Road",
+"zone": "4"
+},
+{
+"name": "Royal City, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Royal Homes, Harno Thanda Pani/ Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Sadiq Town, Barakahu Murree Road",
+"zone": "4"
+},
+{
+"name": "Safari Garden, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Saif Garden, Ali Pur Farash",
+"zone": "4"
+},
+{
+"name": "Sanabil Garden Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Satti Town, Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Shaheen Farms, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Shaheen Town (Phase 1,2 & 3), Lehtrar Road",
+"zone": "4"
+},
+{
+"name": "Shaheen Town Phase-4, Karor Road",
+"zone": "4"
+},
+{
+"name": "Simly Valley (1&2) Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Snober Hills, Bhara Kahu",
+"zone": "4"
+},
+{
+"name": "Spring Valley, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Suffa Valley, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "University Enclave Lehtrar Road, Farash Town",
+"zone": "4"
+},
+{
+"name": "Usama Town, Hurno Thanda Pani",
+"zone": "4"
+},
+{
+"name": "Warisha Town, Barakahu Murree Road",
+"zone": "4"
+},
+{
+"name": "Zunair Town, Simly Dam Road",
+"zone": "4"
+},
+{
+"name": "Bahria Garden City (Extension), Zone-5",
+"zone": "5"
+},
+{
+"name": "Bahria Phase-1,2,3,5&6 (Extension), Zone-5",
+"zone": "5"
+},
+{
+"name": "Bahria Phases 3-E&4 (Extension), Zone-5",
+"zone": "5"
+},
+{
+"name": "Bahria Safari Villas-II Housing Scheme",
+"zone": "5"
+},
+{
+"name": "Jinnah Garden-I (Extension), Zone-5",
+"zone": "5"
+},
+{
+"name": "KRL EHS, Kallar Sayedaan Road [Partial]",
+"zone": "5"
+},
+{
+"name": "National Police Foundation, O-9",
+"zone": "5"
+},
+{
+"name": "Naval Anchorage (Extension), Zone-5",
+"zone": "5"
+},
+{
+"name": "Pak PWD Employees Housing Scheme",
+"zone": "5"
+},
+{
+"name": "Pakistan Town, Phase-II",
+"zone": "5"
+},
+{
+"name": "Rawat Enclave, Kallar Sayedaan Road",
+"zone": "5"
+},
+{
+"name": "Shakil Satti, Tanveer Khokhar Town, Japan Road",
+"zone": "5"
+},
+{
+"name": "Soan Gardens Housing Scheme (Extension), Zone-5",
+"zone": "5"
+}
+]
+}

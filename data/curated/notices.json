@@ -1,0 +1,13 @@
+{
+  "_about": "Public notices by CDA and RDA that change how a list entry should be read. Each one names its source. 'match' holds area or scheme names as they appear on the site.",
+  "notices": [
+    {"match": ["Bahria Town Phase 8", "Phase 8, Bahria Town, Sector M", "Phase 8, Bahria Town, Sector L", "Bahria Town Phase- VIII", "Bahria Town Phase-VIII"], "by": "RDA", "date": "July 2026",
+     "text": "RDA issued Bahria Town a show-cause notice and told the public to avoid unauthorised bookings in Phase 8 sectors J, K, L, M, N, O, P and Rose Garden.", "url": "https://rda.gop.pk/"},
+    {"match": ["Taj Residencia", "Saffron City"], "by": "RDA", "date": "2026",
+     "text": "RDA issued a show-cause notice for illegal marketing.", "url": "https://rda.gop.pk/"},
+    {"match": ["Bahria Town Phase 4", "Bahria Town (Phase-III-E- IV)"], "by": "CDA", "date": "17 September 2026",
+     "text": "CDA published a notice cancelling / withdrawing the layout plan of Bahria Town Phase III-E and IV, although its scheme list still shows the plan as approved.", "url": "https://www.cda.gov.pk/publicNotices"},
+    {"match": ["Tele Town"], "by": "CDA", "date": "26 October 2026",
+     "text": "CDA published a notice cancelling / withdrawing the layout plan of Tele Town, although its scheme list still shows the plan as approved.", "url": "https://www.cda.gov.pk/publicNotices"}
+  ]
+}
