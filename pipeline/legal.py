@@ -4,10 +4,11 @@
   plan     the layout plan is approved, but no NOC or final sanction is shown
   revoked  an approval was cancelled or withdrawn, or the authority disputes it
   illegal  the name is on the authority's illegal list
+  gov      PHATA names it among its schemes; its page gives no status
 """
 import re
 
-ORDER = ["noc", "plan", "revoked", "illegal"]
+ORDER = ["gov", "noc", "plan", "revoked", "illegal"]
 
 
 def cda_verdict(lop, noc):

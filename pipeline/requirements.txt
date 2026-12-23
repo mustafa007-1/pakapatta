@@ -1,0 +1,3 @@
+# Only for two optional sources, the PBS rent figure and Overture Maps. Everything else runs on plain Python.
+overturemaps==2.2.0
+pypdf==7.4.2

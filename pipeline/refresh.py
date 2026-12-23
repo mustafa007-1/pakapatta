@@ -12,10 +12,10 @@ import traceback
 
 from . import build
 from .common import RAW, Client, SourceError, now, read_json, write_json
-from .sources import cda, graana, osm, rda, zameen
+from .sources import cda, graana, osm, overture, pbs, phata, rda, zameen
 
 KEEP_AT_LEAST = 0.6  # of the previous size
-OSM_DAYS = 7
+EVERY = {"osm": 7, "phata": 7, "pbs": 7, "overture": 28}  # days between reads; everything else is daily
 
 
 def guard(label, new, old):
@@ -66,13 +66,34 @@ def do_osm(client):
     return len(d["places"]) + len(d["pois"])
 
 
-SOURCES = {"cda": do_cda, "rda": do_rda, "graana": do_graana, "zameen": do_zameen, "osm": do_osm}
+def do_phata(client):
+    rows = phata.fetch(client)
+    guard("PHATA schemes", len(rows), len(read_json(RAW / "phata.json", [])))
+    write_json(RAW / "phata.json", rows, indent=0)
+    return len(rows)
+
+
+def do_pbs(client):
+    write_json(RAW / "rent_index.json", pbs.fetch(client, read_json(RAW / "rent_index.json")), indent=0)
+    return 1
+
+
+def do_overture(client):
+    rows = overture.fetch(client)
+    guard("Overture places", len(rows), len(read_json(RAW / "overture.json", [])))
+    if not rows:
+        raise SourceError("Overture returned nothing usable")
+    write_json(RAW / "overture.json", rows, indent=0)
+    return len(rows)
+
+
+SOURCES = {"cda": do_cda, "rda": do_rda, "phata": do_phata, "graana": do_graana, "zameen": do_zameen, "osm": do_osm, "pbs": do_pbs, "overture": do_overture}
 
 
 def due(name, status, today):
-    """OpenStreetMap changes slowly and is run by volunteers: ask once a week."""
+    """Slow sources, and those run by volunteers, are asked less often."""
     at = (status.get(name) or {}).get("at")
-    return name != "osm" or not at or (today - dt.date.fromisoformat(at[:10])).days >= OSM_DAYS
+    return not at or (today - dt.date.fromisoformat(at[:10])).days >= EVERY.get(name, 0)
 
 
 def run(wanted, client=None, sources=SOURCES):

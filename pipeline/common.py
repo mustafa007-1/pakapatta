@@ -1,6 +1,6 @@
 """Shared plumbing for the crawlers: polite HTTP, robots.txt, JSON files and units.
 
-Only the Python standard library is used, so the daily job has nothing to install and no paid keys.
+Only the Python standard library is used here, and no paid keys. Two optional sources need pipeline/requirements.txt.
 """
 import datetime as dt
 import json
@@ -111,10 +111,11 @@ class Client:
         self.rules = {}
         self.requests = 0
 
-    def _raw(self, url, data=None, timeout=45):
+    def _raw(self, url, data=None, timeout=45, binary=False):
         req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept-Language": "en"})
         with self.open(req, timeout) as r:
-            return r.read().decode("utf-8", "replace")
+            body = r.read()
+            return body if binary else body.decode("utf-8", "replace")
 
     def allowed(self, url):
         u = urllib.parse.urlsplit(url)
@@ -130,7 +131,7 @@ class Client:
                 raise SourceError(f"{host} is not reachable: {e}") from e
         return robots_allows(self.rules[host], u.path + (f"?{u.query}" if u.query else ""))
 
-    def get(self, url, data=None, tries=3, timeout=45, check_robots=True):
+    def get(self, url, data=None, tries=3, timeout=45, check_robots=True, binary=False):
         """Page text, or None when the page is gone. Raises SourceError when the site refuses or stays down."""
         if check_robots and not self.allowed(url):
             raise SourceError(f"robots.txt does not allow {url}")
@@ -140,7 +141,7 @@ class Client:
                 self.sleep(self.delay)
             self.requests += 1
             try:
-                return self._raw(url, data, timeout)
+                return self._raw(url, data, timeout, binary)
             except urllib.error.HTTPError as e:
                 if e.code in (404, 410):
                     return None

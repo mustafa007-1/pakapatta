@@ -9,16 +9,18 @@ from collections import defaultdict
 
 from . import geo, legal, names, pricing
 from .common import CURATED, RAW, ROOT, WEB_DATA, in_bbox, now, read_json, write_json
+from .sources.phata import PAGE as PHATA_PAGE
 
 NEAR_KINDS = ("park", "transit", "school", "hospital", "shopping")
 NEAR_MAX = 3000
 MAX_AGE_DAYS = 365  # an ad older than this is a home that is almost surely gone
-AUTH_CITY = {"CDA": "Islamabad", "RDA": "Rawalpindi"}
+AUTH_CITY = {"CDA": "Islamabad", "RDA": "Rawalpindi", "PHATA": "Rawalpindi"}
+SAME_SPOT = 150  # metres: an Overture place this close to an OpenStreetMap one of its kind is the same place
 HISTORY = ROOT / "data" / "history.csv"
 
 
 # ---------- official records ----------
-def official_records(cda, rda):
+def official_records(cda, rda, phata=()):
     """Every scheme on every list, as one flat table."""
     out = []
 
@@ -36,6 +38,8 @@ def official_records(cda, rda):
     for s in rda["illegal"]:
         add("RDA", s["name"], "illegal", "On RDA's list of illegal housing schemes." + (f" {legal.rda_words(s['note'])}" if s["note"] else ""),
             where=s["location"], url="https://rda.gop.pk/ihs", updated=s["updated"])
+    for s in phata:
+        add("PHATA", s["name"], "gov", "Named on PHATA's page of schemes in the Rawalpindi region. The page gives no approval status.", url=PHATA_PAGE)
     # Two different sites can share a name ("National Police Foundation" is approved in E-11 and illegal in O-9).
     # When an illegal entry names its sector and the same name is also approved, the sector becomes part of the name.
     approved = {r["key"] for r in out if r["verdict"] != "illegal"}
@@ -130,6 +134,14 @@ def area_point(aid, areas):
     return None, False
 
 
+def merge_pois(osm, extra):
+    """OpenStreetMap first. Overture only fills gaps."""
+    have = defaultdict(list)
+    for p in osm:
+        have[p["k"]].append((p["lat"], p["lng"]))
+    return osm + [p for p in extra if all(geo.metres((p["lat"], p["lng"]), q) > SAME_SPOT for q in have[p["k"]])]
+
+
 class Nearby:
     CELL = 0.03
 
@@ -175,9 +187,9 @@ def attach_shapes(places, shapes):
 
 def build(raw, curated, history=(), stamp=None):
     listings, areas, projects = raw["listings"], raw["areas"], raw["projects"]
-    records = official_records(raw["cda"], raw["rda"])
+    records = official_records(raw["cda"], raw["rda"], raw.get("phata") or ())
     match = Matcher(records, curated["aliases"], curated["notices"])
-    locate, nearby = Locator(areas, raw["osm"]), Nearby(raw["osm"]["pois"])
+    locate, nearby = Locator(areas, raw["osm"]), Nearby(merge_pois(raw["osm"]["pois"], raw.get("overture") or []))
     status = raw.get("status") or {}
     read = dt.date.fromisoformat(((status.get("graana") or {}).get("at") or now())[:10])
     cutoff = (read - dt.timedelta(days=MAX_AGE_DAYS)).isoformat()
@@ -251,7 +263,7 @@ def build(raw, curated, history=(), stamp=None):
     count = defaultdict(int)
     for r in records:
         count[f"{r['by']}-{r['verdict']}"] += 1
-    app = {"built": stamp or now(), "sources": status, "yield": model,
+    app = {"built": stamp or now(), "sources": status, "yield": model, "rent": raw.get("rent_index"),
            "counts": {"homes": len(homes), "sale": sum(h[2] == "b" for h in homes), "rent": sum(h[2] == "r" for h in homes),
                       "listed": len(listings), "old": len(listings) - len(recent), "repeats": len(recent) - len(unique), "suspect": len(suspect), "unplaced": unplaced,
                       "areas": sum(p["kind"] == "area" for p in places), "projects": sum(p["kind"] == "project" for p in places),
@@ -315,7 +327,9 @@ def write_csv(out):
 
 def load():
     raw = {"listings": read_json(RAW / "listings.json"), "areas": read_json(RAW / "areas.json"), "projects": read_json(RAW / "projects.json", []),
-           "cda": read_json(RAW / "cda.json"), "rda": read_json(RAW / "rda.json"), "osm": read_json(RAW / "osm.json"), "status": read_json(RAW / "status.json", {})}
+           "cda": read_json(RAW / "cda.json"), "rda": read_json(RAW / "rda.json"), "osm": read_json(RAW / "osm.json"), "status": read_json(RAW / "status.json", {}),
+           # optional: the site works without them
+           "phata": read_json(RAW / "phata.json", []), "overture": read_json(RAW / "overture.json", []), "rent_index": read_json(RAW / "rent_index.json")}
     missing = [k for k in ("listings", "areas", "cda", "rda", "osm") if not raw[k]]
     if missing:
         raise SystemExit(f"Missing snapshots in data/raw: {', '.join(missing)}. Run: python -m pipeline.refresh")

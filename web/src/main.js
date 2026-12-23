@@ -281,7 +281,7 @@ const homeUrl = (h) => `https://www.graana.com/property/${h[H.slug] || h[H.id]}/
 function drawMap() {
   if (!map) return;
   if (tab === 'saved') map.show(saved.map((id) => asResult(placeById.get(id))), [], shapes, selected, placeById);
-  else if (tab === 'check') map.show([], app.places.filter((p) => p.kind !== 'project' && !['none', 'sector'].includes(p.verdict) && (!check.verdict || p.verdict === check.verdict) && (!check.by || p.records.some((i) => recById.get(i).by === check.by))), shapes, selected, placeById);
+  else if (tab === 'check') map.show([], app.places.filter((p) => p.kind !== 'project' && !['none', 'sector'].includes(p.verdict) && (!check.verdict || p.verdict === check.verdict) && p.records.some((i) => inOffice(recById.get(i)))), shapes, selected, placeById);
   else map.show(results, crit.legal || crit.near.length ? [] : app.places.filter((p) => p.kind === 'scheme' && (!crit.city || p.city === crit.city)), shapes, selected, placeById);
 }
 const inDeal = (p, deal) => search([p], homesBy, { ...DEFAULTS, projects: true, deal })[0];
@@ -335,7 +335,7 @@ function drawDetail(press = false) {
     <div class="dhead"><div style="flex:1"><h2>${esc(p.name)}</h2><p>${esc(project && p.area ? `${p.area}, ${p.city}` : p.city)}</p></div>
       <button class="round" id="d-save" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'}" title="${on ? 'Remove from saved' : 'Save'}">${ICON.save}</button><button class="round" id="d-close" aria-label="Close">${ICON.close}</button></div>
     ${project ? projectHtml(p) : legalHtml(p) + pricesHtml(p) + homesHtml(p)}
-    ${near ? `<div class="sec"><h3>Nearest</h3><dl class="near">${near}</dl><p class="small" style="margin-top:8px">Straight-line distance from the middle of the ${project ? 'project' : 'area'}, from OpenStreetMap.</p></div>` : ''}
+    ${near ? `<div class="sec"><h3>Nearest</h3><dl class="near">${near}</dl><p class="small" style="margin-top:8px">Straight-line distance from the middle of the ${project ? 'project' : 'area'}, from OpenStreetMap${app.sources.overture ? ' and Overture Maps' : ''}.</p></div>` : ''}
     <div class="sec"><div class="go">${out(where, 'Open in Google Maps')}${p.kind === 'area' ? out(`https://www.graana.com/area/${p.id.slice(1)}/x/`, 'Area on Graana') : ''}<button class="plain" id="d-link">Copy link</button></div>
       <p class="small" style="margin-top:9px">${p.approx ? 'Its own position is not published, so it is shown at the area it belongs to.' : `Position from ${esc(p.by)}.`}</p></div>`;
   if (press) $('detail').querySelector('.stamp')?.classList.add('press');
@@ -359,7 +359,12 @@ function pricesHtml(p) {
   const est = pr.est || {}, beds = [...new Set([...Object.keys(pr.buy), ...Object.keys(pr.rent)])].sort((a, b) => a - b);
   const cell = (s, e) => (s ? `<b>Rs ${money(s.mid)}</b><span class="small">${s.n === 1 ? '1 home' : `${s.n} homes, ${money(s.low)} to ${money(s.high)}`}</span>` : e ? `<b style="font-weight:500">about ${money(e)}</b><span class="small">our estimate</span>` : '<span class="small">None listed</span>');
   return `<div class="sec"><h3>Typical prices</h3>${pr.marla ? `<p class="big">Rs ${money(pr.marla.mid)} per marla</p><p class="small">Middle of ${pr.marla.n} houses for sale. Range ${money(pr.marla.low)} to ${money(pr.marla.high)}.</p>${trend(p)}` : ''}
-    ${beds.length ? `<table style="margin-top:12px"><thead><tr><th>Bedrooms</th><th>To buy</th><th>Rent a month</th></tr></thead><tbody>${beds.map((b) => `<tr><td><b>${b}${b === '6' ? '+' : ''}</b></td><td>${cell(pr.buy[b], est.buy?.[b])}</td><td>${cell(pr.rent[b], est.rent?.[b])}</td></tr>`).join('')}</tbody></table>` : ''}</div>`;
+    ${beds.length ? `<table style="margin-top:12px"><thead><tr><th>Bedrooms</th><th>To buy</th><th>Rent a month</th></tr></thead><tbody>${beds.map((b) => `<tr><td><b>${b}${b === '6' ? '+' : ''}</b></td><td>${cell(pr.buy[b], est.buy?.[b])}</td><td>${cell(pr.rent[b], est.rent?.[b])}</td></tr>`).join('')}</tbody></table>${Object.keys(pr.rent).length ? rentNote() : ''}` : ''}</div>`;
+}
+function rentNote() {
+  const r = app.rent;
+  if (!r) return '';
+  return `<p class="small" style="margin-top:9px">Across urban Pakistan, house rent ${r.change < 0 ? 'fell' : 'rose'} ${Math.abs(r.change).toFixed(1)}% in the year to ${day(`${r.month}-01`, { month: 'long', year: 'numeric' })}. ${out(r.url, 'Pakistan Bureau of Statistics')}. There is no official figure for this area.</p>`;
 }
 function trend(p) {
   if (!p.trend) return '';
@@ -391,17 +396,22 @@ function projectHtml(p) {
 }
 
 // ---------- check a society ----------
+// PHATA covers Punjab, so its entries belong with Rawalpindi.
+const inOffice = (r, by = check.by) => !by || r.by === by || (by === 'RDA' && r.by === 'PHATA');
+const OTHERS = [['PHATA', 'https://phata.punjab.gov.pk/', 'its own schemes, and private ones it approves in Punjab'], ['ICT Cooperative Societies Department', 'https://ictadministration.gov.pk/cooperative-societies-department/', 'cooperative societies in Islamabad'],
+  ['Punjab Cooperatives Department', 'https://cooperatives.punjab.gov.pk/housing_societies', 'cooperative societies in Rawalpindi']];
 function drawCheck() {
-  const n = (v, by) => records.filter((r) => r.verdict === v && (!by || r.by === by)).length;
+  const n = (v, by) => records.filter((r) => r.verdict === v && inOffice(r, by)).length;
   $('pane-check').innerHTML = `
-    <h1>Is this society legal?</h1><p class="lead">Type the name on your file or booking form. We look through ${records.length.toLocaleString('en')} entries that CDA and RDA publish.</p>
+    <h1>Is this society legal?</h1><p class="lead">Type the name on your file or booking form. We look through ${records.length.toLocaleString('en')} entries that CDA, RDA and PHATA publish.</p>
     <div class="find">${ICON.find}<input id="cq" type="search" placeholder="Name of the society" value="${esc(check.q)}" autocomplete="off" aria-label="Society name"></div>
     <div id="c-out"></div>
     <div class="pane-title"><h2>Browse the lists</h2></div>
     <div class="seg" id="c-by" role="group" aria-label="Authority">${[['', 'Both'], ['CDA', 'Islamabad'], ['RDA', 'Rawalpindi']].map(([v, t]) => `<button data-v="${v}" ${press(check.by === v)}>${t}</button>`).join('')}</div>
-    <div class="tally" id="c-verdict">${['noc', 'plan', 'revoked', 'illegal'].map((v) => `<button data-v="${v}" ${press(check.verdict === v)}>${chip(v)}<b>${n(v, check.by)}</b></button>`).join('')}</div>
+    <div class="tally" id="c-verdict">${['noc', 'plan', 'revoked', 'illegal', 'gov'].filter((v) => n(v)).map((v) => `<button data-v="${v}" ${press(check.verdict === v)}>${chip(v)}<b>${n(v, check.by)}</b></button>`).join('')}</div>
     <div id="c-list"></div>
-    <p class="small" style="margin-top:20px">This is not legal advice. A list can be out of date or miss a scheme. Before you pay, ask CDA or RDA about your exact plot, block and phase.</p>`;
+    <p class="small" style="margin-top:20px">This is not legal advice. A list can be out of date or miss a scheme. Before you pay, ask CDA or RDA about your exact plot, block and phase.</p>
+    <h3 style="margin-top:18px">Not on these lists?</h3><p class="small">Other offices keep their own records. Ask the one that fits:</p><ul class="others">${OTHERS.map(([who, url, what]) => `<li>${out(url, who)}<span class="small">${what}</span></li>`).join('')}</ul>`;
   $('cq').oninput = (e) => { check.q = e.target.value; drawCheckHits(); writeHash(); };
   const group = (id, k) => document.querySelectorAll(`#${id} button`).forEach((b) => { b.onclick = () => { check[k] = k === 'verdict' && check[k] === b.dataset.v ? '' : b.dataset.v; check.shown = 40; drawCheck(); document.querySelector(`#${id} [data-v="${b.dataset.v}"]`).focus({ preventScroll: true }); drawMap(); }; });
   group('c-by', 'by');
@@ -418,13 +428,13 @@ function drawCheckHits() {
   const hits = findNames(records, check.q, 12);
   const area = findNames(app.places.filter((p) => p.kind === 'area' && !p.records.length), check.q, 3);
   box.innerHTML = (hits.length ? `<p class="small" style="margin-top:14px" role="status">${hits.length === 12 ? 'Closest matches' : plural(hits.length, 'match', 'matches')}. Look for the one with your exact block and phase.</p><ul class="rows">${hits.map(recRow).join('')}</ul>`
-    : `<div class="empty" role="status"><b>Not on either list</b>No entry has this name. That does not make it legal or illegal. Try a shorter spelling, and ask CDA or RDA before you pay.</div>`)
+    : `<div class="empty" role="status"><b>Not on these lists</b>No entry has this name. That does not make it legal or illegal. Try a shorter spelling, and ask CDA or RDA before you pay.</div>`)
     + (area.length ? `<p class="small" style="margin-top:14px">On our map, without an official entry under exactly this name:</p><ul class="rows">${area.map((p) => `<li><button class="row" data-place="${p.id}"><span class="nm">${esc(p.name)}</span>${chip(p.verdict)}</button></li>`).join('')}</ul>` : '');
   bindRecs(box);
   box.querySelectorAll('[data-place]').forEach((b) => { b.onclick = () => open(b.dataset.place); });
 }
 function drawCheckList() {
-  const list = records.filter((r) => (!check.by || r.by === check.by) && r.verdict === check.verdict).sort((a, b) => a.name.localeCompare(b.name));
+  const list = records.filter((r) => inOffice(r) && r.verdict === check.verdict).sort((a, b) => a.name.localeCompare(b.name));
   $('c-list').innerHTML = check.verdict ? `<ul class="rows">${list.slice(0, check.shown).map(recRow).join('')}</ul>${list.length > check.shown ? `<button class="wide" id="c-more">Show more (${list.length - check.shown} left)</button>` : ''}` : '';
   bindRecs($('c-list'));
   if ($('c-more')) $('c-more').onclick = () => { check.shown += 100; drawCheckList(); };
@@ -473,7 +483,8 @@ function compare(list) {
 
 // ---------- about ----------
 const SOURCES = { graana: ['Homes for sale and rent', 'Graana.com', 'https://www.graana.com'], cda: ['Islamabad schemes, approved and illegal', 'CDA', 'https://cda.gov.pk/housing-schemes'],
-  rda: ['Rawalpindi schemes, approved and illegal', 'RDA', 'https://rda.gop.pk/ahs'], zameen: ['New projects', 'Zameen.com', 'https://www.zameen.com/new-projects/'], osm: ['Boundaries and nearby places', 'OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'] };
+  rda: ['Rawalpindi schemes, approved and illegal', 'RDA', 'https://rda.gop.pk/ahs'], zameen: ['New projects', 'Zameen.com', 'https://www.zameen.com/new-projects/'], osm: ['Boundaries and nearby places', 'OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'],
+  overture: ['More hospitals, schools and malls', 'Overture Maps Foundation', 'https://overturemaps.org'], phata: ['Punjab government schemes', 'PHATA', 'https://phata.punjab.gov.pk/rawalpindi-region-schemes'], pbs: ['Rent across urban Pakistan', 'Pakistan Bureau of Statistics', 'https://www.pbs.gov.pk/price-statistics/'] };
 const oldest = () => ['graana', 'cda', 'rda'].map((k) => app.sources[k]?.at).filter(Boolean).sort()[0] || app.built;
 function fresh() {
   const late = (Date.now() - new Date(oldest())) / 864e5 > 3;
@@ -482,18 +493,18 @@ function fresh() {
 }
 function about() {
   const c = app.counts, y = app.yield;
-  dialog('Where this comes from', `<p>We try the property sites and official lists again every day. If a source is down or refuses, its last good copy stays and keeps its own date, shown below.</p>
+  dialog('Where this comes from', `<p>We try the property sites, CDA and RDA again every day, and the other sources every week or month. If a source is down or refuses, its last good copy stays and keeps its own date, shown below.</p>
     <table style="margin-top:12px"><thead><tr><th>What</th><th>Source</th><th>Last read</th></tr></thead><tbody>${Object.entries(SOURCES).map(([k, [what, who, url]]) => { const s = app.sources[k]; return `<tr><td>${what}</td><td>${out(url, who)}</td><td>${s?.at ? day(s.at) : 'Not yet'}${s?.failed ? '<br><span class="small">Last try failed</span>' : ''}</td></tr>`; }).join('')}</tbody></table>
     <h3>How homes are counted</h3><p>Graana showed ${c.listed.toLocaleString('en')} ads. We merged ${c.repeats.toLocaleString('en')} that repeat the same area, type, size, bedrooms and price, and left out ${plural(c.suspect, 'ad')} whose price is far from similar homes, usually a typing mistake, and ${plural(c.old, 'ad')} older than a year. That leaves ${c.homes.toLocaleString('en')} homes.</p>
     <h3>Prices</h3><p>“Typical” is the middle asking price, not the price a home finally sells for. A few homes make a weak average, so the number of homes is always shown.${y ? ` Where an area has only rents or only sale prices, “about” marks our estimate: homes here rent for about ${(y.rate * 100).toFixed(1)}% of their price a year, measured on ${y.pairs} area and bedroom pairs.` : ''} Sizes use 1 marla = ${MARLA} sq ft, as the property sites do. CDA and some societies use a larger marla.</p>
     <h3>Legal status</h3><p>A society gets a stamp only when its name is the same as an entry on the official list. Close names are shown as “similar”, never as a verdict. ${c.private ? `RDA’s list also names ${c.private} private people who divided their own land. We leave their names out.` : ''}</p>
-    <h3>Download</h3><p>${`<a href="./data/societies.csv" download>All areas and prices (CSV)</a>, <a href="./data/official-list.csv" download>CDA and RDA lists together (CSV)</a>`}</p>
-    <h3>Please note</h3><p>PakkaPata is an independent student project. It is not run by CDA, RDA, Graana or Zameen, and it is not legal or financial advice.</p>`);
+    <h3>Download</h3><p>${`<a href="./data/societies.csv" download>All areas and prices (CSV)</a>, <a href="./data/official-list.csv" download>CDA, RDA and PHATA lists together (CSV)</a>`}</p>
+    <h3>Please note</h3><p>PakkaPata is an independent student project. It is not run by CDA, RDA, PHATA, PBS, Graana or Zameen, and it is not legal or financial advice.</p>`);
 }
 function licence() {
   dialog('Copyright and licence', `<p><b>© 2026 Mustafa Waheed.</b> PakkaPata is a project by Mustafa Waheed.</p>
     <h3>The code</h3><p>MIT licence. Anyone may use, change and share the code, as long as they keep this copyright notice and the licence text with it. It comes with no warranty.</p>
-    <h3>The data</h3><p>Not covered by that licence. Listings belong to Graana.com and the people who posted them, project details to Zameen.com, and scheme records to CDA and RDA. Map data is © OpenStreetMap contributors, under the ODbL.</p>`);
+    <h3>The data</h3><p>Not covered by that licence. Listings belong to Graana.com and the people who posted them, project details to Zameen.com, scheme records to CDA, RDA and PHATA, and the rent figure to the Pakistan Bureau of Statistics. Map data is © OpenStreetMap contributors, under the ODbL. Some hospitals, schools and malls come from <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a>, under the <a href="https://cdla.dev/permissive-2-0/" target="_blank" rel="noopener">CDLA Permissive 2.0</a> licence.</p>`);
 }
 function dialog(title, html) {
   const d = $('dialog');

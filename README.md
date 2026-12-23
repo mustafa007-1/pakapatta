@@ -8,7 +8,7 @@ Check whether a housing society is approved or on the illegal list, and find a h
 
 ## What it does
 
-- **Check a society.** Searches the schemes that CDA (Islamabad) and RDA (Rawalpindi) publish, both approved and illegal, and shows the authority's own words with a link.
+- **Check a society.** Searches the schemes that CDA (Islamabad) and RDA (Rawalpindi) publish, both approved and illegal, and the schemes PHATA names for the Rawalpindi region, and shows the authority's own words with a link.
 - **Find a home.** Filters live sale and rent ads by price, bedrooms, type, size in marla, legal status and what is nearby. Every home links to its ad.
 - **Typical prices.** The middle asking price by bedrooms and per marla, always with the number of homes behind it. Once homes have been read on enough different days, each area also shows its price trend.
 - **New projects** with the developer's prices, off by default because most of those price lists date from 2023. Old lists carry a warning.
@@ -33,6 +33,9 @@ The site appears at `https://<user>.github.io/<repository>/`.
 | RDA | Approved and illegal schemes | Daily |
 | Zameen.com | New projects | Tried daily, refused so far (see below) |
 | OpenStreetMap | Boundaries, parks, schools, hospitals, stations, shops | Weekly |
+| PHATA | Names of its schemes in Rawalpindi, Gujar Khan and Taxila | Weekly |
+| Pakistan Bureau of Statistics | House rent across urban Pakistan, as background | Checked weekly, published monthly |
+| Overture Maps | Hospitals, schools and malls missing from OpenStreetMap | Every four weeks |
 
 **Known limit.** On the first run (23 December 2026) CDA and RDA refreshed, but Graana (403) and Zameen (401) refused GitHub's servers. The crawler does not work around a refusal, so homes and projects stay at their last good copy, with its date shown on the site, until those companies allow access or another source is added.
 
@@ -58,7 +61,8 @@ A society gets a stamp only when its name is **the same** as an entry on an offi
 | Approval cancelled or disputed | An approval was cancelled or withdrawn, or the authority disputes it |
 | On the illegal list | On the authority's illegal list |
 | Official lists disagree | One list approves the name, another calls it illegal |
-| Not on either list | No entry with this name. Normal for DHA, cantonments and older areas |
+| Named by PHATA | On PHATA's page of schemes, which gives no approval status |
+| Not on CDA or RDA lists | No entry with this name. Normal for DHA, cantonments, cooperatives and older areas. It means neither legal nor illegal |
 
 An illegal or cancelled scheme gets a pin on the map only after its position is checked by a person, because a wrong pin would blame an innocent place. Three small files hold those human decisions:
 
@@ -68,7 +72,7 @@ An illegal or cancelled scheme gets a pin on the map only after its position is 
 
 ## Run it on your computer
 
-Needs Python 3.10 or later and Node 20 or later. The Python side has nothing to install.
+Needs Python 3.10 or later and Node 20 or later. The Python side has nothing to install, except for two optional sources: `pip install -r pipeline/requirements.txt`.
 
 ```bash
 python -m pipeline.build        # data files from the saved snapshots
@@ -109,7 +113,7 @@ web/                the site (Vite, MapLibre, no framework)
 
 ## Credits
 
-Built by Mustafa Waheed. The idea of one map for every society comes from [GharMap](https://github.com/iAmAbdullah01/gharmap) for Lahore by Abdullah Ibn Talha. The code here is new, and GharMap's code (MIT) showed where Graana and Zameen keep the data in their pages. Map data © OpenStreetMap contributors (ODbL), tiles by OpenFreeMap, listings by Graana.com, project prices by Zameen.com, legal status by CDA and RDA.
+Built by Mustafa Waheed. The idea of one map for every society comes from [GharMap](https://github.com/iAmAbdullah01/gharmap) for Lahore by Abdullah Ibn Talha. The code here is new, and GharMap's code (MIT) showed where Graana and Zameen keep the data in their pages. Map data © OpenStreetMap contributors (ODbL), tiles by OpenFreeMap, extra places by Overture Maps Foundation (CDLA Permissive 2.0), listings by Graana.com, project prices by Zameen.com, legal status by CDA and RDA, scheme names by PHATA, rent index by the Pakistan Bureau of Statistics.
 
 ## Copyright and licence
 

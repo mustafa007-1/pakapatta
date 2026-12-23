@@ -1,0 +1,2414 @@
+[
+{
+"k": "hospital",
+"name": "Abid Hospital",
+"lat": 33.69378,
+"lng": 73.05016
+},
+{
+"k": "hospital",
+"name": "Abrar Surgery Hospital",
+"lat": 33.60206,
+"lng": 73.03202
+},
+{
+"k": "hospital",
+"name": "Advanced International Hospital",
+"lat": 33.69665,
+"lng": 73.05063
+},
+{
+"k": "hospital",
+"name": "Al Ain International Specialist Eye Hospital",
+"lat": 33.68598,
+"lng": 73.02096
+},
+{
+"k": "hospital",
+"name": "Al Elaj Hospital",
+"lat": 33.79263,
+"lng": 72.72747
+},
+{
+"k": "hospital",
+"name": "Al Hussain Hospital",
+"lat": 33.5755,
+"lng": 73.03992
+},
+{
+"k": "hospital",
+"name": "Al Ihsan Hospital",
+"lat": 33.59877,
+"lng": 73.06124
+},
+{
+"k": "hospital",
+"name": "Al Qasim Medical Complex",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "hospital",
+"name": "Al Sadiq Saad Shaheed Hospital",
+"lat": 33.60004,
+"lng": 73.0381
+},
+{
+"k": "hospital",
+"name": "Al Shahbaz Hospital",
+"lat": 33.59478,
+"lng": 73.38408
+},
+{
+"k": "hospital",
+"name": "Al Syed Hospital",
+"lat": 33.74456,
+"lng": 72.80388
+},
+{
+"k": "hospital",
+"name": "Al-Qadir General Hospital",
+"lat": 33.63272,
+"lng": 73.12689
+},
+{
+"k": "hospital",
+"name": "Al-Qaim Hospital",
+"lat": 33.62958,
+"lng": 73.06174
+},
+{
+"k": "hospital",
+"name": "Al-Rehman Hospital",
+"lat": 33.56304,
+"lng": 73.10357
+},
+{
+"k": "hospital",
+"name": "Al-Shafi Hospital",
+"lat": 33.62364,
+"lng": 72.97865
+},
+{
+"k": "hospital",
+"name": "Al-Suffah Hospital",
+"lat": 33.63915,
+"lng": 73.06331
+},
+{
+"k": "hospital",
+"name": "Al-Syed Hospital",
+"lat": 33.80142,
+"lng": 72.81985
+},
+{
+"k": "hospital",
+"name": "Alaya Medical Center",
+"lat": 33.64506,
+"lng": 72.96344
+},
+{
+"k": "hospital",
+"name": "Alfalah Hospital",
+"lat": 33.67595,
+"lng": 72.85338
+},
+{
+"k": "hospital",
+"name": "Ali General and Dental Hospital",
+"lat": 33.7382,
+"lng": 73.17737
+},
+{
+"k": "hospital",
+"name": "Ali Hospital",
+"lat": 33.65743,
+"lng": 73.05807
+},
+{
+"k": "hospital",
+"name": "Ali Medical Centre",
+"lat": 33.71076,
+"lng": 73.04201
+},
+{
+"k": "hospital",
+"name": "Allied ENT Hospital",
+"lat": 33.63642,
+"lng": 73.06295
+},
+{
+"k": "hospital",
+"name": "Amanat Eye Hospital",
+"lat": 33.58729,
+"lng": 73.06636
+},
+{
+"k": "hospital",
+"name": "Amanat Eye Hospital",
+"lat": 33.71629,
+"lng": 73.07053
+},
+{
+"k": "hospital",
+"name": "Amer Eye Hospital Rawalpindi",
+"lat": 33.60618,
+"lng": 73.01799
+},
+{
+"k": "hospital",
+"name": "Amer Eye Hospital Wah Cantt",
+"lat": 33.78331,
+"lng": 72.72289
+},
+{
+"k": "hospital",
+"name": "Anwar Capital Hospital",
+"lat": 33.64532,
+"lng": 72.96429
+},
+{
+"k": "hospital",
+"name": "Ashfaq Hospital",
+"lat": 33.57557,
+"lng": 73.10172
+},
+{
+"k": "hospital",
+"name": "Aziz Hospital",
+"lat": 33.81841,
+"lng": 72.73981
+},
+{
+"k": "hospital",
+"name": "Aziz Medical Center amc",
+"lat": 33.73099,
+"lng": 73.08012
+},
+{
+"k": "hospital",
+"name": "BBH Hospital",
+"lat": 33.62822,
+"lng": 73.07077
+},
+{
+"k": "hospital",
+"name": "Banazer Hospital Rawalpindi",
+"lat": 33.62761,
+"lng": 73.07088
+},
+{
+"k": "hospital",
+"name": "Basharat Hospital",
+"lat": 33.55853,
+"lng": 73.08967
+},
+{
+"k": "hospital",
+"name": "Basheeran Umar Eye Hospital",
+"lat": 33.53,
+"lng": 73.13364
+},
+{
+"k": "hospital",
+"name": "Be Well Medical Centre",
+"lat": 33.63821,
+"lng": 72.97726
+},
+{
+"k": "hospital",
+"name": "BeeWell International Hospital",
+"lat": 33.71002,
+"lng": 73.05834
+},
+{
+"k": "hospital",
+"name": "Bilal Hospital",
+"lat": 33.63369,
+"lng": 73.07896
+},
+{
+"k": "hospital",
+"name": "Brain Surgery Hospital",
+"lat": 33.63631,
+"lng": 73.07731
+},
+{
+"k": "hospital",
+"name": "Cantonment General Hospital",
+"lat": 33.59847,
+"lng": 73.05073
+},
+{
+"k": "hospital",
+"name": "Capital Hospital CDA Islamabad",
+"lat": 33.7162,
+"lng": 73.07958
+},
+{
+"k": "hospital",
+"name": "Care Medical Center",
+"lat": 33.69864,
+"lng": 73.04877
+},
+{
+"k": "hospital",
+"name": "Christian Hospital Taxila",
+"lat": 33.74571,
+"lng": 72.80337
+},
+{
+"k": "hospital",
+"name": "City Care Hospital",
+"lat": 33.63373,
+"lng": 73.06304
+},
+{
+"k": "hospital",
+"name": "City Hospital",
+"lat": 33.78853,
+"lng": 72.72563
+},
+{
+"k": "hospital",
+"name": "Cosmesurge International Hospital.",
+"lat": 33.63197,
+"lng": 73.06213
+},
+{
+"k": "hospital",
+"name": "Doctors' Surgery & Hospital",
+"lat": 33.64305,
+"lng": 73.06086
+},
+{
+"k": "hospital",
+"name": "Doctors' Surgery and Medical Centre",
+"lat": 33.64316,
+"lng": 73.06093
+},
+{
+"k": "hospital",
+"name": "Dr. Sadaf's Specialized Hospital",
+"lat": 33.6352,
+"lng": 73.13774
+},
+{
+"k": "hospital",
+"name": "Dr. Zubair Hospital",
+"lat": 33.61296,
+"lng": 73.06786
+},
+{
+"k": "hospital",
+"name": "Dr.Akbar Niazi Teaching Hospital",
+"lat": 33.75611,
+"lng": 73.20963
+},
+{
+"k": "hospital",
+"name": "Edo Eye Hospital",
+"lat": 33.78799,
+"lng": 72.72536
+},
+{
+"k": "hospital",
+"name": "Family Care Hospital",
+"lat": 33.61464,
+"lng": 72.99567
+},
+{
+"k": "hospital",
+"name": "Farooq Hospital Bahria Enclave Islamabad",
+"lat": 33.70964,
+"lng": 73.07545
+},
+{
+"k": "hospital",
+"name": "Farooq Hospital Islamabad Branch",
+"lat": 33.78988,
+"lng": 73.27802
+},
+{
+"k": "hospital",
+"name": "Fauji Foundation Hospital",
+"lat": 33.55318,
+"lng": 73.09532
+},
+{
+"k": "hospital",
+"name": "Fauji Foundation Hospital, Rawalpindi",
+"lat": 33.5912,
+"lng": 73.0522
+},
+{
+"k": "hospital",
+"name": "Federal General Hospital",
+"lat": 33.68702,
+"lng": 73.13871
+},
+{
+"k": "hospital",
+"name": "GMM Hospital D17",
+"lat": 33.66433,
+"lng": 72.86111
+},
+{
+"k": "hospital",
+"name": "Getwell Medical Centre",
+"lat": 33.67574,
+"lng": 73.01407
+},
+{
+"k": "hospital",
+"name": "Greenfield Hospital of Psychiatry Islamabad",
+"lat": 33.71023,
+"lng": 73.16792
+},
+{
+"k": "hospital",
+"name": "Gulberg Medical Center Islamabad",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "hospital",
+"name": "Hanif Medical Complex - Saidpur Road, Rawalpindi",
+"lat": 33.63064,
+"lng": 73.06188
+},
+{
+"k": "hospital",
+"name": "Holy Family Hospital",
+"lat": 33.5912,
+"lng": 73.0522
+},
+{
+"k": "hospital",
+"name": "Holy Family Hospital",
+"lat": 33.64047,
+"lng": 73.05785
+},
+{
+"k": "hospital",
+"name": "IHS Children and Family Hospital",
+"lat": 33.68609,
+"lng": 73.00581
+},
+{
+"k": "hospital",
+"name": "IMC Nescom Hospital",
+"lat": 33.64979,
+"lng": 73.0171
+},
+{
+"k": "hospital",
+"name": "Irshad Memorial Hospital",
+"lat": 33.52048,
+"lng": 73.09194
+},
+{
+"k": "hospital",
+"name": "Islamabad International Hospital and Research Center",
+"lat": 33.70203,
+"lng": 72.96773
+},
+{
+"k": "hospital",
+"name": "Islamabad Medical and Surgical Hospital",
+"lat": 33.71627,
+"lng": 73.08473
+},
+{
+"k": "hospital",
+"name": "Islamic Medical Center",
+"lat": 33.70598,
+"lng": 73.07928
+},
+{
+"k": "hospital",
+"name": "Izzat Ali Shah Hospital",
+"lat": 33.78327,
+"lng": 72.72243
+},
+{
+"k": "hospital",
+"name": "Jinnah Memorial Hospital",
+"lat": 33.59271,
+"lng": 73.06576
+},
+{
+"k": "hospital",
+"name": "KRL Hospital",
+"lat": 33.6777,
+"lng": 73.03171
+},
+{
+"k": "hospital",
+"name": "Khatoon Hospital and EPI Vaccination Center",
+"lat": 33.56412,
+"lng": 73.12733
+},
+{
+"k": "hospital",
+"name": "KidsCare International Hospital",
+"lat": 33.63328,
+"lng": 73.06222
+},
+{
+"k": "hospital",
+"name": "Kulsum International Hospital",
+"lat": 33.71805,
+"lng": 73.07269
+},
+{
+"k": "hospital",
+"name": "LRBT Free Secondary Eye Hospital",
+"lat": 33.37974,
+"lng": 73.23469
+},
+{
+"k": "hospital",
+"name": "Leprosy Hospital",
+"lat": 33.61789,
+"lng": 73.07312
+},
+{
+"k": "hospital",
+"name": "Life Care International Hospital",
+"lat": 33.67672,
+"lng": 73.01546
+},
+{
+"k": "hospital",
+"name": "Margalla Hospital",
+"lat": 33.68803,
+"lng": 73.03237
+},
+{
+"k": "hospital",
+"name": "Maroof International Hospital",
+"lat": 33.69758,
+"lng": 73.01205
+},
+{
+"k": "hospital",
+"name": "Maryam Medical Center",
+"lat": 33.61501,
+"lng": 73.11443
+},
+{
+"k": "hospital",
+"name": "Maryam Memorial Hospital Bahria",
+"lat": 33.54937,
+"lng": 73.12405
+},
+{
+"k": "hospital",
+"name": "MaxHealth Hospital",
+"lat": 33.70964,
+"lng": 73.07545
+},
+{
+"k": "hospital",
+"name": "MedCity International Hospital and Plastic Surgery",
+"lat": 33.71075,
+"lng": 73.04053
+},
+{
+"k": "hospital",
+"name": "MedOne Hospital",
+"lat": 33.66879,
+"lng": 73.07551
+},
+{
+"k": "hospital",
+"name": "Medicare Hospital",
+"lat": 33.6424,
+"lng": 73.06343
+},
+{
+"k": "hospital",
+"name": "Mega Medical Complex",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "hospital",
+"name": "Military Hospital",
+"lat": 33.59804,
+"lng": 73.04253
+},
+{
+"k": "hospital",
+"name": "Minsa Medical Centre",
+"lat": 33.63291,
+"lng": 73.06213
+},
+{
+"k": "hospital",
+"name": "Multi Medical Center",
+"lat": 33.68079,
+"lng": 72.83933
+},
+{
+"k": "hospital",
+"name": "Multi Medical Center",
+"lat": 33.68577,
+"lng": 72.83968
+},
+{
+"k": "hospital",
+"name": "NESCOM Hospital, Police Line Road Gate",
+"lat": 33.64844,
+"lng": 73.0176
+},
+{
+"k": "hospital",
+"name": "Nazeer Hospital",
+"lat": 33.60415,
+"lng": 73.02448
+},
+{
+"k": "hospital",
+"name": "Nisar Hospital",
+"lat": 33.60605,
+"lng": 73.01832
+},
+{
+"k": "hospital",
+"name": "Noor General Hospital",
+"lat": 33.66901,
+"lng": 73.00037
+},
+{
+"k": "hospital",
+"name": "Noor Hospital",
+"lat": 33.59993,
+"lng": 73.01315
+},
+{
+"k": "hospital",
+"name": "Noori hospital wah cantt",
+"lat": 33.79295,
+"lng": 72.72073
+},
+{
+"k": "hospital",
+"name": "Nusrat Hospital",
+"lat": 33.60387,
+"lng": 73.02472
+},
+{
+"k": "hospital",
+"name": "PAEC General Hospital, Islamabad",
+"lat": 33.65252,
+"lng": 73.01639
+},
+{
+"k": "hospital",
+"name": "PAF Hospital Islamabad",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "hospital",
+"name": "PAF Hospital Islamabad",
+"lat": 33.70101,
+"lng": 73.16247
+},
+{
+"k": "hospital",
+"name": "PAF Hospital Islamabad",
+"lat": 33.71562,
+"lng": 73.01708
+},
+{
+"k": "hospital",
+"name": "PAF Hospital Unit 2",
+"lat": 33.70915,
+"lng": 73.01587
+},
+{
+"k": "hospital",
+"name": "Polyclinic Hospital",
+"lat": 33.72143,
+"lng": 73.08281
+},
+{
+"k": "hospital",
+"name": "Quaid-e-Azam International Hospital",
+"lat": 33.62472,
+"lng": 72.97319
+},
+{
+"k": "hospital",
+"name": "RIMS Hospital International",
+"lat": 33.71257,
+"lng": 73.06207
+},
+{
+"k": "hospital",
+"name": "Rai International Hospital",
+"lat": 33.64212,
+"lng": 73.06342
+},
+{
+"k": "hospital",
+"name": "Rai International Hospital Rawalpindi",
+"lat": 33.54445,
+"lng": 73.13818
+},
+{
+"k": "hospital",
+"name": "Railways Gen Hospital",
+"lat": 33.61953,
+"lng": 73.03411
+},
+{
+"k": "hospital",
+"name": "Rawal General & Dental Hospital",
+"lat": 33.74303,
+"lng": 73.11724
+},
+{
+"k": "hospital",
+"name": "Raziya Foundation Eye Hospital Adiala Road",
+"lat": 33.47575,
+"lng": 73.03433
+},
+{
+"k": "hospital",
+"name": "Rehman Medical Center - RMC",
+"lat": 33.71796,
+"lng": 73.07354
+},
+{
+"k": "hospital",
+"name": "Reliance Hospital",
+"lat": 33.55008,
+"lng": 73.12576
+},
+{
+"k": "hospital",
+"name": "Roshan Hospital Taxila",
+"lat": 33.75485,
+"lng": 72.80633
+},
+{
+"k": "hospital",
+"name": "Royal Specialist Hospital",
+"lat": 33.51591,
+"lng": 73.1715
+},
+{
+"k": "hospital",
+"name": "Safari Pediatrics Doctors Hospital",
+"lat": 33.57327,
+"lng": 73.10695
+},
+{
+"k": "hospital",
+"name": "Sarf Hospital",
+"lat": 33.69741,
+"lng": 73.01092
+},
+{
+"k": "hospital",
+"name": "Shaafi International Hospital",
+"lat": 33.69686,
+"lng": 73.16533
+},
+{
+"k": "hospital",
+"name": "Shamshad Aslam Hospital",
+"lat": 33.79043,
+"lng": 72.72441
+},
+{
+"k": "hospital",
+"name": "Shifa General Hospital",
+"lat": 33.57807,
+"lng": 73.14743
+},
+{
+"k": "hospital",
+"name": "Shifa International Hospital",
+"lat": 33.67513,
+"lng": 73.06706
+},
+{
+"k": "hospital",
+"name": "Shifa Medical Center",
+"lat": 33.70726,
+"lng": 73.04514
+},
+{
+"k": "hospital",
+"name": "Social Security Hospital",
+"lat": 33.62073,
+"lng": 73.00192
+},
+{
+"k": "hospital",
+"name": "Spring North Hospital Bahria Town",
+"lat": 33.52188,
+"lng": 73.08818
+},
+{
+"k": "hospital",
+"name": "Suri Eye Hospital",
+"lat": 33.60193,
+"lng": 73.13164
+},
+{
+"k": "hospital",
+"name": "Tabibi Medical Centre",
+"lat": 33.69224,
+"lng": 73.03032
+},
+{
+"k": "hospital",
+"name": "Tb Hospital Rawalpindi",
+"lat": 33.6072,
+"lng": 73.10134
+},
+{
+"k": "hospital",
+"name": "Temar Medical and Cardiac Hospital",
+"lat": 33.62851,
+"lng": 73.07028
+},
+{
+"k": "hospital",
+"name": "UHealth International Hospital",
+"lat": 33.51618,
+"lng": 73.16695
+},
+{
+"k": "hospital",
+"name": "WAPDA Hospital Rawalpindi",
+"lat": 33.59837,
+"lng": 73.06408
+},
+{
+"k": "hospital",
+"name": "Wellcare Maternity Hospital",
+"lat": 33.57862,
+"lng": 73.02427
+},
+{
+"k": "hospital",
+"name": "Zobia Hospital",
+"lat": 33.67794,
+"lng": 73.03024
+},
+{
+"k": "hospital",
+"name": "azmat rasheed hospital",
+"lat": 33.60422,
+"lng": 73.02408
+},
+{
+"k": "school",
+"name": "AIR Foundation School",
+"lat": 33.64301,
+"lng": 72.95539
+},
+{
+"k": "school",
+"name": "AR Robotic Islamic school",
+"lat": 33.63929,
+"lng": 73.16348
+},
+{
+"k": "school",
+"name": "AR Robotic Islamic school",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "ASAS International School",
+"lat": 33.70536,
+"lng": 73.04329
+},
+{
+"k": "school",
+"name": "Abasyn University Islamabad",
+"lat": 33.65588,
+"lng": 73.15625
+},
+{
+"k": "school",
+"name": "Abasyn University Islamabad Campus",
+"lat": 33.65536,
+"lng": 73.1557
+},
+{
+"k": "school",
+"name": "Aims Education System (Islamic school with material Sciences)",
+"lat": 33.67729,
+"lng": 73.06271
+},
+{
+"k": "school",
+"name": "Air Foundation School System",
+"lat": 33.59926,
+"lng": 73.07972
+},
+{
+"k": "school",
+"name": "Air Foundation School System",
+"lat": 33.62502,
+"lng": 73.05779
+},
+{
+"k": "school",
+"name": "Air Foundation School System Multi Gardens B-17 Campus",
+"lat": 33.68267,
+"lng": 72.83524
+},
+{
+"k": "school",
+"name": "Air Foundation School System Multi Gardens B-17 Campus",
+"lat": 33.68688,
+"lng": 72.83655
+},
+{
+"k": "school",
+"name": "Air University",
+"lat": 33.71355,
+"lng": 73.02374
+},
+{
+"k": "school",
+"name": "Akash Islamic School and College",
+"lat": 33.59973,
+"lng": 73.20221
+},
+{
+"k": "school",
+"name": "Al Hidayah Model School",
+"lat": 33.45736,
+"lng": 73.21597
+},
+{
+"k": "school",
+"name": "Al Noor Community School",
+"lat": 33.43395,
+"lng": 73.16098
+},
+{
+"k": "school",
+"name": "Al-Siddeeq School System",
+"lat": 33.68835,
+"lng": 73.16826
+},
+{
+"k": "school",
+"name": "AlHuda International School",
+"lat": 33.6994,
+"lng": 73.16618
+},
+{
+"k": "school",
+"name": "Alhamd Islamic University, Islamabad Campus",
+"lat": 33.7409,
+"lng": 73.19614
+},
+{
+"k": "school",
+"name": "Alhamd Islamic University, Islamabad Campus",
+"lat": 33.74984,
+"lng": 73.20059
+},
+{
+"k": "school",
+"name": "Alhamd School Network",
+"lat": 33.67852,
+"lng": 73.01613
+},
+{
+"k": "school",
+"name": "Ali-Garh School",
+"lat": 33.63621,
+"lng": 73.10303
+},
+{
+"k": "school",
+"name": "Allama Iqbal Open University",
+"lat": 33.685,
+"lng": 73.05469
+},
+{
+"k": "school",
+"name": "Allied School Asghar Mall Campus Rawalpindi",
+"lat": 33.62256,
+"lng": 72.99452
+},
+{
+"k": "school",
+"name": "Allied School Ayan Campus",
+"lat": 33.64524,
+"lng": 73.17039
+},
+{
+"k": "school",
+"name": "Allied School City Campus",
+"lat": 33.63579,
+"lng": 73.09077
+},
+{
+"k": "school",
+"name": "Allied School G-9 Campus",
+"lat": 33.68217,
+"lng": 73.02627
+},
+{
+"k": "school",
+"name": "Allied School Margalla Campus",
+"lat": 33.66877,
+"lng": 73.10795
+},
+{
+"k": "school",
+"name": "Allied School Shakrial",
+"lat": 33.63863,
+"lng": 73.10428
+},
+{
+"k": "school",
+"name": "Allied School Sohan Campus",
+"lat": 33.65995,
+"lng": 73.09733
+},
+{
+"k": "school",
+"name": "Allied School, British Homes Campus",
+"lat": 33.61843,
+"lng": 72.99544
+},
+{
+"k": "school",
+"name": "Allied school Ayesha Campus",
+"lat": 33.66373,
+"lng": 72.90308
+},
+{
+"k": "school",
+"name": "Amblem Higher Secondary School",
+"lat": 33.63779,
+"lng": 73.06131
+},
+{
+"k": "school",
+"name": "American Lycetuff DNK School System Bahria Enclave Campus",
+"lat": 33.68358,
+"lng": 73.24684
+},
+{
+"k": "school",
+"name": "American Lycetuff DNK School System Top City Campus",
+"lat": 33.57809,
+"lng": 72.86206
+},
+{
+"k": "school",
+"name": "Angelique School & College",
+"lat": 33.70719,
+"lng": 73.08599
+},
+{
+"k": "school",
+"name": "Anthropology Department, Arid Agriculture University, Rawalpindi",
+"lat": 33.6476,
+"lng": 73.08271
+},
+{
+"k": "school",
+"name": "Apples The Grooming School",
+"lat": 33.68178,
+"lng": 73.0024
+},
+{
+"k": "school",
+"name": "Apples the Grooming School - H.R",
+"lat": 33.61132,
+"lng": 73.01422
+},
+{
+"k": "school",
+"name": "Army Public School & College, Rawat Islamabad",
+"lat": 33.50218,
+"lng": 73.21735
+},
+{
+"k": "school",
+"name": "Army Public School Defence Complex Islamabad",
+"lat": 33.70674,
+"lng": 73.00476
+},
+{
+"k": "school",
+"name": "Army Public School and College Pasban",
+"lat": 33.61502,
+"lng": 73.01473
+},
+{
+"k": "school",
+"name": "Askari Montessori & High School",
+"lat": 33.59421,
+"lng": 72.99102
+},
+{
+"k": "school",
+"name": "Atta ur Rahman School of Applied Biosciences Community (ASAB)",
+"lat": 33.64637,
+"lng": 72.98785
+},
+{
+"k": "school",
+"name": "Bahria School of Engineering and Applied Sciences",
+"lat": 33.65161,
+"lng": 73.02143
+},
+{
+"k": "school",
+"name": "Bahria University",
+"lat": 33.71564,
+"lng": 73.02889
+},
+{
+"k": "school",
+"name": "Beaconhouse School System",
+"lat": 33.71735,
+"lng": 73.0662
+},
+{
+"k": "school",
+"name": "Benchmark School System",
+"lat": 33.53762,
+"lng": 73.1237
+},
+{
+"k": "school",
+"name": "Blue Star Public School & College",
+"lat": 33.58244,
+"lng": 73.01011
+},
+{
+"k": "school",
+"name": "Bright Heads International Grammar School",
+"lat": 33.6,
+"lng": 73.0333
+},
+{
+"k": "school",
+"name": "Bright Heads International Grammar School",
+"lat": 33.64655,
+"lng": 73.08711
+},
+{
+"k": "school",
+"name": "Bright Model School",
+"lat": 33.65364,
+"lng": 73.05217
+},
+{
+"k": "school",
+"name": "Capital University of Science and Technology",
+"lat": 33.54556,
+"lng": 73.18507
+},
+{
+"k": "school",
+"name": "Career School and Girls College",
+"lat": 33.7042,
+"lng": 73.06883
+},
+{
+"k": "school",
+"name": "City Cambridge School",
+"lat": 33.58631,
+"lng": 73.02818
+},
+{
+"k": "school",
+"name": "City Education School System",
+"lat": 33.6,
+"lng": 73.0333
+},
+{
+"k": "school",
+"name": "City grammar school",
+"lat": 33.60345,
+"lng": 73.01756
+},
+{
+"k": "school",
+"name": "Collage of Eme Nust University Rawlpandi",
+"lat": 33.62387,
+"lng": 72.95889
+},
+{
+"k": "school",
+"name": "Concept School",
+"lat": 33.61973,
+"lng": 72.96346
+},
+{
+"k": "school",
+"name": "Concepts School of Sciences",
+"lat": 33.57623,
+"lng": 73.04427
+},
+{
+"k": "school",
+"name": "Creative Learning School",
+"lat": 33.69937,
+"lng": 73.16556
+},
+{
+"k": "school",
+"name": "Dar e Arqam School",
+"lat": 33.70638,
+"lng": 73.06746
+},
+{
+"k": "school",
+"name": "Dar-E-Arqam School",
+"lat": 33.50103,
+"lng": 73.19102
+},
+{
+"k": "school",
+"name": "Dar-e-Arqam School",
+"lat": 33.60566,
+"lng": 73.08217
+},
+{
+"k": "school",
+"name": "Dar-e-Arqam School",
+"lat": 33.64245,
+"lng": 73.06168
+},
+{
+"k": "school",
+"name": "Dar-e-Arqam School Girls and Junior Branch",
+"lat": 33.59711,
+"lng": 73.12959
+},
+{
+"k": "school",
+"name": "Dar-ul-Huda Public School",
+"lat": 33.636,
+"lng": 73.10495
+},
+{
+"k": "school",
+"name": "Dr. A. Q. Khan School System Ibrahim Campus",
+"lat": 33.57696,
+"lng": 73.13125
+},
+{
+"k": "school",
+"name": "Dr. A.Q. Khan School System",
+"lat": 33.65782,
+"lng": 72.96905
+},
+{
+"k": "school",
+"name": "Dua School System",
+"lat": 33.60102,
+"lng": 73.11604
+},
+{
+"k": "school",
+"name": "Elite International School",
+"lat": 33.70136,
+"lng": 72.9694
+},
+{
+"k": "school",
+"name": "Exploreville school hill house campus",
+"lat": 33.56207,
+"lng": 73.13592
+},
+{
+"k": "school",
+"name": "Faith School System",
+"lat": 33.54175,
+"lng": 73.15325
+},
+{
+"k": "school",
+"name": "Faran Public School",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "Fazaia Education System School, Official",
+"lat": 33.70964,
+"lng": 73.07545
+},
+{
+"k": "school",
+"name": "Federal Urdu University of Arts Sciences and Technology",
+"lat": 33.67951,
+"lng": 73.19507
+},
+{
+"k": "school",
+"name": "Federal Urdu University of Arts, Science & Technology(FUUAST)",
+"lat": 33.63537,
+"lng": 73.16251
+},
+{
+"k": "school",
+"name": "Foundation University",
+"lat": 33.55289,
+"lng": 73.09455
+},
+{
+"k": "school",
+"name": "Foundation University Rawalpindi Campus",
+"lat": 33.56106,
+"lng": 73.07145
+},
+{
+"k": "school",
+"name": "Froebel's International School",
+"lat": 33.72304,
+"lng": 73.05292
+},
+{
+"k": "school",
+"name": "Future Generation School System",
+"lat": 33.68619,
+"lng": 72.85248
+},
+{
+"k": "school",
+"name": "Future World School and College BTR",
+"lat": 33.48835,
+"lng": 73.07266
+},
+{
+"k": "school",
+"name": "Future World School, Gulberg Greens Campus",
+"lat": 33.60727,
+"lng": 73.15987
+},
+{
+"k": "school",
+"name": "GSIS School & College",
+"lat": 33.6693,
+"lng": 73.0608
+},
+{
+"k": "school",
+"name": "Gails Montessori and School",
+"lat": 33.56959,
+"lng": 73.14425
+},
+{
+"k": "school",
+"name": "Gandhara School System",
+"lat": 33.68715,
+"lng": 72.99559
+},
+{
+"k": "school",
+"name": "Gemstone School",
+"lat": 33.58607,
+"lng": 72.97472
+},
+{
+"k": "school",
+"name": "Global School System",
+"lat": 33.59777,
+"lng": 73.02352
+},
+{
+"k": "school",
+"name": "Gracious Model School & College",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "Grammar School Rawalpindi",
+"lat": 33.58518,
+"lng": 73.09524
+},
+{
+"k": "school",
+"name": "Great Maple School",
+"lat": 33.5673,
+"lng": 73.15227
+},
+{
+"k": "school",
+"name": "Great Maple School",
+"lat": 33.57111,
+"lng": 73.15189
+},
+{
+"k": "school",
+"name": "HITEC University",
+"lat": 33.72384,
+"lng": 72.82039
+},
+{
+"k": "school",
+"name": "Hamdard Public School Islamabad Campus",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "Headstart School",
+"lat": 33.70768,
+"lng": 73.07048
+},
+{
+"k": "school",
+"name": "Headstart School",
+"lat": 33.71028,
+"lng": 73.05822
+},
+{
+"k": "school",
+"name": "Horizon - House of Light School",
+"lat": 33.70206,
+"lng": 73.0687
+},
+{
+"k": "school",
+"name": "Horizon International School",
+"lat": 33.49305,
+"lng": 73.10018
+},
+{
+"k": "school",
+"name": "Horizon Montessori and School",
+"lat": 33.59584,
+"lng": 72.98961
+},
+{
+"k": "school",
+"name": "Huffaz Science School",
+"lat": 33.65381,
+"lng": 73.0611
+},
+{
+"k": "school",
+"name": "ITHM Rawalpindi - Xenia School of Hospitality",
+"lat": 33.64405,
+"lng": 73.06277
+},
+{
+"k": "school",
+"name": "ITHM Rawalpindi - Xenia School of Hospitality",
+"lat": 33.66348,
+"lng": 73.07606
+},
+{
+"k": "school",
+"name": "Ibadat International University",
+"lat": 33.57126,
+"lng": 73.23497
+},
+{
+"k": "school",
+"name": "Iiui school barakahu campus",
+"lat": 33.74402,
+"lng": 73.18838
+},
+{
+"k": "school",
+"name": "Imperial International School And College Satellite Town",
+"lat": 33.60062,
+"lng": 73.07675
+},
+{
+"k": "school",
+"name": "Imperial International School and College",
+"lat": 33.70064,
+"lng": 73.00712
+},
+{
+"k": "school",
+"name": "International Grammar School and College",
+"lat": 33.68215,
+"lng": 72.99524
+},
+{
+"k": "school",
+"name": "International Islamic University Islamabad",
+"lat": 33.65913,
+"lng": 73.02382
+},
+{
+"k": "school",
+"name": "International School of Excellence",
+"lat": 33.67672,
+"lng": 72.99953
+},
+{
+"k": "school",
+"name": "International School of Islamabad",
+"lat": 33.66267,
+"lng": 73.04129
+},
+{
+"k": "school",
+"name": "International Standard School",
+"lat": 33.57377,
+"lng": 73.01106
+},
+{
+"k": "school",
+"name": "Iqra Taleem-ul-Atfal School",
+"lat": 33.58476,
+"lng": 73.03372
+},
+{
+"k": "school",
+"name": "Iqra University Islamabad Campus",
+"lat": 33.66433,
+"lng": 73.04535
+},
+{
+"k": "school",
+"name": "Islamabad ALMA school",
+"lat": 33.71606,
+"lng": 73.03265
+},
+{
+"k": "school",
+"name": "Islamabad Boarding School",
+"lat": 33.65236,
+"lng": 73.18156
+},
+{
+"k": "school",
+"name": "Islamabad Grammar School G-11 Campus",
+"lat": 33.66732,
+"lng": 72.99202
+},
+{
+"k": "school",
+"name": "Islamabad Grammar School G-9 Campus",
+"lat": 33.69376,
+"lng": 73.03117
+},
+{
+"k": "school",
+"name": "Islamabad Grammar School I-8 Campus",
+"lat": 33.67201,
+"lng": 73.06589
+},
+{
+"k": "school",
+"name": "Islamabad School of Law",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "Jinnah Preparatory School Girls Campus",
+"lat": 33.63476,
+"lng": 73.07905
+},
+{
+"k": "school",
+"name": "Joint Staff Public School And College Chaklala Rawalpindi",
+"lat": 33.60742,
+"lng": 73.13306
+},
+{
+"k": "school",
+"name": "Kanyal School",
+"lat": 33.57136,
+"lng": 73.10865
+},
+{
+"k": "school",
+"name": "LEXICON International School",
+"lat": 33.56753,
+"lng": 73.17303
+},
+{
+"k": "school",
+"name": "Lasanian Lyceum School",
+"lat": 33.6,
+"lng": 73.0333
+},
+{
+"k": "school",
+"name": "Leadians School System",
+"lat": 33.61376,
+"lng": 73.12289
+},
+{
+"k": "school",
+"name": "Leading Public Secondary School & Leadians Montessori",
+"lat": 33.65898,
+"lng": 73.08608
+},
+{
+"k": "school",
+"name": "MIIM Grammar School",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "Mazen School",
+"lat": 33.70034,
+"lng": 72.98164
+},
+{
+"k": "school",
+"name": "Mazen School Soan Garden Campus",
+"lat": 33.56384,
+"lng": 73.15595
+},
+{
+"k": "school",
+"name": "Mobeen Public School Kahuta",
+"lat": 33.63596,
+"lng": 73.04597
+},
+{
+"k": "school",
+"name": "Montclare Hall Montessori & School",
+"lat": 33.55498,
+"lng": 73.06338
+},
+{
+"k": "school",
+"name": "Mr.Cabin Public High School (official)",
+"lat": 33.63067,
+"lng": 73.04954
+},
+{
+"k": "school",
+"name": "NUST School of Social Sciences and Humanities",
+"lat": 33.6443,
+"lng": 72.99276
+},
+{
+"k": "school",
+"name": "National Skills University, Islamabad",
+"lat": 33.67725,
+"lng": 73.05748
+},
+{
+"k": "school",
+"name": "National University of Medical Sciences",
+"lat": 33.59794,
+"lng": 73.04283
+},
+{
+"k": "school",
+"name": "National University of Modern Languages",
+"lat": 33.66644,
+"lng": 73.05034
+},
+{
+"k": "school",
+"name": "National university of sciences and technology__NUST, Islambad",
+"lat": 33.64334,
+"lng": 72.99324
+},
+{
+"k": "school",
+"name": "Nova City Premier School",
+"lat": 33.79692,
+"lng": 72.74606
+},
+{
+"k": "school",
+"name": "Nova City School",
+"lat": 33.72851,
+"lng": 72.72739
+},
+{
+"k": "school",
+"name": "Nurture International School",
+"lat": 33.67255,
+"lng": 72.99516
+},
+{
+"k": "school",
+"name": "Oasis Public School",
+"lat": 33.58664,
+"lng": 73.10156
+},
+{
+"k": "school",
+"name": "Oasis Public School",
+"lat": 33.6,
+"lng": 73.0333
+},
+{
+"k": "school",
+"name": "Oxbridge Islamic Grammar School",
+"lat": 33.70007,
+"lng": 73.16468
+},
+{
+"k": "school",
+"name": "Oxford Public High School",
+"lat": 33.57595,
+"lng": 73.10599
+},
+{
+"k": "school",
+"name": "Oxford Public High School",
+"lat": 33.6,
+"lng": 73.0333
+},
+{
+"k": "school",
+"name": "PIPS School System, G-15 Campus",
+"lat": 33.63364,
+"lng": 72.92369
+},
+{
+"k": "school",
+"name": "Pakistan Grammar school",
+"lat": 33.55909,
+"lng": 73.00641
+},
+{
+"k": "school",
+"name": "Pakistan Navy Finishing School",
+"lat": 33.71612,
+"lng": 73.03009
+},
+{
+"k": "school",
+"name": "Paradise School of Excellence",
+"lat": 33.62649,
+"lng": 73.12442
+},
+{
+"k": "school",
+"name": "Pathfinder Cambridge School",
+"lat": 33.56494,
+"lng": 73.13669
+},
+{
+"k": "school",
+"name": "Peak School",
+"lat": 33.62302,
+"lng": 73.02483
+},
+{
+"k": "school",
+"name": "Pilot Model High School",
+"lat": 33.62454,
+"lng": 73.05727
+},
+{
+"k": "school",
+"name": "Pre-Aitchison School",
+"lat": 33.58874,
+"lng": 73.04549
+},
+{
+"k": "school",
+"name": "Preparatory School",
+"lat": 33.73227,
+"lng": 73.12233
+},
+{
+"k": "school",
+"name": "Presentation Convent High School",
+"lat": 33.58467,
+"lng": 73.05669
+},
+{
+"k": "school",
+"name": "Preston University",
+"lat": 33.67521,
+"lng": 73.06344
+},
+{
+"k": "school",
+"name": "Princeton School Islamabad",
+"lat": 33.68607,
+"lng": 73.03961
+},
+{
+"k": "school",
+"name": "Progressive Model School",
+"lat": 33.59771,
+"lng": 73.03364
+},
+{
+"k": "school",
+"name": "Public Convent School",
+"lat": 33.75872,
+"lng": 72.81259
+},
+{
+"k": "school",
+"name": "Quaid E Azam University",
+"lat": 33.74764,
+"lng": 73.1382
+},
+{
+"k": "school",
+"name": "Quaid e Azam University, Islamabad",
+"lat": 33.73245,
+"lng": 73.14919
+},
+{
+"k": "school",
+"name": "Quaid-i-Azam University,Islamabad",
+"lat": 33.74557,
+"lng": 73.14788
+},
+{
+"k": "school",
+"name": "Quaids Public School",
+"lat": 33.71644,
+"lng": 73.08281
+},
+{
+"k": "school",
+"name": "Rawalpindi Women University",
+"lat": 33.64525,
+"lng": 73.06719
+},
+{
+"k": "school",
+"name": "Rhizome School",
+"lat": 33.64313,
+"lng": 73.06203
+},
+{
+"k": "school",
+"name": "Riphah International University",
+"lat": 33.59849,
+"lng": 73.04077
+},
+{
+"k": "school",
+"name": "Riphah International University",
+"lat": 33.70559,
+"lng": 73.07941
+},
+{
+"k": "school",
+"name": "Rise & Shine Public School",
+"lat": 33.78963,
+"lng": 72.7299
+},
+{
+"k": "school",
+"name": "Roots Garden School 15 Harley Campus",
+"lat": 33.49647,
+"lng": 73.1961
+},
+{
+"k": "school",
+"name": "Roots Garden School Askari Flagship Campus",
+"lat": 33.60577,
+"lng": 73.10927
+},
+{
+"k": "school",
+"name": "Roots Garden School Askari Flagship Campus",
+"lat": 33.61474,
+"lng": 73.13562
+},
+{
+"k": "school",
+"name": "Roots Millennium School, Kingston Campus, G-15, Islamabad",
+"lat": 33.59954,
+"lng": 73.0261
+},
+{
+"k": "school",
+"name": "Roots Millennium School, Kingston Campus, G-15, Islamabad",
+"lat": 33.63278,
+"lng": 72.92901
+},
+{
+"k": "school",
+"name": "Roots School System",
+"lat": 33.54106,
+"lng": 73.09996
+},
+{
+"k": "school",
+"name": "Royal Pre Cadet School",
+"lat": 33.53735,
+"lng": 73.14041
+},
+{
+"k": "school",
+"name": "SASSI University",
+"lat": 33.67795,
+"lng": 73.10345
+},
+{
+"k": "school",
+"name": "SAYA School",
+"lat": 33.70606,
+"lng": 73.01514
+},
+{
+"k": "school",
+"name": "Sapient Hall School System - Flagship Campus",
+"lat": 33.53765,
+"lng": 73.05413
+},
+{
+"k": "school",
+"name": "Scholars School & Collages for girl's",
+"lat": 33.39272,
+"lng": 73.28012
+},
+{
+"k": "school",
+"name": "School of Business and Management",
+"lat": 33.63585,
+"lng": 73.07506
+},
+{
+"k": "school",
+"name": "School of Business and Management",
+"lat": 33.71503,
+"lng": 73.06799
+},
+{
+"k": "school",
+"name": "School of Interdisciplinary Engineering and Science",
+"lat": 33.64599,
+"lng": 72.99752
+},
+{
+"k": "school",
+"name": "School of International Law",
+"lat": 33.68952,
+"lng": 73.00406
+},
+{
+"k": "school",
+"name": "School of Politics and International Relations QAU",
+"lat": 33.74809,
+"lng": 73.14654
+},
+{
+"k": "school",
+"name": "Scienta Vision School & College",
+"lat": 33.67686,
+"lng": 73.01657
+},
+{
+"k": "school",
+"name": "Scientific Model School and College",
+"lat": 33.5415,
+"lng": 73.15103
+},
+{
+"k": "school",
+"name": "Shaheed Zulfiqar Ali Bhutto Medical University",
+"lat": 33.7001,
+"lng": 73.04873
+},
+{
+"k": "school",
+"name": "Shining Star Public School",
+"lat": 33.5838,
+"lng": 73.01923
+},
+{
+"k": "school",
+"name": "Shining Star Public School",
+"lat": 33.58875,
+"lng": 73.0455
+},
+{
+"k": "school",
+"name": "Sir Syed School & College Campus-IV Wah Cantt",
+"lat": 33.7835,
+"lng": 72.7242
+},
+{
+"k": "school",
+"name": "Springfield Public School & College",
+"lat": 33.60919,
+"lng": 73.08063
+},
+{
+"k": "school",
+"name": "St. Helen's Convent School",
+"lat": 33.64274,
+"lng": 73.07006
+},
+{
+"k": "school",
+"name": "Station High School",
+"lat": 33.59031,
+"lng": 73.04514
+},
+{
+"k": "school",
+"name": "Step School Millennium Campus",
+"lat": 33.66407,
+"lng": 72.86619
+},
+{
+"k": "school",
+"name": "Super Nova School Elementary Branch",
+"lat": 33.71238,
+"lng": 73.05627
+},
+{
+"k": "school",
+"name": "SuperNova School - F-18 Campus",
+"lat": 33.60923,
+"lng": 72.87743
+},
+{
+"k": "school",
+"name": "SuperNova School - Kuri Campus",
+"lat": 33.68179,
+"lng": 73.17404
+},
+{
+"k": "school",
+"name": "SuperNova School Primary Branch",
+"lat": 33.71164,
+"lng": 73.04586
+},
+{
+"k": "school",
+"name": "Szabist University - Islamabad Campus",
+"lat": 33.67708,
+"lng": 73.06807
+},
+{
+"k": "school",
+"name": "Taleemabad School",
+"lat": 33.61269,
+"lng": 73.13082
+},
+{
+"k": "school",
+"name": "Taxila Institute of Asian Civilizations, Quaid-i-Azam University, Islamabad",
+"lat": 33.7479,
+"lng": 73.13906
+},
+{
+"k": "school",
+"name": "The Aspirant School and college Islamabad",
+"lat": 33.68754,
+"lng": 73.16296
+},
+{
+"k": "school",
+"name": "The Aspire School",
+"lat": 33.64057,
+"lng": 73.15679
+},
+{
+"k": "school",
+"name": "The Aspire School",
+"lat": 33.65166,
+"lng": 73.23417
+},
+{
+"k": "school",
+"name": "The Bright Star Grammar School(Branch-II)",
+"lat": 33.61543,
+"lng": 73.13471
+},
+{
+"k": "school",
+"name": "The Cambridge School and College",
+"lat": 33.73896,
+"lng": 73.17359
+},
+{
+"k": "school",
+"name": "The Charter School",
+"lat": 33.64169,
+"lng": 73.06255
+},
+{
+"k": "school",
+"name": "The City Model Secondary School",
+"lat": 33.76816,
+"lng": 72.7585
+},
+{
+"k": "school",
+"name": "The City School",
+"lat": 33.70411,
+"lng": 72.97681
+},
+{
+"k": "school",
+"name": "The City School Capital Campus Islamabad",
+"lat": 33.67241,
+"lng": 73.07234
+},
+{
+"k": "school",
+"name": "The City School DHA Campus Islamabad",
+"lat": 33.52886,
+"lng": 73.13457
+},
+{
+"k": "school",
+"name": "The City School Gulrez",
+"lat": 33.56533,
+"lng": 73.10651
+},
+{
+"k": "school",
+"name": "The City School Rawal Campus",
+"lat": 33.58881,
+"lng": 73.04557
+},
+{
+"k": "school",
+"name": "The City School Wah Cantt Campus",
+"lat": 33.78485,
+"lng": 72.728
+},
+{
+"k": "school",
+"name": "The City School Wah Cantt Campus",
+"lat": 33.79549,
+"lng": 72.74323
+},
+{
+"k": "school",
+"name": "The Concept International School",
+"lat": 33.74118,
+"lng": 73.19678
+},
+{
+"k": "school",
+"name": "The Faith School Ghouri Town Campus",
+"lat": 33.61695,
+"lng": 73.13769
+},
+{
+"k": "school",
+"name": "The Guardian School And College",
+"lat": 33.63957,
+"lng": 73.12881
+},
+{
+"k": "school",
+"name": "The Knowledge City School & College",
+"lat": 33.68351,
+"lng": 73.01534
+},
+{
+"k": "school",
+"name": "The LIONS School",
+"lat": 33.63987,
+"lng": 73.08679
+},
+{
+"k": "school",
+"name": "The Learning School",
+"lat": 33.67181,
+"lng": 73.07117
+},
+{
+"k": "school",
+"name": "The Lodestar School",
+"lat": 33.70876,
+"lng": 73.07387
+},
+{
+"k": "school",
+"name": "The Lynx School Senior Branch I-8/4 Islamabad",
+"lat": 33.66877,
+"lng": 73.07834
+},
+{
+"k": "school",
+"name": "The NOBLE School",
+"lat": 33.58417,
+"lng": 73.05322
+},
+{
+"k": "school",
+"name": "The Paragon School & College",
+"lat": 33.58558,
+"lng": 73.10491
+},
+{
+"k": "school",
+"name": "The Renaissance International School System",
+"lat": 33.74049,
+"lng": 73.19658
+},
+{
+"k": "school",
+"name": "The Savvy School",
+"lat": 33.63898,
+"lng": 73.09481
+},
+{
+"k": "school",
+"name": "The Savvy School Bhara Kahu",
+"lat": 33.7,
+"lng": 73.1667
+},
+{
+"k": "school",
+"name": "The Science School",
+"lat": 33.66767,
+"lng": 73.0431
+},
+{
+"k": "school",
+"name": "The Smart School",
+"lat": 33.50437,
+"lng": 73.04495
+},
+{
+"k": "school",
+"name": "The Smart School Bhara Kahu Campus",
+"lat": 33.73325,
+"lng": 73.18796
+},
+{
+"k": "school",
+"name": "The Smart School Japan Road Campus",
+"lat": 33.57011,
+"lng": 73.23414
+},
+{
+"k": "school",
+"name": "The Smart School Wah Campus",
+"lat": 33.75798,
+"lng": 72.75704
+},
+{
+"k": "school",
+"name": "The Spirit School Alharamain Campus",
+"lat": 33.61819,
+"lng": 73.04137
+},
+{
+"k": "school",
+"name": "The Spirit School Asghar Mall Campus",
+"lat": 33.62525,
+"lng": 73.05551
+},
+{
+"k": "school",
+"name": "The Spirit School Soan Garden Campus",
+"lat": 33.55539,
+"lng": 73.15378
+},
+{
+"k": "school",
+"name": "The University Spoken English and Computer Science",
+"lat": 33.63493,
+"lng": 73.13708
+},
+{
+"k": "school",
+"name": "Toddlers Shine High School",
+"lat": 33.61335,
+"lng": 73.06287
+},
+{
+"k": "school",
+"name": "Top Seed School",
+"lat": 33.61297,
+"lng": 73.06781
+},
+{
+"k": "school",
+"name": "Unity International School",
+"lat": 33.69968,
+"lng": 73.16747
+},
+{
+"k": "school",
+"name": "University of Wah",
+"lat": 33.76201,
+"lng": 72.73121
+},
+{
+"k": "school",
+"name": "Virtual University Campus",
+"lat": 33.67736,
+"lng": 73.01669
+},
+{
+"k": "school",
+"name": "Zia-Ul-Islam public model School",
+"lat": 33.69439,
+"lng": 72.98017
+},
+{
+"k": "shopping",
+"name": "Amazon Mall",
+"lat": 33.53537,
+"lng": 73.1279
+},
+{
+"k": "shopping",
+"name": "Asghar Mall",
+"lat": 33.6268,
+"lng": 73.06024
+},
+{
+"k": "shopping",
+"name": "Capital square Mall and Apartments",
+"lat": 33.68364,
+"lng": 72.82634
+},
+{
+"k": "shopping",
+"name": "Carrefour",
+"lat": 33.52113,
+"lng": 73.15826
+},
+{
+"k": "shopping",
+"name": "Centaurus Mall",
+"lat": 33.70782,
+"lng": 73.0496
+},
+{
+"k": "shopping",
+"name": "Gold Point Shopping Mall",
+"lat": 33.62595,
+"lng": 73.06897
+},
+{
+"k": "shopping",
+"name": "Imtiaz Mega - GT Road",
+"lat": 33.53065,
+"lng": 73.13098
+},
+{
+"k": "shopping",
+"name": "Imtiaz Mega - Gulberg Greens - Islamabad",
+"lat": 33.59652,
+"lng": 73.14051
+},
+{
+"k": "shopping",
+"name": "Malikabad Shopping Mall",
+"lat": 33.64028,
+"lng": 73.07577
+},
+{
+"k": "shopping",
+"name": "Mall 229",
+"lat": 33.5223,
+"lng": 73.08882
+},
+{
+"k": "shopping",
+"name": "Mall Of Islamabad F-11",
+"lat": 33.60678,
+"lng": 73.10021
+},
+{
+"k": "shopping",
+"name": "Mall VIII",
+"lat": 33.58199,
+"lng": 72.85416
+},
+{
+"k": "shopping",
+"name": "Mall of Islamabad",
+"lat": 33.71296,
+"lng": 73.06049
+},
+{
+"k": "shopping",
+"name": "Mall of Wah",
+"lat": 33.7581,
+"lng": 72.73854
+},
+{
+"k": "shopping",
+"name": "Pak China Mall",
+"lat": 33.68912,
+"lng": 73.03397
+},
+{
+"k": "shopping",
+"name": "Paris Mall",
+"lat": 33.63322,
+"lng": 73.12958
+},
+{
+"k": "shopping",
+"name": "Pehchan Mall",
+"lat": 33.68771,
+"lng": 73.03199
+},
+{
+"k": "shopping",
+"name": "Rainbow Cash & Carry",
+"lat": 33.4907,
+"lng": 73.09762
+},
+{
+"k": "shopping",
+"name": "Safa Burj Mall - Islamabad",
+"lat": 33.6868,
+"lng": 72.84014
+},
+{
+"k": "shopping",
+"name": "Safa Gold Mall",
+"lat": 33.72071,
+"lng": 73.05547
+},
+{
+"k": "shopping",
+"name": "The MOI Mall",
+"lat": 33.68298,
+"lng": 72.98975
+},
+{
+"k": "shopping",
+"name": "The Magnus Mall",
+"lat": 33.60216,
+"lng": 73.20979
+},
+{
+"k": "shopping",
+"name": "Turkish Style Malkot Mall",
+"lat": 33.63682,
+"lng": 73.07091
+},
+{
+"k": "shopping",
+"name": "V8 Mall",
+"lat": 33.52574,
+"lng": 73.09743
+},
+{
+"k": "shopping",
+"name": "ZETA 1 Mall",
+"lat": 33.52004,
+"lng": 73.15841
+}
+]

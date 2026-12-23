@@ -93,7 +93,7 @@ details.more { margin-top: 16px; border-top: 1px solid var(--line); padding-top:
 .v { display: inline-flex; align-items: center; gap: 5px; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
 .vi { width: 15px; height: 15px; stroke-width: 2.8; flex: none; }
 .row .v { white-space: normal; text-align: left; }
-.v-noc { color: var(--ok); } .v-plan { color: var(--part); } .v-revoked, .v-mixed { color: var(--warn); } .v-illegal { color: var(--bad); } .v-sector, .v-none { color: var(--none); } .v-project { color: var(--brand); }
+.v-noc { color: var(--ok); } .v-plan { color: var(--part); } .v-revoked, .v-mixed { color: var(--warn); } .v-illegal { color: var(--bad); } .v-sector, .v-none, .v-gov { color: var(--none); } .v-project { color: var(--brand); }
 .empty { padding: 22px 0; } .empty b { display: block; margin-bottom: 4px; } .empty .plain { margin-top: 10px; }
 .wide { width: 100%; min-height: 42px; margin-top: 14px; border: 1.5px solid var(--line); background: var(--card); border-radius: 8px; font-weight: 600; } .wide:hover { border-color: var(--soft); }
 .main { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
@@ -180,3 +180,5 @@ dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--c
 @media (max-width: 420px) { .brand .urdu { display: none; } }
 @media (max-width: 350px) { .legend { gap: 1px 8px; padding: 6px 8px; } .legend .v { font-size: 11.5px; gap: 4px; } .legend .vi { width: 13px; } .tabs button { font-size: 13px; } .brand .word { font-size: 19px; } .stamp { font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+.others { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 9px; } .others .small { display: block; }
+.legend .v:last-of-type { grid-column: 1 / -1; justify-self: start; }

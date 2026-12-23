@@ -10,7 +10,7 @@ on:
   workflow_dispatch: # the "Run workflow" button, for an update right now
     inputs:
       sources:
-        description: 'Only these sources (graana cda rda zameen osm). Empty means everything that is due.'
+        description: 'Only these sources (cda rda phata graana zameen osm pbs overture). Empty means everything that is due.'
         required: false
         default: ''
 
@@ -36,6 +36,12 @@ jobs:
 
       - name: Test the pipeline
         run: python -m unittest discover -t . -s pipeline/tests
+
+      # Needed by two optional sources only. Without them the rest still updates.
+      - name: Install the two optional readers
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: pip install -q -r pipeline/requirements.txt
 
       # A failed refresh must not stop the site from going online with the last good data.
       - name: Read the sources again

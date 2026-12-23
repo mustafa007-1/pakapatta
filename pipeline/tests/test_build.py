@@ -1,3 +1,4 @@
+import datetime as dt
 import json
 import pathlib
 import tempfile
@@ -117,6 +118,22 @@ class History(unittest.TestCase):
         self.assertNotIn("trend", p[0])
         build.add_trends(p, [["2026-12-01", "a1", "100", 1, 1], ["2026-12-05", "a1", "", 1, 1], ["2026-12-09", "a1", "120", 1, 1], ["2026-12-20", "a1", "130", 1, 1]])
         self.assertEqual(p[0]["trend"][-1], ["2026-12-20", 130])
+
+
+class Extra(unittest.TestCase):
+    def test_overture_only_fills_gaps(self):
+        osm = [{"k": "hospital", "name": "A", "lat": 33.7, "lng": 73.05}]
+        near, far, other = ({"k": k, "name": n, "lat": lat, "lng": 73.05} for k, n, lat in (("hospital", "A again", 33.7005), ("hospital", "B", 33.71), ("school", "C", 33.7)))
+        self.assertEqual([p["name"] for p in build.merge_pois(osm, [near, far, other])], ["A", "B", "C"])
+
+    def test_phata_never_outranks_a_warning(self):
+        r = [rec("1", "PHATA", "X", "gov"), rec("2", "RDA", "X", "illegal")]
+        self.assertEqual(build.verdict_for(r, "Rawalpindi"), "illegal")
+
+    def test_slow_sources_wait(self):
+        today, s = dt.date(2026, 12, 23), {k: {"at": "2026-12-17T00:00:00Z"} for k in refresh.SOURCES}
+        self.assertEqual([k for k in refresh.SOURCES if refresh.due(k, s, today)], ["cda", "rda", "graana", "zameen"])
+        self.assertTrue(refresh.due("pbs", {}, today))
 
 
 class RealData(unittest.TestCase):

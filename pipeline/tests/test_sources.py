@@ -7,7 +7,7 @@ import unittest
 import urllib.error
 
 from pipeline.common import Client, SourceError, robots_allows, robots_rules
-from pipeline.sources import cda, graana, osm, rda, zameen
+from pipeline.sources import cda, graana, osm, overture, pbs, phata, rda, zameen
 
 FIX = pathlib.Path(__file__).parent / "fixtures"
 
@@ -146,6 +146,41 @@ class Osm(unittest.TestCase):
     def test_rings_join_or_are_dropped(self):
         self.assertEqual(osm.join_rings([[(0, 0), (1, 0)], [(1, 1), (1, 0)], [(1, 1), (0, 0)]]), [[(0, 0), (1, 0), (1, 1), (0, 0)]])
         self.assertEqual(osm.join_rings([[(0, 0), (1, 0), (1, 1)]]), [])
+
+
+class NewSources(unittest.TestCase):
+    def test_phata_keeps_only_this_map(self):
+        rows = phata.parse("<ul><li>ADS-I Rawalpindi</li><li>ADS Taxila</li><li>ADS Attock</li><li>ADS-I Jhelum</li><li><a href='/'>Rawalpindi</a></li></ul>")
+        self.assertEqual([r["name"] for r in rows], ["ADS-I Rawalpindi", "ADS Taxila"])
+
+    def test_pbs_newest_month_first(self):
+        t = 'month:"Oct 2026",\r\n review:"https://www.pbs.gov.pk/a.pdf", month: "December 2025", \r\n review: "b.docx", month:"Nov 2026", review:"https://www.pbs.gov.pk/c.pdf"'
+        self.assertEqual(pbs.reviews(t), [("2026-11", "https://www.pbs.gov.pk/c.pdf"), ("2026-10", "https://www.pbs.gov.pk/a.pdf"), ("2025-12", "https://www.pbs.gov.pk/b.docx")])
+
+    def test_pbs_reads_the_urban_row(self):
+        t = "51 House rent 19.2558 185.29 185.29 175.49  + 0.00  + 5.58 \n51 House Rent 8.6110 196.76 196.76 184.43  + 0.00  + 6.69"
+        self.assertEqual(pbs.parse_rent(t), {"index": 185.29, "year_ago": 175.49, "change": 5.58})
+        for bad in ("House rent 19.2558 185.29 185.29 175.49 + 0.00 + 9.58", "House Rent 8.6110 196.76 196.76 184.43 + 0.00 + 6.69", ""):
+            with self.assertRaises(SourceError):
+                pbs.parse_rent(bad)
+
+    def test_pbs_same_month_is_not_downloaded_again(self):
+        class Fake:
+            def get(self, url, **kw):
+                assert url == pbs.PAGE
+                return 'month:"Nov 2026", review:"x.pdf"'
+        old = {"month": "2026-11", "change": 5.58}
+        self.assertIs(pbs.fetch(Fake(), old, log=lambda *_: None), old)
+
+    def place(self, name="City Hospital", cat="hospital", conf=.95, licence=overture.LICENCE, lat=33.7, **q):
+        return {"geometry": {"coordinates": [73.05, lat]}, "properties": {"names": {"primary": name}, "basic_category": cat, "confidence": conf,
+                "sources": [{"license": licence}], "emails": ["a@b.c"], "phones": ["+923001234567"], **q}}
+
+    def test_overture_is_strict_and_drops_contacts(self):
+        self.assertEqual(overture.parse([self.place(), self.place()]), [{"k": "hospital", "name": "City Hospital", "lat": 33.7, "lng": 73.05}])
+        for bad in (self.place(conf=.89), self.place("Prime Ultrasound Clinic"), self.place("Star School Coaching", "education"), self.place(licence="Apache-2.0"), self.place(lat=31.5),
+                    self.place("Hospital 03001234567"), self.place(operating_status="permanently_closed"), self.place(cat="restaurant")):
+            self.assertEqual(overture.parse([bad]), [])
 
 
 class Polite(unittest.TestCase):
