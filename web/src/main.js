@@ -1,7 +1,9 @@
 import '@fontsource-variable/schibsted-grotesk';
 import './style.css';
+import './phone.css';
 import { DEFAULTS, H, MARLA, NEAR, distance, findNames, fromQuery, homeFits, money, search, size, toQuery, unitFits } from './filter.js';
-import { VERDICTS, chip, icon, stamp } from './verdict.js';
+import { VERDICTS, chip, icon, seal, stamp } from './verdict.js';
+import { createSheet, swipeRows, tick } from './sheet.js';
 import { createMap } from './map.js';
 
 const $ = (id) => document.getElementById(id);
@@ -19,6 +21,9 @@ const TYPES = { house: 'House', flat: 'Flat', portion: 'Portion', room: 'Room', 
 const ICON = {
   find: '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m13.5 13.5 4 4"/></svg>',
   close: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg>',
+  filter: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M18.500 7H20M4 17h1.500M11 17h9"/><circle cx="15.700" cy="7" r="2.600"/><circle cx="8.300" cy="17" r="2.600"/></svg>',
+  go: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.500 3.500 3.600 10.400l7.500 2.500 2.500 7.500z"/></svg>',
+  share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M8 7l4-3.800L16 7M8 10.500H5.500v10h13v-10H16"/></svg>',
   save: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3h9v14L10 13.4 5.5 17z"/></svg>',
 };
 
@@ -57,15 +62,16 @@ async function boot() {
   drawCheck();
   drawSaved();
   bind();
+  startSheets();
   try {
-    map = createMap($('map'), { dark: dark === 'dark', onPick: (id) => open(id, { fly: false }) });
+    map = createMap($('map'), { dark: dark === 'dark', quiet: small.matches, onPick: (id) => { if (small.matches) tick(); open(id, { fly: small.matches }); },
+      padding: small.matches ? { top: 70, left: 16, right: 60, bottom: Math.min(list.goal, innerHeight * 0.55) + 14 } : 20 });
     window.__map = map.map;
   } catch (e) {
     console.error(e);
     $('map').className = 'nomap';
     $('map').innerHTML = '<p><b>This browser cannot draw the map.</b><br>Search, checks and results all work without it.</p>';
   }
-  if (!small.matches) document.body.dataset.view = 'map';
   setTab(hash.tab);
   refresh();
   if (hash.open) open(hash.open);
@@ -93,25 +99,69 @@ function setTab(t) {
   document.body.dataset.tab = t;
   if (t === 'saved') drawSaved();
   document.querySelectorAll('.tabs button').forEach((b) => (b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
-  setView(small.matches && t === 'find' ? document.body.dataset.view : 'map');
+  settle(t);
   drawMap();
   writeHash();
 }
-function setView(v) {
-  document.body.dataset.view = v;
-  $('view').textContent = v === 'map' ? 'Filters and list' : 'Show map';
+
+// ---------- phone: two sheets over one full-screen map ----------
+let list = null, card = null;
+const barHeight = () => document.querySelector('.tabs').getBoundingClientRect().height;
+const room = () => $('panel').offsetHeight;
+function startSheets() {
+  const under = (v) => { document.body.style.setProperty('--sheet', `${Math.round(Math.min(v, innerHeight * 0.6))}px`); document.body.classList.toggle('tall', v > innerHeight * 0.72); };
+  list = createSheet($('panel'), { grab: $('grab'), onMove: under,
+    stops: () => { const head = $('pane-find').querySelector('.fhead'), low = barHeight() + 22 + (tab === 'find' && head ? head.offsetHeight + 46 : 96); return [Math.min(low, room() * 0.45), Math.round(room() * 0.54), room()]; } });
+  card = createSheet($('detail'), { onMove: under, onDismiss: () => close(),
+    stops: () => { const h = $('detail').offsetHeight; return [Math.min(250, h * 0.4), Math.round(h * 0.56), h]; } });
+  $('detail').addEventListener('scroll', () => $('detail').classList.toggle('scrolled', $('detail').scrollTop > 30), { passive: true });
+  swipeRows($('panel'), { selector: '.row[data-id]', label: (r) => (saved.includes(r.dataset.id) ? 'Remove' : 'Save'), commit: (r) => { tick(14); setTimeout(() => toggleSave(r.dataset.id), 200); } });
+  if (small.matches) list.start(list.stops()[1]);
+  let w = innerWidth, h = innerHeight;
+  addEventListener('resize', () => { // the keyboard changes only the height: leave the sheet alone then
+    if (!small.matches || (innerWidth === w && Math.abs(innerHeight - h) > 140 && /INPUT|SELECT/.test(document.activeElement.tagName))) return;
+    w = innerWidth; h = innerHeight;
+    const i = list.index(), j = card.index();
+    if (list.live) selected ? list.to(0, { instant: true }) : list.refit(i);
+    if (card.live) card.refit(j);
+  });
+}
+// Each section opens at the height that suits it. The map stays behind all three.
+function settle(t) {
+  if (!list?.live || selected) return;
+  const s = list.stops();
+  list.to(t === 'check' ? s[2] : s[1]);
+}
+function sizeChanged() {
+  document.body.classList.remove('open', 'tall');
+  selected = null;
+  $('detail').hidden = true;
+  $('panel').inert = false;
+  card.stop();
+  if ($('filters').open) $('filters').close();
+  if (small.matches) list.start(list.stops()[1]); else { list.stop(); document.body.style.removeProperty('--sheet'); }
+  drawFind(); drawCheck(); drawSaved(); refresh();
+  map?.theme(document.documentElement.dataset.theme === 'dark', small.matches);
   map?.map.resize();
 }
 
 function bind() {
   document.querySelectorAll('.tabs button').forEach((b) => { b.onclick = () => { close(false); setTab(b.dataset.tab); $('panel').scrollTop = 0; }; });
-  $('view').onclick = () => setView(document.body.dataset.view === 'map' ? 'list' : 'map');
+  $('locate').onclick = () => map?.locate();
+  $('filters').addEventListener('click', (e) => { if (e.target === $('filters')) $('filters').close(); });
+  $('flt-x').onclick = $('flt-go').onclick = () => $('filters').close();
+  $('flt-reset').onclick = () => { crit = { ...structuredClone(DEFAULTS), deal: crit.deal, sort: crit.sort }; drawFind(); refresh(); };
   $('theme').onclick = () => {
     const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = t;
     store.set('theme', t);
-    map?.theme(t === 'dark');
+    map?.theme(t === 'dark', small.matches);
   };
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => { // follow the phone until the person chooses
+    if (store.get('theme', null)) return;
+    document.documentElement.dataset.theme = e.matches ? 'dark' : 'light';
+    map?.theme(e.matches, small.matches);
+  });
   $('fresh').onclick = about;
   $('licence').onclick = licence;
   document.addEventListener('keydown', (e) => {
@@ -120,7 +170,7 @@ function bind() {
   });
   $('dialog').addEventListener('click', (e) => { if (e.target === $('dialog')) $('dialog').close(); });
   addEventListener('hashchange', () => { const h = readHash(); drawFind(); drawCheck(); drawSaved(); setTab(h.tab); refresh(); if (h.open) open(h.open); else close(false); });
-  small.addEventListener('change', () => setView('map'));
+  small.addEventListener('change', sizeChanged);
 }
 
 function toast(t) {
@@ -144,25 +194,28 @@ const options = (list, value, none, name) => {
 function drawFind() {
   const prices = crit.deal === 'r' ? RENT : BUY, m = (v) => `Rs ${money(v)}`;
   const kinds = crit.deal === 'r' ? ['house', 'flat', 'portion', 'room'] : ['house', 'flat', 'portion', 'plot'];
-  $('pane-find').innerHTML = `
-    <h1>Homes in Islamabad and Rawalpindi, with the society’s legal status</h1>
-    <div class="find">${ICON.find}<input id="fq" type="search" placeholder="Area, society or sector" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="fdrop" aria-label="Go to an area, society or sector"><ul class="drop" id="fdrop" role="listbox" hidden></ul></div>
-    <div class="field"><div class="seg" id="f-deal" role="group" aria-label="Buy or rent"><button data-v="b" ${press(crit.deal === 'b')}>Buy</button><button data-v="r" ${press(crit.deal === 'r')}>Rent</button></div></div>
-    <div class="field"><div class="seg" id="f-city" role="group" aria-label="City"><button data-v="" ${press(!crit.city)}>Both</button><button data-v="Islamabad" ${press(crit.city === 'Islamabad')}>Islamabad</button><button data-v="Rawalpindi" ${press(crit.city === 'Rawalpindi')}>Rawalpindi</button></div></div>
+  const phone = small.matches, form = `<div class="field"><div class="lab city">City</div><div class="seg" id="f-city" role="group" aria-label="City"><button data-v="" ${press(!crit.city)}>Both</button><button data-v="Islamabad" ${press(crit.city === 'Islamabad')}>Islamabad</button><button data-v="Rawalpindi" ${press(crit.city === 'Rawalpindi')}>Rawalpindi</button></div></div>
     <div class="field"><div class="lab">${crit.deal === 'r' ? 'Rent per month' : 'Price'}</div><div class="pair">
       <select id="f-min" aria-label="Lowest price">${options(prices, crit.min, 'No min', m)}</select><select id="f-max" aria-label="Highest price">${options(prices, crit.max, 'No max', m)}</select></div></div>
     <div class="field"><div class="lab">Bedrooms</div><div class="picks" id="f-beds">${[1, 2, 3, 4, 5].map((b) => `<button data-v="${b}" ${press(crit.beds.includes(b))} aria-label="${b}${b === 5 ? ' or more' : ''} bedrooms">${b}${b === 5 ? '+' : ''}</button>`).join('')}</div></div>
     <div class="field"><div class="lab">Type</div><div class="picks" id="f-types">${kinds.map((t) => `<button data-v="${t}" ${press(crit.types.includes(t))}>${TYPES[t]}</button>`).join('')}</div></div>
-    <details class="more" id="f-more"${crit.minMarla != null || crit.maxMarla != null || crit.near.length || crit.legal || crit.projects ? ' open' : ''}><summary>Size, legal status and nearby</summary>
+    <details class="more" id="f-more"${crit.minMarla != null || crit.maxMarla != null || crit.near.length || crit.legal || crit.projects || phone ? ' open' : ''}><summary>Size, legal status and nearby</summary>
       <div class="field"><div class="lab">Size</div><div class="pair"><select id="f-smin" aria-label="Smallest size">${options(SIZES, crit.minMarla, 'No min', sizeName)}</select><select id="f-smax" aria-label="Largest size">${options(SIZES, crit.maxMarla, 'No max', sizeName)}</select></div></div>
       <div class="field"><div class="lab">Society’s legal status</div><select class="sort" id="f-legal" aria-label="Legal status"><option value="">Show everything</option><option value="clean"${crit.legal === 'clean' ? ' selected' : ''}>Hide illegal, cancelled and disputed</option><option value="noc"${crit.legal === 'noc' ? ' selected' : ''}>Only where the NOC is issued</option></select></div>
       <div class="field"><div class="lab">Close to</div><div class="picks" id="f-near">${Object.entries(NEAR).map(([k, n]) => `<button data-v="${k}" ${press(crit.near.includes(k))}>${n.label} <span class="small">${distance(n.m)}</span></button>`).join('')}</div></div>
       ${crit.deal === 'b' ? `<label class="check"><input type="checkbox" id="f-proj"${crit.projects ? ' checked' : ''}><span>Add new projects sold by developers. Most of their price lists are from 2023.</span></label>` : ''}
-    </details>
+    </details>`;
+  if (!phone) $('flt-body').innerHTML = ''; // one copy of the controls at a time
+  $('pane-find').innerHTML = `
+    <h1>Homes in Islamabad and Rawalpindi, with the society’s legal status</h1>
+    <div class="fhead"><div class="find">${ICON.find}<input id="fq" type="search" placeholder="Area, society or sector" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="fdrop" aria-label="Go to an area, society or sector"><ul class="drop" id="fdrop" role="listbox" hidden></ul></div>
+    ${phone ? `<button class="fbtn" id="f-open" aria-haspopup="dialog">${ICON.filter}<span class="sr">Filters</span></button>` : ''}
+    <div class="field"><div class="seg" id="f-deal" role="group" aria-label="Buy or rent"><button data-v="b" ${press(crit.deal === 'b')}>Buy</button><button data-v="r" ${press(crit.deal === 'r')}>Rent</button></div></div>${phone ? '<div class="tokens" id="f-tokens"></div>' : ''}</div>
+    ${phone ? '' : form}
     <div id="f-out" aria-live="polite"></div>`;
-  const pane = $('pane-find');
+  if (phone) $('flt-body').innerHTML = form;
   const set = (patch, redraw = true) => { Object.assign(crit, patch); shown = 30; if (redraw) keepFocus(drawFind); refresh(); };
-  const group = (id, fn) => pane.querySelectorAll(`#${id} button`).forEach((b) => { b.onclick = () => fn(b.dataset.v); });
+  const group = (id, fn) => document.querySelectorAll(`#${id} button`).forEach((b) => { b.onclick = () => fn(b.dataset.v); });
   const flip = (list, v) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   group('f-deal', (v) => v !== crit.deal && set({ deal: v, min: null, max: null, types: crit.types.filter((t) => t !== (v === 'r' ? 'plot' : 'room')) }));
   group('f-city', (v) => set({ city: v }));
@@ -178,6 +231,7 @@ function drawFind() {
   pair('f-smin', 'f-smax', 'minMarla', 'maxMarla');
   $('f-legal').onchange = (e) => set({ legal: e.target.value }, false);
   if ($('f-proj')) $('f-proj').onchange = (e) => set({ projects: e.target.checked }, false);
+  if (phone) { $('f-open').onclick = () => { $('filters').showModal(); $('flt-body').scrollTop = 0; }; $('fq').addEventListener('focus', () => list?.live && list.to(list.stops()[2])); }
   jumpBox();
 }
 // Redrawing replaces the button that was just pressed: put the keyboard back where it was.
@@ -193,7 +247,7 @@ function jumpBox() {
   const input = $('fq'), drop = $('fdrop');
   let at = -1, hits = [];
   const hide = () => { drop.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); at = -1; };
-  const pick = (p) => { hide(); input.value = ''; input.blur(); if (small.matches) setView('map'); open(p.id); };
+  const pick = (p) => { hide(); input.value = ''; input.blur(); open(p.id); };
   const mark = () => { drop.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', i === at)); if (at >= 0) input.setAttribute('aria-activedescendant', `fo${at}`); };
   input.oninput = () => {
     hits = findNames(app.places, input.value, 7);
@@ -228,11 +282,15 @@ function drawResults() {
   const changed = toQuery({ ...crit, sort: 'homes' }) !== '';
   const title = homes ? `${plural(homes, 'home')} in ${plural(areas, 'area')}` : projects ? plural(projects, 'new project') : 'Nothing fits yet';
   $('f-out').innerHTML = `
-    <div class="count"><div><strong>${title}</strong>${homes && projects ? `<span class="small">and ${plural(projects, 'new project')}</span>` : ''}</div>
+    <div class="count"><div><strong>${title}</strong>${small.matches && app.sources.graana?.at ? `<span class="small read">Homes last read ${day(app.sources.graana.at, { day: 'numeric', month: 'short' })}</span>` : ''}${homes && projects ? `<span class="small">and ${plural(projects, 'new project')}</span>` : ''}</div>
       ${results.length > 1 ? `<select class="sort" id="f-sort" aria-label="Sort by">${[['homes', 'Most homes'], ['cheap', 'Lowest price'], ['dear', 'Highest price'], ['new', 'Newest ads']].map(([v, t]) => `<option value="${v}"${v === crit.sort ? ' selected' : ''}>${t}</option>`).join('')}</select>` : ''}</div>
     <div class="links">${changed ? '<button id="f-clear">Clear filters</button>' : ''}${results.length ? '<button id="f-share">Copy link</button><button id="f-csv">Download CSV</button>' : ''}</div>
     ${results.length ? `<ul class="rows">${results.slice(0, shown).map(row).join('')}</ul>${results.length > shown ? `<button class="wide" id="f-all">Show more (${results.length - shown} left)</button>` : ''}`
       : `<div class="empty"><b>No home matches all of these filters.</b>${hint()}<br><button class="plain" id="f-clear2">Clear filters</button></div>`}`;
+  if (small.matches) {
+    $('flt-go').textContent = homes || projects ? `Show ${title}` : 'Nothing fits yet';
+    drawTokens();
+  }
   if ($('f-sort')) $('f-sort').onchange = (e) => { crit.sort = e.target.value; refresh(); };
   const clear = () => { crit = { ...structuredClone(DEFAULTS), deal: crit.deal }; drawFind(); refresh(); };
   if ($('f-clear')) $('f-clear').onclick = clear;
@@ -241,6 +299,22 @@ function drawResults() {
   if ($('f-csv')) $('f-csv').onclick = exportCsv;
   if ($('f-all')) $('f-all').onclick = () => { shown += 60; drawResults(); };
   $('f-out').querySelectorAll('.row').forEach((b) => { b.onclick = () => open(b.dataset.id); });
+}
+// The filters in use, each one tap from gone.
+function drawTokens() {
+  const m = (v) => money(v), range = (a, b, f) => (a != null && b != null ? `${f(a)} to ${f(b)}` : a != null ? `Over ${f(a)}` : `Up to ${f(b)}`), t = [];
+  if (crit.city) t.push([crit.city, { city: '' }]);
+  if (crit.min != null || crit.max != null) t.push([`Rs ${range(crit.min, crit.max, m)}`.replace(/^Rs (Over|Up to)/, '$1 Rs'), { min: null, max: null }]);
+  if (crit.beds.length) t.push([`${[...crit.beds].sort().map((b) => (b === 5 ? '5+' : b)).join(', ')} bed`, { beds: [] }]);
+  for (const x of crit.types) t.push([TYPES[x], { types: crit.types.filter((y) => y !== x) }]);
+  if (crit.minMarla != null || crit.maxMarla != null) t.push([range(crit.minMarla, crit.maxMarla, sizeName), { minMarla: null, maxMarla: null }]);
+  if (crit.legal) t.push([crit.legal === 'noc' ? 'NOC issued' : 'No illegal or disputed', { legal: '' }]);
+  for (const x of crit.near) t.push([`Near ${NEAR[x].label.toLowerCase()}`, { near: crit.near.filter((y) => y !== x) }]);
+  if (crit.projects) t.push(['New projects', { projects: false }]);
+  $('f-tokens').innerHTML = t.map(([text], i) => `<button data-i="${i}" aria-label="Remove filter: ${esc(text)}">${esc(text)}${ICON.close}</button>`).join('');
+  $('f-tokens').querySelectorAll('button').forEach((b) => { b.onclick = () => { Object.assign(crit, t[+b.dataset.i][1]); shown = 30; tick(); drawFind(); refresh(); $('f-open').focus({ preventScroll: true }); }; });
+  $('f-open').dataset.n = t.length || '';
+  $('f-open').querySelector('.sr').textContent = t.length ? `Filters, ${t.length} in use` : 'Filters';
 }
 // When nothing fits, say which single filter is in the way.
 function hint() {
@@ -300,6 +374,13 @@ function open(id, { fly = true } = {}) {
   $('detail').hidden = false;
   drawDetail(true);
   $('detail').scrollTop = 0;
+  if (small.matches) {
+    $('panel').inert = true;
+    list.to(0);
+    if (!card.live) card.start(0);
+    $('detail').classList.remove('scrolled');
+    card.to(card.stops()[1]);
+  }
   document.querySelectorAll('.row').forEach((b) => (b.dataset.id === id ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
   drawMap();
   writeHash();
@@ -309,7 +390,7 @@ function open(id, { fly = true } = {}) {
 // How far to shift the map so the place lands in the part the details card leaves free.
 function clearSpot() {
   const m = $('mapbox').getBoundingClientRect(), d = $('detail').getBoundingClientRect();
-  if (small.matches) { const free = d.top - m.top; return free > 60 ? [0, (free - m.height) / 2] : [0, 0]; }
+  if (small.matches) return [0, -(card.goal - 40) / 2]; // the middle of what the card leaves free, a little below the buttons
   const free = d.left - m.left;
   return free > 80 ? [(free - m.width) / 2, 0] : [0, 0];
 }
@@ -317,7 +398,12 @@ function close(write = true) {
   if (!selected) return;
   selected = null;
   document.body.classList.remove('open');
-  $('detail').hidden = true;
+  if (small.matches && card.live) {
+    $('panel').inert = false;
+    card.to(0);
+    setTimeout(() => { if (!selected) { $('detail').hidden = true; card.stop(); } }, 420);
+    settle(tab);
+  } else $('detail').hidden = true;
   document.querySelectorAll('.row[aria-current]').forEach((b) => b.removeAttribute('aria-current'));
   drawMap();
   if (write) { writeHash(); if (open.from?.isConnected) open.from.focus({ preventScroll: true }); }
@@ -331,6 +417,7 @@ function drawDetail(press = false) {
   const p = placeById.get(selected), on = saved.includes(p.id), project = p.kind === 'project';
   const where = `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
   const near = Object.entries(p.near).map(([k, [m, n]]) => `<dt>${NEAR[k].label}</dt><dd>${esc(n || '')}</dd><dd>${distance(m)}</dd>`).join('');
+  if (small.matches) { drawCard(p, { on, project, where, near, press }); return; }
   $('detail').innerHTML = `
     <div class="dhead"><div style="flex:1"><h2>${esc(p.name)}</h2><p>${esc(project && p.area ? `${p.area}, ${p.city}` : p.city)}</p></div>
       <button class="round" id="d-save" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'}" title="${on ? 'Remove from saved' : 'Save'}">${ICON.save}</button><button class="round" id="d-close" aria-label="Close">${ICON.close}</button></div>
@@ -339,6 +426,9 @@ function drawDetail(press = false) {
     <div class="sec"><div class="go">${out(where, 'Open in Google Maps')}${p.kind === 'area' ? out(`https://www.graana.com/area/${p.id.slice(1)}/x/`, 'Area on Graana') : ''}<button class="plain" id="d-link">Copy link</button></div>
       <p class="small" style="margin-top:9px">${p.approx ? 'Its own position is not published, so it is shown at the area it belongs to.' : `Position from ${esc(p.by)}.`}</p></div>`;
   if (press) $('detail').querySelector('.stamp')?.classList.add('press');
+  bindDetail(p);
+}
+function bindDetail(p) {
   $('d-close').onclick = () => close();
   $('d-save').onclick = () => { toggleSave(p.id); drawDetail(); $('d-save').focus(); };
   $('d-link').onclick = () => copy(`${location.origin}${location.pathname}#/find?open=${p.id}`, 'Link copied');
@@ -348,9 +438,28 @@ function drawDetail(press = false) {
   $('detail').querySelectorAll('[data-rec]').forEach((b) => { b.onclick = () => showRecord(recById.get(b.dataset.rec)); });
 }
 
+// The same place on a phone: name, three actions, the verdict, then the numbers.
+function drawCard(p, { on, project, where, near, press }) {
+  const r = asResult(p), rent = r.homes[0]?.[H.deal] === 'r', pr = p.prices;
+  const facts = [!project && r.mid && [rent ? 'Typical rent' : 'Typical price', `Rs ${money(r.mid)}`], pr?.marla && ['Per marla', `Rs ${money(pr.marla.mid)}`], p.sale && ['For sale', p.sale], p.rent && ['To rent', p.rent]].filter(Boolean);
+  $('detail').innerHTML = `
+    <div class="chead"><div class="grab"><button id="d-grab" aria-label="Resize this card. Use the up and down arrow keys."></button></div>
+      <div class="ct"><div><h2>${esc(p.name)}</h2><p>${esc(project && p.area ? `${p.area}, ${p.city}` : p.city)}</p></div><button class="x" id="d-close" aria-label="Close">${ICON.close}</button></div></div>
+    <div class="acts"><button id="d-save" aria-pressed="${on}">${ICON.save}<span>${on ? 'Saved' : 'Save'}</span></button><a href="${where}" target="_blank" rel="noopener">${ICON.go}<span>Directions</span></a><button id="d-link">${ICON.share}<span>Copy link</span></button></div>
+    ${project ? projectHtml(p) : `<div class="sec">${seal(p.verdict)}</div>`}
+    ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${typeof v === 'number' ? v.toLocaleString('en') : v}</dd></div>`).join('')}</dl>` : ''}
+    ${project ? '' : legalHtml(p) + pricesHtml(p) + homesHtml(p)}
+    ${near ? `<div class="sec"><h3>Nearest</h3><dl class="near">${near}</dl><p class="small" style="margin-top:8px">Straight-line distance, from OpenStreetMap${app.sources.overture ? ' and Overture Maps' : ''}.</p></div>` : ''}
+    <div class="sec last"><p class="small">${p.approx ? 'Its own position is not published, so it is shown at the area it belongs to.' : `Position from ${esc(p.by)}.`}${p.kind === 'area' ? ` ${out(`https://www.graana.com/area/${p.id.slice(1)}/x/`, 'See the area on Graana')}` : ''}</p></div>`;
+  if (press) $('detail').querySelector('.seal')?.classList.add('press');
+  card.wire($('d-grab'));
+  bindDetail(p);
+}
+
 function legalHtml(p) {
   const recs = p.records.map((i) => recById.get(i)), sim = p.similar.map((i) => recById.get(i));
-  return `<div class="sec">${stamp(p.verdict)}<p style="margin-top:10px">${VERDICTS[p.verdict].means}</p>${recs.map(recordHtml).join('')}${p.notices.map(noticeHtml).join('')}
+  if (small.matches && !recs.length && !sim.length && !p.notices.length) return '';
+  return `<div class="sec">${small.matches ? (recs.length || p.notices.length ? '<h3>On the official lists</h3>' : '') : `${stamp(p.verdict)}<p style="margin-top:10px">${VERDICTS[p.verdict].means}</p>`}${recs.map(recordHtml).join('')}${p.notices.map(noticeHtml).join('')}
     ${sim.length ? `<h3 style="margin-top:16px">Similar names on the official lists</h3><p class="small">These may be a different place or only one part of it. Compare the exact name on your papers.</p><ul class="rows">${sim.map((r) => `<li><button class="row" data-rec="${r.id}"><span class="nm">${esc(r.name)}</span>${chip(r.verdict)}</button></li>`).join('')}</ul>` : ''}</div>`;
 }
 function pricesHtml(p) {
@@ -442,11 +551,11 @@ function drawCheckList() {
 function showRecord(r) {
   const p = placeById.get(r.place);
   const same = records.filter((x) => x.id !== r.id && x.name.toLowerCase() === r.name.toLowerCase());
-  dialog(r.name, `${stamp(r.verdict)}<p style="margin-top:12px">${VERDICTS[r.verdict].means}</p>${recordHtml(r)}
+  dialog(r.name, `${small.matches ? seal(r.verdict) : `${stamp(r.verdict)}<p style="margin-top:12px">${VERDICTS[r.verdict].means}</p>`}${recordHtml(r)}
     ${r.part ? '<p class="note"><b>One part is illegal.</b> RDA approves the scheme but says an extension or sector of it is illegal. Make sure your plot is inside the approved part.</p>' : ''}${(r.notices || []).map(noticeHtml).join('')}
     ${same.length ? `<h3>Another entry has the same name</h3>${same.map(recordHtml).join('')}` : ''}
     ${p ? `<button class="wide main" id="r-map">${p.sale + p.rent ? `See it on the map, with ${plural(p.sale + p.rent, 'home')}` : 'See it on the map'}</button>` : '<p class="small" style="margin-top:14px">Not on the map: we could not confirm its exact position, and a wrong pin could blame the wrong place.</p>'}`);
-  if (p) $('r-map').onclick = () => { $('dialog').close(); setTab('find'); if (small.matches) setView('map'); open(p.id); };
+  if (p) $('r-map').onclick = () => { $('dialog').close(); setTab('find'); open(p.id); };
 }
 
 // ---------- saved and compare ----------
@@ -490,10 +599,11 @@ function fresh() {
   const late = (Date.now() - new Date(oldest())) / 864e5 > 3;
   $('fresh').textContent = `${late ? 'Last updated' : 'Updated'} ${day(oldest(), { day: 'numeric', month: 'short' }).replace(' ', '\u00a0')}`;
   $('fresh').style.color = late ? 'var(--warn)' : '';
+  $('fresh').setAttribute('aria-label', `${$('fresh').textContent}. Map key and where the data comes from`);
 }
 function about() {
   const c = app.counts, y = app.yield;
-  dialog('Where this comes from', `<p>We try the property sites, CDA and RDA again every day, and the other sources every week or month. If a source is down or refuses, its last good copy stays and keeps its own date, shown below.</p>
+  dialog('Where this comes from', `${small.matches ? `<h3>On the map</h3><div class="key">${['noc', 'plan', 'revoked', 'illegal', 'none'].map((v) => chip(v)).join('')}</div><p class="small">A filled mark has homes that fit your filters, and grows with their number. A ring is an official scheme with none listed.</p><h3>The data</h3>` : ''}<p>We try the property sites, CDA and RDA again every day, and the other sources every week or month. If a source is down or refuses, its last good copy stays and keeps its own date, shown below.</p>
     <table style="margin-top:12px"><thead><tr><th>What</th><th>Source</th><th>Last read</th></tr></thead><tbody>${Object.entries(SOURCES).map(([k, [what, who, url]]) => { const s = app.sources[k]; return `<tr><td>${what}</td><td>${out(url, who)}</td><td>${s?.at ? day(s.at) : 'Not yet'}${s?.failed ? '<br><span class="small">Last try failed</span>' : ''}</td></tr>`; }).join('')}</tbody></table>
     <h3>How homes are counted</h3><p>Graana showed ${c.listed.toLocaleString('en')} ads. We merged ${c.repeats.toLocaleString('en')} that repeat the same area, type, size, bedrooms and price, and left out ${plural(c.suspect, 'ad')} whose price is far from similar homes, usually a typing mistake, and ${plural(c.old, 'ad')} older than a year. That leaves ${c.homes.toLocaleString('en')} homes.</p>
     <h3>Prices</h3><p>“Typical” is the middle asking price, not the price a home finally sells for. A few homes make a weak average, so the number of homes is always shown.${y ? ` Where an area has only rents or only sale prices, “about” marks our estimate: homes here rent for about ${(y.rate * 100).toFixed(1)}% of their price a year, measured on ${y.pairs} area and bedroom pairs.` : ''} Sizes use 1 marla = ${MARLA} sq ft, as the property sites do. CDA and some societies use a larger marla.</p>
