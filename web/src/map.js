@@ -77,6 +77,7 @@ export function createMap(el, { dark, onPick, quiet = false, padding = 20 }) {
   return {
     map,
     locate: () => me.trigger(),
+    overview(padding) { map.fitBounds(HOME.bounds, { padding, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }); },
     theme(isDark, small) { map.setStyle(style(isDark ? DARK : LIGHT, small), { diff: false }); },
     // results: what fits. others: official schemes to show as rings even when nobody lists a home there.
     show(results, others, shapes, selected, byId) {
