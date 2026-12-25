@@ -24,8 +24,8 @@
   .legend, #mapbox .maplibregl-ctrl-group { display: none; }
   /* map credits ride on the edge of the sheet and are always readable */
   #mapbox .maplibregl-ctrl-bottom-right { right: auto; left: 0; bottom: var(--sheet, 0px); }
-  #mapbox .maplibregl-ctrl-attrib.maplibregl-compact { margin: 0 0 4px 12px; padding: 1px 6px; min-height: 0; border-radius: 6px; background: var(--bar); font: 400 .6875rem/1.4 var(--sys); }
-  #mapbox .maplibregl-ctrl-attrib.maplibregl-compact .maplibregl-ctrl-attrib-inner { display: block; } #mapbox .maplibregl-ctrl-attrib-button { display: none; }
+  #mapbox .maplibregl-ctrl-attrib { margin: 0 0 4px 12px; padding: 1px 6px; min-height: 0; border-radius: 6px; background: var(--bar); font: 400 .6875rem/1.4 var(--sys); }
+ 
 
   /* floating pieces */
   .top { display: contents; } .brand, .tools { transition: opacity .2s; } .tall .brand, .tall .tools { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .2s, visibility 0s .2s; }

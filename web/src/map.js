@@ -55,13 +55,13 @@ function style(c, quiet) { // quiet: smaller marks on a small screen, so the map
 
 export function createMap(el, { dark, onPick, quiet = false, padding = 20 }) {
   const map = new maplibregl.Map({ container: el, style: style(dark ? DARK : LIGHT, quiet), bounds: HOME.bounds, fitBoundsOptions: { padding }, minZoom: 8, maxBounds: [[72.2, 33.0], [73.9, 34.2]],
-    attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false, cooperativeGestures: false });
+    attributionControl: { compact: !quiet }, dragRotate: false, pitchWithRotate: false, cooperativeGestures: false });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
   const me = new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true } });
   map.addControl(me, 'bottom-right');
   // Credits start folded behind the (i) button, so they never cover the map on a phone.
-  map.once('load', () => { const a = map.getContainer().querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); });
+  if (!quiet) map.once('load', () => { const a = map.getContainer().querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); });
   let last = null;
   const paint = () => { if (last && map.getSource('places')) { map.getSource('places').setData(last.points); map.getSource('shapes').setData(last.shapes); } };
   map.on('style.load', paint);
