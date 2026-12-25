@@ -65,6 +65,18 @@ jobs:
           npm test
           npm run build
 
+      # Temporary: the design being tried out, at /preview/. The live site does not link to it. Remove with the branch.
+      - name: Build the design preview
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin apple-design
+          git worktree add --detach "$RUNNER_TEMP/preview" FETCH_HEAD
+          cp -r web/public/data "$RUNNER_TEMP/preview/web/public/"
+          cd "$RUNNER_TEMP/preview/web"
+          sed -i 's|<meta name="author"|<meta name="robots" content="noindex">\n&|' index.html
+          npm ci --no-audit --no-fund
+          npx vite build --outDir "$GITHUB_WORKSPACE/web/dist/preview" --emptyOutDir
+
       - name: Save the new data
         if: github.event_name != 'push'
         run: |
