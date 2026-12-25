@@ -102,6 +102,8 @@ pipeline/refresh.py the daily job
 data/raw/           last good copy of each source
 data/curated/       decisions made by a person
 web/                the site (Vite, MapLibre, no framework)
+web/src/sheet.js    the phone's bottom sheet: drag, flick and spring
+web/src/style.css   design system for every size; wide.css and phone.css place it
 ```
 
 ## Limits
