@@ -19,4 +19,4 @@ export const VERDICTS = {
 };
 export const icon = (v, cls = 'vi') => `<svg class="${cls}" viewBox="0 0 20 20" aria-hidden="true"><path d="${VERDICTS[v].icon}"/></svg>`;
 export const chip = (v) => `<span class="v v-${v}">${icon(v)}${VERDICTS[v].short}</span>`;
-export const stamp = (v) => `<span class="stamp v-${v}">${icon(v)}${VERDICTS[v].stamp}</span>`;
+export const seal = (v) => `<div class="seal v-${v}"><span class="disc">${icon(v)}</span><div><h3>${VERDICTS[v].stamp}</h3><p>${VERDICTS[v].means}</p></div></div>`;

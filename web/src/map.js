@@ -11,7 +11,7 @@ const FONT = ['Noto Sans Regular'], BOLD = ['Noto Sans Bold'];
 const cls = (...c) => ['in', ['get', 'class'], ['literal', c]];
 const verdictColor = (c) => ['match', ['get', 'v'], 'noc', c.ok, 'plan', c.part, 'revoked', c.warn, 'mixed', c.warn, 'illegal', c.bad, 'project', c.proj, c.none];
 
-function style(c) {
+function style(c, quiet) { // quiet: smaller marks on a small screen, so the map reads as a map
   const width = (a, b) => ['interpolate', ['exponential', 1.5], ['zoom'], 9, a, 17, b];
   const roads = (id, classes, color, a, b, minzoom = 8) => ({ id, type: 'line', source: 'omt', 'source-layer': 'transportation', minzoom, filter: cls(...classes),
     layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': color, 'line-width': width(a, b) } });
@@ -41,9 +41,9 @@ function style(c) {
       { id: 't-place', type: 'symbol', source: 'omt', 'source-layer': 'place', maxzoom: 14, filter: cls('city', 'town', 'suburb'),
         layout: { 'text-field': ['coalesce', ['get', 'name:en'], ['get', 'name']], 'text-font': BOLD, 'text-size': ['match', ['get', 'class'], 'city', 16, 'town', 13, 11] }, paint: { 'text-color': c.text, 'text-halo-color': c.halo, 'text-halo-width': 1.5 } },
       { id: 'dots', type: 'circle', source: 'places', layout: { 'circle-sort-key': ['get', 'n'] },
-        paint: { 'circle-color': ['case', ['get', 'solid'], verdictColor(c), c.dot], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, ['*', 0.62, ['get', 'r']], 13, ['get', 'r']],
+        paint: { 'circle-color': ['case', ['get', 'solid'], verdictColor(c), c.dot], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, ['*', quiet ? 0.36 : 0.62, ['get', 'r']], 13, ['get', 'r']],
           'circle-stroke-color': ['case', ['get', 'sel'], c.text, ['get', 'solid'], c.dot, verdictColor(c)], 'circle-stroke-width': ['case', ['get', 'sel'], 3.5, 1.6], 'circle-opacity': 0.94 } },
-      { id: 'count', type: 'symbol', source: 'places', filter: ['>', ['get', 'n'], 1], minzoom: 10.6,
+      { id: 'count', type: 'symbol', source: 'places', filter: ['>', ['get', 'n'], 1], minzoom: quiet ? 11.4 : 10.6,
         layout: { 'text-field': ['to-string', ['get', 'n']], 'text-font': BOLD, 'text-size': 11, 'symbol-sort-key': ['-', 0, ['get', 'n']] }, paint: { 'text-color': c.dot } },
       { id: 'name', type: 'symbol', source: 'places', minzoom: 11.6,
         layout: { 'text-field': ['format', ['get', 'name'], { 'text-font': ['literal', BOLD] }, ['case', ['==', ['get', 'price'], ''], '', ['concat', '\n', ['get', 'price']]], {}], 'text-font': FONT, 'text-size': 11.5,
@@ -53,14 +53,15 @@ function style(c) {
   };
 }
 
-export function createMap(el, { dark, onPick }) {
-  const map = new maplibregl.Map({ container: el, style: style(dark ? DARK : LIGHT), bounds: HOME.bounds, fitBoundsOptions: { padding: 20 }, minZoom: 8, maxBounds: [[72.2, 33.0], [73.9, 34.2]],
-    attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false, cooperativeGestures: false });
+export function createMap(el, { dark, onPick, quiet = false, padding = 20 }) {
+  const map = new maplibregl.Map({ container: el, style: style(dark ? DARK : LIGHT, quiet), bounds: HOME.bounds, fitBoundsOptions: { padding }, minZoom: 8, maxBounds: [[72.2, 33.0], [73.9, 34.2]],
+    attributionControl: { compact: !quiet }, dragRotate: false, pitchWithRotate: false, cooperativeGestures: false });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
-  map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true } }), 'bottom-right');
+  const me = new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true } });
+  map.addControl(me, 'bottom-right');
   // Credits start folded behind the (i) button, so they never cover the map on a phone.
-  map.once('load', () => { const a = map.getContainer().querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); });
+  if (!quiet) map.once('load', () => { const a = map.getContainer().querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); });
   let last = null;
   const paint = () => { if (last && map.getSource('places')) { map.getSource('places').setData(last.points); map.getSource('shapes').setData(last.shapes); } };
   map.on('style.load', paint);
@@ -75,7 +76,9 @@ export function createMap(el, { dark, onPick }) {
   }
   return {
     map,
-    theme(isDark) { map.setStyle(style(isDark ? DARK : LIGHT), { diff: false }); },
+    locate: () => me.trigger(),
+    overview(padding) { map.fitBounds(HOME.bounds, { padding, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }); },
+    theme(isDark, small) { map.setStyle(style(isDark ? DARK : LIGHT, small), { diff: false }); },
     // results: what fits. others: official schemes to show as rings even when nobody lists a home there.
     show(results, others, shapes, selected, byId) {
       const feat = (p, props) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] }, properties: { pid: p.id, name: p.name, sel: p.id === selected, v: p.kind === 'project' ? 'project' : p.verdict, ...props } });

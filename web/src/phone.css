@@ -1,0 +1,42 @@
+/* Under 640px: the panel and the place card become bottom sheets (see sheet.js), with a tab bar at the thumb. */
+@media (max-width: 639px) {
+  :root { --t-large: 2rem; --t-title: 1.294rem; --t-head: 1.0625rem; --t-body: 1rem; --t-sub: .9rem; --tab: calc(3.4rem + env(safe-area-inset-bottom)); }
+  .legend, #mapbox .maplibregl-ctrl-group { display: none; }
+  /* map credits ride on the edge of the sheet and are always readable */
+  #mapbox .maplibregl-ctrl-bottom-right { right: auto; left: 0; bottom: var(--sheet, 0px); }
+  #mapbox .maplibregl-ctrl-attrib { margin: 0 0 4px 12px; padding: 1px 6px; min-height: 0; border-radius: 6px; }
+
+  .top { display: contents; }
+  .brand, .tools, .tabs { position: fixed; z-index: 2; background: var(--bar); -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8); }
+  .brand { left: 12px; top: var(--top); height: 44px; padding: 0 16px 0 10px; border-radius: 22px; box-shadow: var(--lift); } .brand .urdu { display: none; }
+  .tools { right: 12px; top: var(--top); width: 44px; display: flex; flex-direction: column; border-radius: 14px; box-shadow: var(--lift); overflow: hidden; }
+  .brand, .tools { transition: opacity .2s; } .tall .brand, .tall .tools { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .2s, visibility 0s .2s; }
+  .tools > button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 0; color: var(--ink); background: none; } .tools > button + button { border-top: .5px solid var(--line); } .tools > button:active { background: var(--fill); }
+  .tools svg { width: 21px; stroke-width: 1.7; stroke-linejoin: round; }
+  .tools > .fresh { display: flex; align-items: center; justify-content: center; font-size: 0; } .fresh::before { flex: none; content: 'i'; font: 600 .875rem/19px ui-serif, Georgia, serif; width: 21px; height: 21px; border: 1.7px solid currentColor; border-radius: 50%; text-align: center; }
+
+  .tabs { z-index: 8; left: 0; right: 0; bottom: 0; height: var(--tab); display: flex; padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); border-top: .5px solid var(--line); }
+  .tabs button { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 4px 2px; font: 500 .6875rem/1.2 var(--sys); letter-spacing: 0; color: var(--soft); }
+  .tabs i { display: none; } .ti { display: block; width: 26px; height: 26px; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; transition: transform .35s var(--spring); }
+  .tabs button[aria-current] { color: var(--brand); } .tabs button[aria-current] .ti { fill: color-mix(in srgb, currentColor 20%, transparent); } .tabs button:active .ti { transform: scale(.88); }
+  #saved-n:not(:empty) { position: absolute; top: 3px; left: calc(50% + 6px); min-width: 18px; padding: 0 5px; font: 600 .6875rem/18px var(--sys); text-align: center; }
+
+  #panel, #detail { position: fixed; left: 0; right: 0; bottom: 0; height: calc(100dvh - var(--top) - 4px); border-radius: 28px 28px 0 0; overflow: hidden; will-change: transform; transform: translateY(100%); scrollbar-width: none; overscroll-behavior: none; }
+  #panel::-webkit-scrollbar, #detail::-webkit-scrollbar, .tokens::-webkit-scrollbar { display: none; }
+  #panel { z-index: 3; } #detail { z-index: 9; } #panel.full, #detail.full { overflow-y: auto; }
+  .grab button { display: block; position: relative; width: 100%; height: 20px; border: 0; background: none; padding: 0; touch-action: none; } .grab button::before { content: ''; position: absolute; inset: -2px 25% -10px; } .grab button::after { content: ''; position: absolute; left: 50%; top: 7px; width: 36px; height: 5px; margin-left: -18px; border-radius: 3px; background: var(--soft); opacity: .45; }
+  #panel > .grab { position: sticky; top: 0; z-index: 4; height: 20px; }
+  .pane { padding: 0 16px 16px; } .own { padding: 8px 16px calc(var(--tab) + 32px); } h1 { padding-top: 4px; }
+  #pane-find > h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .fhead { margin: -20px -16px 0; padding: 22px 16px 8px; } .full .fhead { background: var(--head); border-radius: 28px 28px 0 0; }
+  .find input { height: 44px; padding-left: 38px; } .find > svg { left: 11px; top: 12px; } .fbtn { width: 44px; height: 44px; } .drop { margin-right: -52px; } .drop button { min-height: 52px; }
+  .seg button { min-height: 36px; } .tokens { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 0 16px; scrollbar-width: none; } .tokens button { min-height: 36px; padding-left: 14px; }
+  .links button, .plain { min-height: 44px; } p .plain, .own .plain { min-height: 0; } .count .sort { height: 44px; }
+  .row { min-height: 64px; } .wide { min-height: 50px; } .picks button { min-height: 44px; } .pair select, #flt-body .sort { height: 48px; } .tally button { min-height: 52px; } .check input { width: 24px; height: 24px; }
+
+  dialog { width: 100%; max-width: none; max-height: calc(100dvh - var(--top) - 12px); margin: auto 0 0; border-radius: 28px 28px 0 0; } dialog[open] { animation: rise .46s cubic-bezier(.22, 1.12, .36, 1); }
+  .dlg { padding: 0 16px calc(24px + env(safe-area-inset-bottom)); } .dlg .dt { margin: 0 -16px; padding: 18px 16px 10px; }
+  .cmp td, .cmp th { min-width: 118px; } .cmp th:first-child, .cmp td:first-child { min-width: 86px; }
+  .ct h2 { font-size: 1.647rem; } .x { width: 32px; height: 32px; } .acts > * { min-height: 58px; } .facts { gap: 24px; } .facts div + div { padding-left: 24px; } .sec.last { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+  #toast { bottom: calc(var(--tab) + 16px); } body.open #toast { bottom: calc(24px + env(safe-area-inset-bottom)); }
+}

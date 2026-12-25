@@ -11,35 +11,40 @@
 <meta property="og:title" content="PakkaPata">
 <meta property="og:description" content="Check a society with CDA and RDA records, then find a home in Islamabad or Rawalpindi.">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="icon" href="./logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./icon-180.png">
 <link rel="manifest" href="./manifest.webmanifest">
 </head>
-<body data-tab="find" data-view="map">
+<body data-tab="find">
 <a class="skip" href="#panel">Skip to search</a>
 <header class="top">
   <a class="brand" href="./" aria-label="PakkaPata, start again"><img src="./logo.svg" alt="" width="34" height="34"><span class="word">PakkaPata</span><span class="urdu" lang="ur" dir="rtl">پکا پتا</span></a>
   <nav class="tabs" aria-label="Sections">
-    <button data-tab="find">Find a home</button>
-    <button data-tab="check">Check a society</button>
-    <button data-tab="saved">Saved <span id="saved-n"></span></button>
+    <button data-tab="find"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 6.2 5.5-2.4 6 2.4 5.5-2.4v14l-5.5 2.4-6-2.4-5.5 2.4zM9 3.8v14M15 6.2v14"/></svg><span>Find<i> a home</i></span></button>
+    <button data-tab="check"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.8 5.6v5.6c0 4.6 3 8 7.2 9.8 4.2-1.800 7.2-5.2 7.2-9.8V5.600z"/><path d="m8.700 12 2.300 2.300 4.300-4.600"/></svg><span>Check<i> a society</i></span></button>
+    <button data-tab="saved"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 3.800h11v16.400L12 16l-5.500 4.200z"/></svg><span>Saved</span> <span id="saved-n"></span></button>
   </nav>
+  <div class="tools">
+  <button class="locate" id="locate" aria-label="Show where I am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.500 3.500 3.600 10.400l7.500 2.500 2.500 7.500z"/></svg></button>
   <button class="fresh" id="fresh" title="Where the data comes from"></button>
   <button class="round" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20"><path d="M10 2.5a7.5 7.5 0 1 0 0 15z" class="fill"/><circle cx="10" cy="10" r="7.5"/></svg></button>
+  </div>
 </header>
 <main>
   <section id="panel" aria-label="Search" tabindex="-1">
+    <div class="grab"><button id="grab" aria-label="Resize the list. Use the up and down arrow keys."></button></div>
     <div class="pane" id="pane-find"></div>
     <div class="pane" id="pane-check"></div>
     <div class="pane" id="pane-saved"></div>
     <footer class="own">© 2026 Mustafa Waheed. Code under the <button class="plain" id="licence">MIT licence</button>.</footer>
   </section>
-  <div id="mapbox"><div id="map" role="region" aria-label="Map"></div>
+  <div id="mapbox"><div id="map"></div>
     <div class="legend" id="legend"></div>
-    <button class="seg-m" id="view" type="button"></button>
   </div>
   <aside id="detail" aria-label="Details" hidden></aside>
 </main>
+<dialog id="filters" aria-labelledby="flt-t"><div class="fbar"><button class="plain" id="flt-reset">Reset</button><h2 id="flt-t">Filters</h2><button class="plain" id="flt-x">Done</button></div><div id="flt-body"></div><div class="ffoot"><button class="wide main" id="flt-go"></button></div></dialog>
 <dialog id="dialog"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:2rem">PakkaPata needs JavaScript to draw the map and run the search.</p></noscript>
