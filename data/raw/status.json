@@ -1,22 +1,22 @@
 {
  "cda": {
-  "at": "2026-12-25T09:44:10Z",
+  "at": "2026-12-26T07:17:14Z",
   "n": 234
  },
  "rda": {
-  "at": "2026-12-25T07:42:07Z",
+  "at": "2026-12-26T07:19:19Z",
   "n": 652
  },
  "graana": {
   "at": "2026-12-23T06:00:00Z",
   "n": 2901,
-  "failed": "2026-12-25T07:42:08Z",
+  "failed": "2026-12-26T07:19:19Z",
   "why": "https://www.graana.com/sale/residential-properties-sale-islamabad-1/ refused (403)"
  },
  "zameen": {
   "at": "2026-12-23T06:00:00Z",
   "n": 306,
-  "failed": "2026-12-25T07:42:09Z",
+  "failed": "2026-12-26T07:19:19Z",
   "why": "https://www.zameen.com/new-projects/islamabad-3-1/?page=1 refused (401)"
  },
  "osm": {
