@@ -2,23 +2,23 @@
  "cda": {
   "at": "2026-12-27T07:12:51Z",
   "n": 234,
-  "failed": "2026-12-28T08:05:46Z",
-  "why": "https://cda.gov.pk is not reachable: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  "failed": "2026-12-29T08:19:56Z",
+  "why": "https://cda.gov.pk is not reachable: <urlopen error timed out>"
  },
  "rda": {
-  "at": "2026-12-28T08:07:49Z",
+  "at": "2026-12-29T08:21:59Z",
   "n": 652
  },
  "graana": {
   "at": "2026-12-23T06:00:00Z",
   "n": 2901,
-  "failed": "2026-12-28T08:07:50Z",
+  "failed": "2026-12-29T08:21:59Z",
   "why": "https://www.graana.com/sale/residential-properties-sale-islamabad-1/ refused (403)"
  },
  "zameen": {
   "at": "2026-12-23T06:00:00Z",
   "n": 306,
-  "failed": "2026-12-28T08:07:50Z",
+  "failed": "2026-12-29T08:21:59Z",
   "why": "https://www.zameen.com/new-projects/islamabad-3-1/?page=1 refused (401)"
  },
  "osm": {
