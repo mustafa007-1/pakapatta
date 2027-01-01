@@ -2,23 +2,23 @@
  "cda": {
   "at": "2026-12-27T07:12:51Z",
   "n": 234,
-  "failed": "2026-12-31T07:57:18Z",
+  "failed": "2027-01-01T08:17:10Z",
   "why": "https://cda.gov.pk is not reachable: <urlopen error timed out>"
  },
  "rda": {
-  "at": "2026-12-31T07:59:23Z",
+  "at": "2027-01-01T08:19:09Z",
   "n": 652
  },
  "graana": {
   "at": "2026-12-23T06:00:00Z",
   "n": 2901,
-  "failed": "2026-12-31T07:59:24Z",
+  "failed": "2027-01-01T08:19:09Z",
   "why": "https://www.graana.com/sale/residential-properties-sale-islamabad-1/ refused (403)"
  },
  "zameen": {
   "at": "2026-12-23T06:00:00Z",
   "n": 306,
-  "failed": "2026-12-31T07:59:25Z",
+  "failed": "2027-01-01T08:19:09Z",
   "why": "https://www.zameen.com/new-projects/islamabad-3-1/?page=1 refused (401)"
  },
  "osm": {
